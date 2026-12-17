@@ -1,0 +1,2468 @@
+﻿id,record_1,record_2,links_1,links_2,label,error_type,notes,exposure
+R121,"Label: Шаблон:Коммуны кантона Фуа-Рюраль
+Other labels: Sjabloon:Navigatie kanton Foix-Rural
+Description: Wikimedia template
+Wikipedia/Wikimedia pages: ruwiki: Шаблон:Коммуны кантона Фуа-Рюраль
+Statements:
+  instance of: Wikimedia template","Label: Vorlage:Navigationsleiste Gemeinden im Arrondissement Foix
+Other labels: Sjabloon:Navigatie kanton Foix; Szablon:Okręg Foix; Vörlaag:Navigatschoonsliest Gemenen in dat Arrondissement Foix
+Description: Wikipedia category
+Wikipedia/Wikimedia pages: dewiki: Vorlage:Navigationsleiste Gemeinden im Arrondissement Foix; ndswiki: Vörlaag:Navigatschoonsliest Gemenen in dat Arrondissement Foix; nlwiki: Sjabloon:Navigatie kanton Foix; plwiki: Szablon:Okręg Foix
+Statements:
+  instance of: Wikimedia template",,,,,,
+R122,"Label: Katznelson
+Description: family name
+Also known as: Katznelson (family name); Katznelson (surname); Katznelson; Katznelson; Katznelson; Katznelson; Katznelson; Katznelson
+Wikipedia/Wikimedia pages: enwiki: Katznelson
+Statements:
+  instance of: family name
+  writing system: Latin script
+  language of work or name: Yiddish
+  native label: Katznelson
+  different from: Katznelson
+Identifiers:
+  Géopatronyme ID: KATZNELSON
+  Geneanet family name ID: KATZNELSON","Label: Каценельсон
+Other labels: Kacnelson
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: ruwiki: Каценельсон","Géopatronyme ID: https://www.filae.com/search?ln=KATZNELSON
+Geneanet family name ID: https://en.geneanet.org/surnames/KATZNELSON",,,,,
+R123,"Label: Plantilla:Posició fortificada de Lieja
+Description: plantía de Wikimedia
+Wikipedia/Wikimedia pages: cawiki: Plantilla:Posició fortificada de Lieja
+Statements:
+  instance of: Wikimedia template","Label: Modèle:Palette Positions fortifiées de Liège
+Description: Wikimedia template
+Wikipedia/Wikimedia pages: frwiki: Modèle:Palette Positions fortifiées de Liège
+Statements:
+  instance of: Wikimedia template",,,,,,
+R124,"Label: fictional club
+Other labels: club fictici; fiktiv klub; fiktiv klubb; fiktivni klub; fiktivní klub
+Description: club (recreational) that exists only in a work of fiction
+Also known as: fiktív klub; fictional danceclub; domišljijski klub; fantazijski klub
+Statements:
+  subclass of: fictional organization
+  fictional or mythical analog of: club","Label: fictional club
+Description: short staff or stick wielded as a weapon in a work of fiction
+Also known as: fictional bludgeon
+Statements:
+  instance of: weapon type
+  subclass of: fictional weapon
+  fictional or mythical analog of: club",,,,,,
+R125,Label: Thinkfree Inc.,"Label: Thinkfree
+Other labels: 씽크프리
+Description: South Korean enterprise software company
+Also known as: Thinkfree Inc.; THINKFREE; Thinkfree
+Statements:
+  instance of: enterprise
+  country: South Korea
+  located in the administrative territorial entity: Seongnam
+  logo image: Thinkfree logo.png
+  industry: software development
+  parent organization or unit: Hancom
+  official website: https://thinkfree.com/
+  product or material produced: Thinkfree Office
+  official blog URL: https://thinkfree.com/blog/
+Identifiers:
+  X username: Thinkfree_Inc
+  Medium username: Thinkfree_inc
+  LinkedIn company or organization ID: thinkfree-inc",,"X username: https://syndication.twitter.com/srv/timeline-profile/screen-name/Thinkfree_Inc
+Medium username: https://medium.com/@Thinkfree_inc
+LinkedIn company or organization ID: https://www.linkedin.com/company/thinkfree-inc/",,,,
+R126,"Label: Sonja Davidovic
+Other labels: Sonja Davidović
+Description: Information Technology Department, IMF
+Wikipedia/Wikimedia pages: bswiki: Sonja Davidović
+Statements:
+  instance of: human
+  place of birth: Bihać
+  participant in: IMF 2019 Annual Meetings; IMF 2021 Annual Meetings
+  affiliation string: IMF","Label: Sonja Davidović
+Other labels: Соња Давидовић
+Description: бивша министарка породице, омладине и спорта Републике Српске
+Wikipedia/Wikimedia pages: srwiki: Соња Давидовић
+Statements:
+  instance of: human
+  place of birth: Bihać
+  sex or gender: female
+  date of birth: 1980",,,,,,
+R127,"Label: Atti della Pontificia Accademia Romana dei Nuovi Lincei
+Description: scientific journal (1902-1923)
+Wikipedia/Wikimedia pages: specieswiki: ISSN 1124-4941
+Statements:
+  instance of: scientific journal
+  language of work or name: Italian
+  country of origin: Italy
+  title: Atti della Pontificia Accademia Romana dei Nuovi Lincei
+Identifiers:
+  ISSN: 1124-4941
+  OCLC number: 13324784
+  Bibliothèque nationale de France ID: 327063453
+  IdRef ID: 038112558
+  ZDB ID: 766415-1
+  IPNI publication ID: 19423-2
+  BPH journal ID: 51625
+  ACNP journal ID: 46120","Label: Memorie della Pontificia Accademia Romana dei Nuovi Lincei
+Description: journal
+Wikipedia/Wikimedia pages: eswiki: Memorie della Pontificia Accademia Romana dei Nuovi Lincei
+Statements:
+  instance of: scientific journal
+  country: Vatican City
+  field of work: botany
+  language of work or name: Italian
+  main subject: botany
+  title: Memorie della Pontificia Accademia Romana dei Nuovi Lincei
+Identifiers:
+  IPNI publication ID: 19423-2
+  Google Knowledge Graph ID: /g/12qhkcw0w
+  Tropicos publication ID: 100001853","ISSN: http://www.issn.cc/1124-4941
+OCLC number: https://search.worldcat.org/title/13324784
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb327063453
+IdRef ID: https://www.idref.fr/038112558
+ZDB ID: http://dispatch.opac.d-nb.de/DB=1.1/CMD?ACT=SRCHA&IKT=8506&TRM=766415-1
+IPNI publication ID: https://www.ipni.org/p/19423-2
+BPH journal ID: 51625
+ACNP journal ID: https://acnpsearch.unibo.it/journal/46120","IPNI publication ID: https://www.ipni.org/p/19423-2
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F12qhkcw0w
+Tropicos publication ID: http://legacy.tropicos.org/Publication/100001853",,,,
+R128,"Label: Arsenal du Charroi - Voertuigenarsenaal
+Other labels: Arsenal du Charroi; Voertuigenarsenaal
+Description: former military arsenal in Brussels, now hosting businesses and cultural spaces
+Also known as: Voertuigenarsenaal; Arsenal du Charroi
+Wikipedia/Wikimedia pages: commonswiki: Category:Arsenal du Charroi/Voertuigenarsenaal; frwiki: Arsenal du Charroi
+Statements:
+  instance of: military installation; arsenal
+  country: Belgium
+  image: 1901, Arsenal du Charroi, à etterbeek, architecte Henri van Dievoet.JPG
+  architect: Henri Van Dievoet
+  located in the administrative territorial entity: Etterbeek
+  Commons category: Arsenal du Charroi/Voertuigenarsenaal
+  inception: 1901
+  coordinate location: 50.83, 4.4
+  located on street: Boulevard Louis Schmidt - Louis Schmidtlaan; Rue des Pères Blancs - Witte Patersstraat; Chaussée de Wavre - Waversesteenweg; Avenue des Volontaires - Vrijwilligerslaan
+Identifiers:
+  ‎Brussels Inventory of Architectural Heritage buildings ID: 14283","Label: Arsenal
+Other labels: Arsenaal
+Description: former arsenal, mixed-use neighborhood in Brussels
+Statements:
+  instance of: neighbourhood of Brussels
+  country: Belgium
+  located in the administrative territorial entity: Etterbeek
+  coordinate location: 50.83, 4.4
+  native label: Arsenal; Arsenaal
+Identifiers:
+  OpenStreetMap way ID: 405143101
+  Mapcarta ID: W405143101",‎Brussels Inventory of Architectural Heritage buildings ID: https://monument.heritage.brussels/nl/buildings/14283,"OpenStreetMap way ID: https://www.openstreetmap.org/way/405143101
+Mapcarta ID: https://mapcarta.com/W405143101",,,,
+R129,"Label: 創作漢字
+Wikipedia/Wikimedia pages: jawiki: 創作漢字
+Identifiers:
+  Google Knowledge Graph ID: /g/11gd67vy45","Label: 造字
+Description: 由於所輸入字元並未收錄於某個字元集（如Unicode）而做的動作
+Wikipedia/Wikimedia pages: zhwiki: 造字
+Identifiers:
+  Google Knowledge Graph ID: /g/11bc6968hb",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11gd67vy45,Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11bc6968hb,,,,
+R130,"Label: Category:Forest Finns
+Other labels: Kategori:Svedjefinnar; Luokka:Metsäsuomalaiset; تصنيف:فنلنديو الغابات; رده:فنلاندی‌های جنگل; 분류:삼림핀인
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: arwiki: تصنيف:فنلنديو الغابات; enwiki: Category:Forest Finns; fawiki: رده:فنلاندی‌های جنگل; fiwiki: Luokka:Metsäsuomalaiset; kowiki: 분류:삼림핀인; svwiki: Kategori:Svedjefinnar
+Statements:
+  instance of: Wikimedia category
+  category's main topic: Forest Finns","Label: Category:Forest Finn culture in Scandinavia
+Other labels: Catégorie:Skogfinn
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: commonswiki: Category:Forest Finn culture in Scandinavia
+Statements:
+  instance of: Wikimedia category
+  category's main topic: Forest Finns
+  Commons category: Forest Finn culture in Scandinavia",,,,,,
+R131,"Label: Groteski
+Description: Wikipedia disambiguation page
+Wikipedia/Wikimedia pages: fiwiki: Groteski
+Statements:
+  instance of: Wikimedia disambiguation page","Label: Grotesque
+Other labels: گروتسک
+Description: Wikipedia disambiguation page
+Also known as: Grotesque; Grotesque
+Wikipedia/Wikimedia pages: dewiki: Grotesque; enwiki: Grotesque (disambiguation); fawiki: گروتسک (ابهام‌زدایی); itwiki: Grotesque
+Statements:
+  instance of: Wikimedia disambiguation page",,,,,,
+R132,"Label: Franc Novak
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: slwiki: Franc Novak
+Statements:
+  instance of: Wikimedia disambiguation page","Label: Franz Novak
+Other labels: Франц Новак; פרנץ נובאק; فرانتس نواک; فرانز نوفاك
+Description: German SS officer and Holocaust perpetrator (1913–1983)
+Wikipedia/Wikimedia pages: arzwiki: فرانز نوفاك; dewiki: Franz Novak; enwiki: Franz Novak; eswiki: Franz Novak; fawiki: فرانتس نواک; frwiki: Franz Novak; hewiki: פרנץ נובאק; svwiki: Franz Novak
+Statements:
+  instance of: human
+  place of birth: Wolfsberg
+  place of death: Langenzersdorf
+  sex or gender: male
+  country of citizenship: Germany; Austria
+  member of political party: Nazi Party
+  occupation: Hauptsturmführer
+  military branch: Schutzstaffel
+  military, police or special rank: Hauptsturmführer
+  member of: Sturmabteilung; Schutzstaffel; Eichmann Command
+  date of birth: 1913; 1911-02-18
+  date of death: 1983-10-21; 1983-08-20
+  participated in conflict: World War II
+  family name: Novak
+  given name: Franz
+  significant event: accused as national socialist
+  languages spoken, written or signed: German
+  name in native language: Franz Novak
+  different from: František Novák
+  subject has role: perpetrator of the Nazi regime
+Identifiers:
+  ISNI: 000000007859396X
+  VIAF cluster ID: 13113491
+  GND ID: 11923338X
+  Library of Congress Authorities ID: nr95011200
+  Bibliothèque nationale de France ID: 12458281g
+  IdRef ID: 033746532
+  Freebase ID: /m/0_ymblc
+  NL CR AUT ID: jz8000901
+  Nationale Thesaurus voor Auteursnamen ID: 23458680X
+  NUKAT ID: n2009136434
+  NLP ID: a0000002371031
+  FAST ID: 353429
+  NSDAP membership number (1925–1945): 1458566
+  National Library of Poland MMS ID: 9810607724705606
+  Deutsche Biographie (GND) ID: 11923338X
+  FactGrid item ID: Thaddeus McCotter
+  Biographical Dictionary of the Czech Lands ID: 72067
+  WorldCat Entities ID: E39PBJyGWkWjfhrwyw3VQQckjC",,"ISNI: https://isni.org/isni/000000007859396X
+VIAF cluster ID: https://viaf.org/en/viaf/13113491
+GND ID: http://d-nb.info/gnd/11923338X/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/nr95011200
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb12458281g
+IdRef ID: https://www.idref.fr/033746532
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F0_ymblc
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jz8000901
+Nationale Thesaurus voor Auteursnamen ID: https://data.bibliotheken.nl/doc/thes/23458680X.json
+NUKAT ID: https://wikidata-externalid-url.toolforge.org/?p=1207&url_prefix=http://nukat.edu.pl/aut/&id=n2009136434
+NLP ID: https://dbn.bn.org.pl/descriptor-details/a0000002371031
+FAST ID: https://fast.oclc.org/fast/353429/
+NSDAP membership number (1925–1945): 1458566
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9810607724705606
+Deutsche Biographie (GND) ID: https://www.deutsche-biographie.de/11923338X.html#indexcontent
+FactGrid item ID: https://database.factgrid.de/wiki/Item:Q977920
+Biographical Dictionary of the Czech Lands ID: http://biography.hiu.cas.cz/Personal/index.php?curid=72067
+WorldCat Entities ID: https://id.oclc.org/worldcat/entity/E39PBJyGWkWjfhrwyw3VQQckjC",,,,
+R133,"Label: Petruskerk (Pieterburen)
+Other labels: Hervormde kerk, toren; Petruskerk Pieterburen
+Description: Rijksmonument op Hoofdstraat 74
+Also known as: rijksmonumentnummer 14558
+Wikipedia/Wikimedia pages: commonswiki: Category:Petruskerk (Pieterburen); dewiki: Petruskerk (Pieterburen)
+Statements:
+  instance of: church building
+  country: Netherlands
+  image: Toren Petruskerk Pieterburen.jpg
+  located in the administrative territorial entity: De Marne
+  location: Pieterburen
+  postal code: 9968AG
+  Commons category: Petruskerk (Pieterburen)
+  coordinate location: 53.4, 6.45
+  heritage designation: Rijksmonument
+  category for the interior of the item: Category:Interior of Petruskerk (Pieterburen)
+Identifiers:
+  Rijksmonument ID: 14558
+  Reliwiki page ID: 3764","Label: Petruskerk
+Other labels: Petrustsjerke (Piterbuorren)
+Description: Pieterburen
+Also known as: rijksmonumentnummer 14557
+Wikipedia/Wikimedia pages: fywiki: Petrustsjerke (Piterbuorren); nlwiki: Petruskerk (Pieterburen)
+Statements:
+  instance of: church building
+  country: Netherlands
+  image: Kerk van Pieterburen.jpg
+  located in the administrative territorial entity: De Marne
+  location: Pieterburen
+  postal code: 9968AG
+  Commons category: Petruskerk (Pieterburen)
+  has part(s): (unlabelled)
+  coordinate location: 53.4, 6.45
+  located on street: Hoofdstraat
+  heritage designation: Rijksmonument
+  street address: Hoofdstraat 74
+Identifiers:
+  Rijksmonument ID: 14557
+  Google Knowledge Graph ID: /g/12105lpw
+  Reliwiki page ID: 3764
+  Sonneveld-index: 1151","Rijksmonument ID: https://monumentenregister.cultureelerfgoed.nl/monumenten/14558
+Reliwiki page ID: https://reliwiki.nl/?curid=3764","Rijksmonument ID: https://monumentenregister.cultureelerfgoed.nl/monumenten/14557
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F12105lpw
+Reliwiki page ID: https://reliwiki.nl/?curid=3764
+Sonneveld-index: 1151",,,,
+R134,"Label: chiesa di San Michele Arcangelo
+Description: chiesa a Teggiano
+Statements:
+  instance of: church building
+  country: Italy
+  located in the administrative territorial entity: Teggiano
+  religion or worldview: Catholicism
+  diocese: Roman Catholic Diocese of Teggiano-Policastro
+Identifiers:
+  GND ID: 7640579-5
+  Wiki Loves Monuments ID: 15D2920021
+  BeWeb church ID: 8215","Label: Santuario di San Michele arcangelo
+Description: chiesa a Teggiano
+Statements:
+  instance of: church building
+  country: Italy
+  located in the administrative territorial entity: Teggiano
+  religion or worldview: Catholicism
+  diocese: Roman Catholic Diocese of Teggiano-Policastro
+Identifiers:
+  Wiki Loves Monuments ID: 15D2920027","GND ID: http://d-nb.info/gnd/7640579-5/about/marcxml
+Wiki Loves Monuments ID: 15D2920021
+BeWeb church ID: https://www.beweb.chiesacattolica.it/edifices/edifice/8215/",Wiki Loves Monuments ID: 15D2920027,,,,
+R135,"Label: Crown Letters and Punctuation and Their Placements
+Other labels: خط_التاج
+Description: educational document
+Wikipedia/Wikimedia pages: enwiki: Crown Letters and Punctuation and Their Placements
+Identifiers:
+  Freebase ID: /m/0100ljdb","Label: Crown Script
+Other labels: خط التاج; خط تاجی
+Description: خط
+Also known as: خط تاجي; الخط التاجي; تاج (خط)
+Wikipedia/Wikimedia pages: arwiki: خط التاج; fawiki: خط تاجی
+Identifiers:
+  Google Knowledge Graph ID: /g/121sl5xk",Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F0100ljdb,Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F121sl5xk,,,,
+R136,"Label: agentic state
+Other labels: Kawéntenan Panganggé; keadaan keagenan
+Description: a psychological condition where an individual sees themselves as an agent (or instrument) merely carrying out the wishes or orders of an authority figure, thereby transferring responsibility for their actions to that authority.
+Also known as: Autonomous State; Shift in Responsibility; Obedience to Authority; Conformity to Social Roles; Keadaan Otonom; Genah Otonom
+Wikipedia/Wikimedia pages: commonswiki: Category:Agentic state
+Statements:
+  instance of: mental state
+  subclass of: social psychology; Stanley Milgram; moral psychology; psychological theory; research ethics; power","Label: agenerate
+Other labels: ageneren; agenticitas; agêneres; агенерировать; агентність
+Description: людська схильність вірити у світ, яким керують поради сліпих сил
+Also known as: agener; ageners; agenerates; ageneracy; agenticity; agénere; agéneres; agênere
+Wikipedia/Wikimedia pages: lawiki: Agenticitas
+Statements:
+  subclass of: spirit
+  facet of: philosophy of religion; supernatural
+  different from: agender; agenesis
+Identifiers:
+  Google Knowledge Graph ID: /g/1218flvb",,Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F1218flvb,,,,
+R137,"Label: Cross-Strait War
+Other labels: 中台戦争; 台海戰爭
+Description: 中華人民共和国と中華民国の間で想定される戦争
+Also known as: China–Taiwan war; Taiwan–Japan war
+Statements:
+  instance of: hypothetical war
+  country: People's Republic of China; Taiwan
+Identifiers:
+  Google Knowledge Graph ID: /g/122h6p8x","Label: War across Taiwan Strait
+Other labels: 中華人民共和国入侵台湾; 臺灣海峽戰爭
+Description: hypothesis of future Chinese invasion of Taiwan
+Also known as: invasion of Taiwan; China's attack on Taiwan; 武統台灣; 解放台灣; 台灣有事; 入侵台灣; 侵略台灣
+Wikipedia/Wikimedia pages: enwiki: Taiwan-China conflict; jawiki: 中台戦争; zhwiki: 臺灣海峽戰爭
+Statements:
+  instance of: invasion; international conflict
+Identifiers:
+  Google Knowledge Graph ID: /g/122h6p8x",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F122h6p8x,Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F122h6p8x,,,,
+R138,"Label: Christine Bader
+Other labels: Wilhelmina Cornelia Sophia Christina Bader
+Description: Nederlands kinderarts (1878-1965)
+Also known as: Wilhelmina Cornelia Sophia Christina Bader; Christine Bader
+Wikipedia/Wikimedia pages: commonswiki: Category:Christine Bader; nlwiki: Christine Bader
+Statements:
+  instance of: human
+  image: Christine Bader.jpg
+  place of birth: Zoeterwoude-Dorp
+  place of death: Arnhem
+  sex or gender: female
+  country of citizenship: Kingdom of the Netherlands
+  occupation: pediatrician
+  Commons category: Christine Bader
+  date of birth: 1878-02-18
+  date of death: 1965-05-23
+  family name: Bader
+  given name: Christine
+  on focus list of Wikimedia project: gender gap on Dutch Wikipedia
+Identifiers:
+  VIAF cluster ID: 288170945
+  Biografisch Portaal van Nederland ID: 26824568
+  DVN ID: Bader
+  Google Knowledge Graph ID: /g/11c607w6gl","Label: Christina Bader
+Statements:
+  instance of: human
+  occupation: general practitioner
+  date of birth: 1972
+Identifiers:
+  VIAF cluster ID: 45464707
+  GND ID: 132504235
+  Biografisch Portaal van Nederland ID: 26824568
+  DDB person (GND) ID: 132504235","VIAF cluster ID: https://viaf.org/en/viaf/288170945
+Biografisch Portaal van Nederland ID: http://www.biografischportaal.nl/en/persoon/26824568
+DVN ID: https://resources.huygens.knaw.nl/vrouwenlexicon/lemmata/data/Bader
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11c607w6gl","VIAF cluster ID: https://viaf.org/en/viaf/45464707
+GND ID: http://d-nb.info/gnd/132504235/about/marcxml
+Biografisch Portaal van Nederland ID: http://www.biografischportaal.nl/en/persoon/26824568
+DDB person (GND) ID: https://www.deutsche-digitale-bibliothek.de/person/gnd/132504235",,,,
+R139,"Label: Arpine Vardanyan
+Description: Armenian politician
+Statements:
+  instance of: human
+  sex or gender: female
+  position held: member of the National Assembly of Armenia
+  occupation: politician
+  date of birth: 1995-05-04
+Identifiers:
+  Armenian Parliamentary ID: 1552
+  OpenSanctions ID: Arpine Vardanyan","Label: Արփինե Վարդանյան
+Description: քաղաքական գործիչ, ֆիզիկոս
+Wikipedia/Wikimedia pages: hywiki: Արփինե Վարդանյան
+Statements:
+  instance of: human
+  place of birth: Davtashen
+  sex or gender: female
+  country of citizenship: Armenia
+  educated at: Armenian State Pedagogical University
+  employer: National Assembly of Armenia
+  ethnic group: Armenians
+  date of birth: 1995-05-04
+Identifiers:
+  Armenian Parliamentary ID: 1552","Armenian Parliamentary ID: http://www.parliament.am/deputies.php?sel=details&ID=1552
+OpenSanctions ID: https://www.opensanctions.org/entities/Q115670380/",Armenian Parliamentary ID: http://www.parliament.am/deputies.php?sel=details&ID=1552,,,,
+R140,"Label: Anna Chodkiewicz
+Other labels: Анна Ходкевич; Ганна Хадкевіч; Ганна Ходкевич
+Description: (пам. 1620) жонка Мікалая Багуслава Зяновіча
+Also known as: Ганна з Хадкевічаў; Ганна Хадкевічаўна; Ходкевич, Анна
+Statements:
+  instance of: human
+  sex or gender: female
+  father: Hieronim Chodkiewicz
+  mother: Anna Tarło
+  spouse: Mikołaj Bogusław Zenowicz
+  country of citizenship: Polish–Lithuanian Commonwealth
+  child: Anna Zofia Zenowicz
+  family: House of Chodkiewicz
+  date of death: 1620
+  given name: Anna
+Identifiers:
+  genealogics.org person ID: I00367860
+  Geni profile ID: 6000000011243047286
+  Roglo person ID: p=anna;n=chodkiewicz;oc=2
+  Sejm-Wielki.pl profile ID: 3.55.205","Label: Anna Chodkiewicz
+Other labels: Anna Chodkiewiczová; Анна Ходкевич; Ганна Хадкевіч
+Description: дачка Яна Хадкевіча, жонка Яўхіма Карэцкага
+Also known as: Ганна з Хадкевічаў
+Statements:
+  instance of: human
+  sex or gender: female
+  father: Jan Hieronimowicz Chodkiewicz
+  mother: Krystyna Zborowska
+  spouse: Joachim Korecki
+  country of citizenship: Polish–Lithuanian Commonwealth
+  child: (unlabelled); Samuel Korecki; Jan Karol Korecki; (unlabelled); (unlabelled); Izabela Korecka; (unlabelled)
+  family: House of Chodkiewicz
+  coat of arms image: Hanna Chadkievič (Kareckaja), Pahonia. Ганна Хадкевіч (Карэцкая), Пагоня (1616).jpg
+  date of death: 1626
+Identifiers:
+  Rodovid ID: 456911
+  genealogics.org person ID: I00054798
+  Geni profile ID: 6000000011243047286
+  WikiTree person ID: Chodkiewicz-43
+  Roglo person ID: p=anna;n=chodkiewicz;oc=1
+  Sejm-Wielki.pl profile ID: 3.55.86","genealogics.org person ID: https://www.genealogics.org/getperson.php?personID=I00367860&tree=LEO
+Geni profile ID: https://www.geni.com/profile/index/6000000011243047286
+Roglo person ID: https://wikidata-externalid-url.toolforge.org/?p=7929&url_prefix=https://roglo.eu/roglo?&id=p%3Danna%3Bn%3Dchodkiewicz%3Boc%3D2
+Sejm-Wielki.pl profile ID: https://www.sejm-wielki.pl/b/3.55.205","Rodovid ID: https://en.rodovid.org/wk/Person:456911
+genealogics.org person ID: https://www.genealogics.org/getperson.php?personID=I00054798&tree=LEO
+Geni profile ID: https://www.geni.com/profile/index/6000000011243047286
+WikiTree person ID: https://www.wikitree.com/wiki/Chodkiewicz-43
+Roglo person ID: https://wikidata-externalid-url.toolforge.org/?p=7929&url_prefix=https://roglo.eu/roglo?&id=p%3Danna%3Bn%3Dchodkiewicz%3Boc%3D1
+Sejm-Wielki.pl profile ID: https://www.sejm-wielki.pl/b/3.55.86",,,,
+R141,"Label: Kundurosaurus nagornyi
+Description: species of reptile (fossil)
+Statements:
+  instance of: fossil taxon
+  taxon rank: species
+  parent taxon: Kundurosaurus
+  taxon name: Kundurosaurus nagornyi
+  short name: K. nagornyi
+Identifiers:
+  Fossilworks taxon ID: 237271","Label: kundurosaurus nagornyi
+Description: species of dinosauria by Benton classification
+Statements:
+  instance of: taxon
+  taxon rank: species
+  parent taxon: kundurosaurus
+  taxon name: kundurosaurus nagornyi
+  part of: Benton Classification",Fossilworks taxon ID: https://web.archive.org/web/0/http://www.fossilworks.org/cgi-bin/bridge.pl?a=taxonInfo&taxon_no=237271,,,,,
+R142,"Label: Category:Jewish history of Brest, Belarus
+Other labels: Kategorie:Judentum in Brest (Weißrussland)
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: commonswiki: Category:Jewish history of Brest, Belarus; dewiki: Kategorie:Judentum in Brest (Belarus)
+Statements:
+  instance of: Wikimedia category
+  Commons category: Jewish history of Brest, Belarus","Label: קהילת יהודי בריסק דליטא
+Wikipedia/Wikimedia pages: hewiki: קהילת יהודי בריסק דליטא",,,,,,
+R143,"Label: William Carey Austin
+Other labels: William Austin
+Description: Canadian spongiologist
+Also known as: William Austin; William C. Austin; W. C. Austin; W.C. Austin
+Wikipedia/Wikimedia pages: specieswiki: William Carey Austin
+Statements:
+  instance of: human
+  sex or gender: male
+  country of citizenship: Canada
+  educated at: Stanford University
+  occupation: spongiologist
+  doctoral advisor: Donald Putnam Abbott
+  academic degree: Doctor of Philosophy
+  family name: Austin
+  given name: William
+  academic thesis: Feeding Mechanisms, Digestive Tracts And Circulatory Systems In The Ophiuroids: Ophiothrix Spiculata Le Conte, 1851 And Ophiura Luetkeni (lyman, 1860)
+  on focus list of Wikimedia project: StanfordThesisProject
+Identifiers:
+  IdRef ID: 132478412
+  ZooBank author ID: 673D82A0-858D-43A7-B7A4-C467C3FE3239; 25A4D039-51FC-44A0-98C1-5BDD207CE69E
+  Semantic Scholar author ID: 145201151
+  BHL creator ID: 74266; 93758
+  ResearchGate contributions ID: 2035231929","Label: William Austin
+Description: ikertzailea
+Also known as: William E.N. Austin; William Edward Newns Austin
+Statements:
+  instance of: human
+  sex or gender: male
+  educated at: Bangor University School of Ocean Sciences; Aberystwyth University Faculty of Science
+  occupation: researcher
+  given name: William
+Identifiers:
+  IdRef ID: 069404305
+  ORCID iD: 0000-0001-6544-3468","IdRef ID: https://www.idref.fr/132478412
+ZooBank author ID: https://zoobank.org/Authors/673D82A0-858D-43A7-B7A4-C467C3FE3239
+ZooBank author ID: https://zoobank.org/Authors/25A4D039-51FC-44A0-98C1-5BDD207CE69E
+Semantic Scholar author ID: https://www.semanticscholar.org/author/-/145201151
+BHL creator ID: https://www.biodiversitylibrary.org/creator/74266
+BHL creator ID: https://www.biodiversitylibrary.org/creator/93758
+ResearchGate contributions ID: https://www.researchgate.net/scientific-contributions/2035231929","IdRef ID: https://www.idref.fr/069404305
+ORCID iD: https://orcid.org/0000-0001-6544-3468",,,,
+R144,"Label: Los eufemismos
+Description: 2021 novel by Ana Negri
+Statements:
+  instance of: literary work
+  author: Ana Negri
+  publisher: (unlabelled)
+  page(s): 200
+  language of work or name: Spanish
+  country of origin: Mexico
+  publication date: 2021; 2020
+  title: Los eufemismos
+  form of creative work: novel","Label: Ana Negri
+Statements:
+  instance of: human
+  place of birth: Mexico City
+  occupation: writer
+  date of birth: 1983
+Identifiers:
+  ISNI: 0000000437082222
+  GND ID: 1236269195
+  ‎Yale LUX ID: person/5aab3e21-e608-4c5e-8735-2a249753484e",,"ISNI: https://isni.org/isni/0000000437082222
+GND ID: http://d-nb.info/gnd/1236269195/about/marcxml
+‎Yale LUX ID: https://lux.collections.yale.edu/view/person%2F5aab3e21-e608-4c5e-8735-2a249753484e",,,,
+R145,"Label: en
+Statements:
+  instance of: knowledge graph
+  part of: BLOD: Biomedical Linked Open Datasets
+  catalog code: bio2rdf-affymetrix
+  official website: http://affymetrix.bio2rdf.org/
+  SPARQL endpoint URL: http://bio2rdf.org/sparql","Label: Affymetrix
+Other labels: افیمتریکس; ایفی میٹرکس
+Description: American biotech company
+Also known as: Affymetrix, Inc.
+Wikipedia/Wikimedia pages: enwiki: Affymetrix; eswiki: Affymetrix; fawiki: افیمتریکس; frwiki: Affymetrix; itwiki: Affymetrix; urwiki: ایفی میٹرکس; zhwiki: Affymetrix
+Statements:
+  instance of: business; public company; knowledge graph
+  country: United States
+  founder: Stephen Fodor
+  logo image: Affymetrix logo.svg
+  headquarters location: Santa Clara
+  part of: BLOD: Biomedical Linked Open Datasets
+  stock exchange: Nasdaq
+  industry: biotechnology
+  catalog code: bio2rdf-affymetrix
+  inception: 1992
+  parent organization or unit: Thermo Fisher Scientific Inc.
+  official website: http://www.affymetrix.com/; http://affymetrix.bio2rdf.org/
+  legal form: Delaware corporation
+  SPARQL endpoint URL: http://bio2rdf.org/sparql
+Identifiers:
+  ISNI: 0000000404624726
+  Freebase ID: /m/030rrf
+  Legal Entity Identifier: ZZBUNDSZ6C10YEZJCR94
+  Crunchbase organization ID: affymetrix
+  GRID ID: grid.417703.6
+  PermID: 4295905456
+  Ringgold ID: 3893
+  Central Index Key: 0000913077
+  Microsoft Academic ID (discontinued): 177200774; 111175205
+  ROR ID: 012kjw534
+  ‎Scilit organization ID: 118891",,"ISNI: https://isni.org/isni/0000000404624726
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F030rrf
+Legal Entity Identifier: https://search.gleif.org/#/record/ZZBUNDSZ6C10YEZJCR94
+Crunchbase organization ID: https://www.crunchbase.com/organization/affymetrix
+GRID ID: grid.417703.6
+PermID: https://permid.org/1-4295905456
+Ringgold ID: https://ido.ringgold.com/search/results?simple=3893
+Central Index Key: https://data.sec.gov/api/xbrl/companyfacts/CIK0000913077.json
+Microsoft Academic ID (discontinued): https://web.archive.org/web/https://academic.microsoft.com/v2/detail/111175205
+Microsoft Academic ID (discontinued): https://web.archive.org/web/https://academic.microsoft.com/v2/detail/177200774
+ROR ID: https://ror.org/012kjw534
+‎Scilit organization ID: https://www.scilit.com/organizations/118891",,,,
+R146,"Label: Ortodoksinen Pokrovan seurakunta
+Wikipedia/Wikimedia pages: fiwiki: Ortodoksinen Pokrovan seurakunta","Label: Jumalansynnyttäjän suojeluksen kirkko
+Other labels: Покровская церковь
+Description: building in Finland
+Also known as: Церковь в честь Покрова Пресвятой Богородицы; Покровская церковь (Хельсинки); Pokrovan seurakunnan kappeli; Tiilimäki 25; Pokrovan seurakunnan kappeli; Tiilimäki 25
+Wikipedia/Wikimedia pages: commonswiki: Category:Church of the Protection of the Theotokos in Helsinki; ruwiki: Покровский храм (Хельсинки)
+Statements:
+  instance of: Eastern Orthodox church building; building
+  country: Finland
+  image: Ortodoksinen Pokrovan seurakunta (entinen Yksityinen kreikkalais-katolinen kirkollinen yhdyskunta Viipurissa) 02.jpg
+  architect: Ilmari Ahonen
+  located in the administrative territorial entity: Helsinki
+  religion or worldview: Eastern Orthodoxy
+  architectural style: basilica
+  location: Vanha Munkkiniemi
+  postal code: 00330
+  has use: chapel; structure of worship
+  Commons category: Church of the Protection of the Theotokos in Helsinki
+  inception: 1951
+  coordinate location: 60.2, 24.87; 60.2, 24.87
+  located on street: Tiilimäki
+  service entry: 1953
+  heritage designation: building protected by city plan; sub area protected by a city plan in Finland
+  native label: Pokrovan kirkko
+  post town: Helsinki
+  located in the religious territorial entity: Patriarchal Parishes of Russian Orthodox Church in Finland
+  street address: Tiilimäki 25
+Identifiers:
+  Instagram username: pokrovhelsinki
+  Facebook username: pokrovhelsinki
+  Google Knowledge Graph ID: /g/12b02kgx4
+  permanent building number VTJ-PRT: 1019853887
+  Helsinki persistent building ID Ratu: 37782",,"Instagram username: https://www.instagram.com/pokrovhelsinki/
+Facebook username: https://www.facebook.com/pokrovhelsinki
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F12b02kgx4
+permanent building number VTJ-PRT: 1019853887
+Helsinki persistent building ID Ratu: https://fiwiki-tools-web.toolforge.org/helsinki_city_map_redirect.php?P8355=37782",,,,
+R147,"Label: Margot Friedländer
+Statements:
+  instance of: human
+  residence: Friedrichshain
+  date of birth: 1921
+  family name: Friedländer; Schwarz
+  given name: Margot
+  described at URL: https://www.stolpersteine-berlin.de/biografie/2352
+  plaque image: Stolperstein Skalitzer Str 32 (Kreuzb) Margot Bendheim.jpg
+  subject has role: victim of the Nazi regime","Label: Margot Friedländer
+Other labels: Margot Friedländerová; Μάργκοτ Φρίντλεντερ; Марго Фрідлендер; Маргот Фрыдляндэр; מרגוט פרידלנדר
+Description: German Holocaust survivor (1921–2025)
+Also known as: Margot Friedlander; Margot Bendheim; Margot Friedlander; Margot Bendheim; Margot Friedlaender; Margot Friedlander; Margot Bendheim; Margot Friedlander
+Wikipedia/Wikimedia pages: cawiki: Margot Friedländer; commonswiki: Category:Margot Friedländer; cswiki: Margot Friedländerová; dewiki: Margot Friedländer; elwiki: Μάργκοτ Φρίντλεντερ; enwiki: Margot Friedländer; eswiki: Margot Friedländer; frwiki: Margot Friedländer (survivante de la Shoah)
+Statements:
+  instance of: human
+  video: Die Flucht der Juden vor den Nationalsozialisten.webm
+  image: Margot-Friedlander.jpg
+  place of birth: Berlin
+  place of death: Berlin
+  sex or gender: female
+  country of citizenship: Germany; German Reich
+  field of work: autobiography; The Holocaust
+  occupation: writer; resistance fighter; contemporary witness
+  award received: Einhard-Preis; Obermayer German Jewish History Awards; Berliner Bär; (unlabelled); Bambi Award; Grand Cross 1st class of the Order of Merit of the Federal Republic of Germany
+  Commons category: Margot Friedländer
+  residence: Kreuzberg; Friedrichshain-Kreuzberg; Berlin
+  date of birth: 1921-11-05
+  date of death: 2025-05-09
+  family name: Friedländer; Bendheim; Friedlander
+  given name: Margot
+  significant event: Transport I/113 from Berlin,Berlin (Berlin),City of Berlin,Germany to Theresienstadt,Ghetto,Czechoslovakia on 16/06/1944
+  work location: New York City; Berlin
+  described at URL: https://www.stolpersteine-berlin.de/biografie/2122
+  languages spoken, written or signed: German; English
+Identifiers:
+  ISNI: 0000000078811285
+  VIAF cluster ID: 72602372
+  GND ID: 134100948
+  Library of Congress Authorities ID: no2008059030
+  IdRef ID: 179516981
+  IMDb ID: nm3986790
+  SBN author ID: SBNV087337
+  Open Library ID: OL7684310A
+  NL CR AUT ID: xx0140230
+  Perlentaucher ID: margot-friedlander
+  BIBSYS ID: 15044279
+  Munzinger person ID: 00000032673
+  Open Plaques subject ID: 12658
+  FAST ID: 1957536
+  Geni profile ID: 6000000033967606244
+  Google Knowledge Graph ID: /g/121sl6wp
+  WikiTree person ID: Bendheim-15
+  TMDB person ID: 2923374
+  Muziekweb performer ID: M00000199199
+  National Library of Poland MMS ID: 9811338762605606",,"ISNI: https://isni.org/isni/0000000078811285
+VIAF cluster ID: https://viaf.org/en/viaf/72602372
+GND ID: http://d-nb.info/gnd/134100948/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/no2008059030
+IdRef ID: https://www.idref.fr/179516981
+IMDb ID: https://web.archive.org/web/https://www.imdb.com/character/nm3986790/
+SBN author ID: http://id.sbn.it/bid/SBNV087337
+Open Library ID: https://openlibrary.org/books/OL7684310A.opds
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0140230
+Perlentaucher ID: https://www.perlentaucher.de/autor/margot-friedlander.html
+BIBSYS ID: https://authority.bibsys.no/authority/rest/authorities/html/15044279
+Munzinger person ID: https://www.munzinger.de/register/portrait/biographien/-/00/00000032673
+Open Plaques subject ID: https://openplaques.org/people/12658
+FAST ID: https://fast.oclc.org/fast/1957536/
+Geni profile ID: https://www.geni.com/profile/index/6000000033967606244
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F121sl6wp
+WikiTree person ID: https://www.wikitree.com/wiki/Bendheim-15
+TMDB person ID: https://www.themoviedb.org/person/2923374
+Muziekweb performer ID: https://www.muziekweb.nl/Link/M00000199199/
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9811338762605606
+LibraryThing author ID: https://www.librarything.com/author/friedlandermargot
+Deutsche Biographie (GND) ID: https://www.deutsche-biographie.de/134100948.html#indexcontent
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007307311305171
+Terezín Memorial Database ID: https://www.pamatnik-terezin.cz/vezen/te-bendheim-margot
+SVKKL authority ID: https://ipac.svkkl.cz/arl-kl/cs/detail-kl_us_auth-0302637-Friedlander-Margot-19212025
+Mapping the Lives ID: https://www.mappingthelives.org/bio/f27c4d38-e01f-4693-80c1-41e290587d55
+Databazeknih.cz author ID: https://www.databazeknih.cz/autori/autor-27066
+CBDB.cz author ID: https://www.cbdb.cz/autor-17374
+WorldCat Entities ID: https://id.oclc.org/worldcat/entity/E39PBJhH4MfHgmhR4KgFVjwt8C
+museum-digital person/organization ID: https://term.museum-digital.de/md-de/persinst/41918
+Women in Resistance ID: https://www.frauen-im-widerstand-33-45.de/biografien/biografie/friedlaender-margot
+DDB person (GND) ID: https://www.deutsche-digitale-bibliothek.de/person/gnd/134100948
+JudaicaLink person (GND) ID: https://data.judaicalink.org/data/gnd/134100948
+‎Yale LUX ID: https://lux.collections.yale.edu/view/person%2Fe679fb58-3e42-4ed3-a6a2-2847f3b2c129
+FES digital collections entity ID: https://collections.fes.de/356567",,,,
+R148,"Label: Giorgetti
+Other labels: Джорджетти
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: dewiki: Giorgetti; frwiki: Giorgetti; itwiki: Giorgetti; ruwiki: Джорджетти
+Statements:
+  instance of: Wikimedia disambiguation page","Label: Giorgetti
+Other labels: Джорджетти; جيورجيتي; 乔格蒂; 喬格蒂
+Description: family name
+Also known as: Giorgetti; Giorgetti; Giorgetti; Giorgetti; Giorgetti; Giorgetti; Giorgetti; Giorgetti
+Wikipedia/Wikimedia pages: commonswiki: Category:Giorgetti (surname); enwiki: Giorgetti; lbwiki: Giorgetti
+Statements:
+  writing system: Latin script
+  Commons category: Giorgetti (surname)
+  language of work or name: Italian
+  native label: Giorgetti
+  Soundex: G623
+  Cologne phonetics: 4742
+Identifiers:
+  Géopatronyme ID: GIORGETTI
+  Wolfram Language entity code: Entity[""Surname"", ""Giorgetti""]
+  FactGrid item ID: China–Mongolia relations
+  Geneanet family name ID: GIORGETTI",,"Géopatronyme ID: https://www.filae.com/search?ln=GIORGETTI
+Wolfram Language entity code: https://www.wolframalpha.com/input/?i=Entity%5B%22Surname%22%2C%20%22Giorgetti%22%5D
+FactGrid item ID: https://database.factgrid.de/wiki/Item:Q1032304
+Geneanet family name ID: https://en.geneanet.org/surnames/GIORGETTI",,,,
+R149,"Label: Carnedd gron Rhiw Arw
+Description: round cairn in Monmouthshire, Wales, UK
+Wikipedia/Wikimedia pages: cywiki: Carnedd gron Rhiw Arw
+Statements:
+  instance of: round cairn
+  country: United Kingdom
+  located in the administrative territorial entity: Monmouthshire
+  OS grid reference: SO307271
+  coordinate location: 51.94, -3.01
+  historic county: Monmouthshire","Label: Rhiw Arw cairn
+Description: round cairn in the UK
+Statements:
+  instance of: round cairn
+  country: United Kingdom
+  coordinate location: 51.94, -3.01
+  heritage designation: scheduled monument
+Identifiers:
+  Cadw Monument ID: MM299",,Cadw Monument ID: MM299,,,,
+R150,"Label: Хрущёв
+Wikipedia/Wikimedia pages: ruwiki: Хрущёв","Label: Khrushchev
+Other labels: Chruszczow; Хрущов (значення); Хрущёв (значения); フルシチョフ; 흐루쇼프 (동음이의)
+Description: Wikipedia disambiguation page
+Wikipedia/Wikimedia pages: enwiki: Khrushchev (surname); jawiki: フルシチョフ; kowiki: 흐루쇼프 (동음이의); plwiki: Chruszczow; ruwiki: Хрущёв (значения); ukwiki: Хрущов (значення)
+Statements:
+  instance of: Wikimedia disambiguation page; family name",,,,,,
+R151,"Label: Frances Atkinson
+Other labels: ফ্রান্সেস অ্যাটকিনসন
+Statements:
+  instance of: human
+  sex or gender: female
+  child: George L'Estrange
+  family name: Atkinson
+  given name: Frances","Label: NN Peisley
+Statements:
+  instance of: human
+  sex or gender: female
+  father: Sir Francis Peisley
+  child: Henry L'Estrange
+  given name: unknown
+Identifiers:
+  genealogics.org person ID: I00748425",,genealogics.org person ID: https://www.genealogics.org/getperson.php?personID=I00748425&tree=LEO,,,,
+R152,"Label: Andrew Norman
+Description: britský lékař, autor biografií, populárně naučných knih
+Statements:
+  instance of: human
+  sex or gender: male
+  occupation: physician
+  date of birth: 1943
+  family name: Norman
+  given name: Andrew
+Identifiers:
+  ISNI: 0000000383879585
+  VIAF cluster ID: 271805939
+  GND ID: 1016812108
+  Library of Congress Authorities ID: n2001008674
+  IdRef ID: 079840019
+  NL CR AUT ID: xx0091211
+  National Library of Korea ID: KAC200808025
+  J9U entity ID: 987007351632405171","Label: Andrew Norman
+Other labels: অ্যান্ড্রু নরম্যান
+Description: Norman, Andrew John [Andy] (1943–2007), athletics administrator and agent
+Statements:
+  instance of: human
+  sex or gender: male
+  occupation: physician
+  date of birth: 1943
+  date of death: 2007
+  family name: Norman
+  given name: Andrew
+Identifiers:
+  ISNI: 0000000383879585
+  VIAF cluster ID: 271805939
+  GND ID: 1016812108
+  Library of Congress Authorities ID: n2001008674
+  Bibliothèque nationale de France ID: 14599238v
+  IdRef ID: 079840019
+  NL CR AUT ID: xx0091211
+  Oxford Dictionary of National Biography ID: 99106
+  National Library of Korea ID: KAC200808025
+  J9U entity ID: 987007351632405171
+  Databazeknih.cz author ID: 5465
+  CBDB.cz author ID: 79919
+  DDB person (GND) ID: 1016812108
+  ‎Yale LUX ID: person/0256a154-7a4c-47cf-9915-7d6df2e6425b","ISNI: https://isni.org/isni/0000000383879585
+VIAF cluster ID: https://viaf.org/en/viaf/271805939
+GND ID: http://d-nb.info/gnd/1016812108/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n2001008674
+IdRef ID: https://www.idref.fr/079840019
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0091211
+National Library of Korea ID: https://lod.nl.go.kr/page/KAC200808025
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007351632405171","ISNI: https://isni.org/isni/0000000383879585
+VIAF cluster ID: https://viaf.org/en/viaf/271805939
+GND ID: http://d-nb.info/gnd/1016812108/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n2001008674
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb14599238v
+IdRef ID: https://www.idref.fr/079840019
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0091211
+Oxford Dictionary of National Biography ID: http://www.oxforddnb.com/index/99106
+National Library of Korea ID: https://lod.nl.go.kr/page/KAC200808025
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007351632405171
+Databazeknih.cz author ID: https://www.databazeknih.cz/autori/autor-5465
+CBDB.cz author ID: https://www.cbdb.cz/autor-79919
+DDB person (GND) ID: https://www.deutsche-digitale-bibliothek.de/person/gnd/1016812108
+‎Yale LUX ID: https://lux.collections.yale.edu/view/person%2F0256a154-7a4c-47cf-9915-7d6df2e6425b",,,,
+R153,"Label: Respublika bolalar kutubxonasi
+Description: Oʻzbekistondagi markaziy bolalar kutubxonasi
+Wikipedia/Wikimedia pages: commonswiki: Category:Respublika bolalar kutubxonasi; uzwiki: Respublika bolalar kutubxonasi
+Statements:
+  instance of: library
+  country: Uzbekistan
+  image: Respublika bolalar kutubxonasi 01.jpg
+  located in the administrative territorial entity: Tashkent
+  Commons category: Respublika bolalar kutubxonasi
+  inception: 1965; 2023-08-31
+  coordinate location: 41.31, 69.29
+  street address: Yahyo Gʻulomov 47-uy/Яҳё Ғуломов 47-уй","Label: Respublika bolalar kutubxonasi
+Statements:
+  country: Uzbekistan
+  located in the administrative territorial entity: Mirzo Ulugbek district
+  heritage designation: object of tangible cultural heritage of Uzbekistan
+  directions: Yaxyo Gʻulomov koʻchasi, 47-uy
+Identifiers:
+  Wiki Loves Monuments ID: UZ-TK-0007",,Wiki Loves Monuments ID: UZ-TK-0007,,,,
+R154,"Label: Non-native fold of the putative VPS39 zinc finger domain
+Description: scientific article published in 2020
+Statements:
+  instance of: scholarly article
+  author: Benjamin G Butt; Stephen C. Graham
+  page(s): 154
+  language of work or name: English
+  volume: 5
+  publication date: 2020-08-12
+  published in: Wellcome Open Research
+  title: Non-native fold of the putative VPS39 zinc finger domain
+  author name string: Edward J. Scourfield
+Identifiers:
+  DOI: 10.12688/WELLCOMEOPENRES.16078.2
+  PubMed publication ID: 32724865","Label: Non-native fold of the putative VPS39 zinc finger domain
+Description: scientific article published on 01 July 2020
+Statements:
+  instance of: scholarly article
+  author: Benjamin G Butt; Stephen C. Graham
+  copyright license: Creative Commons Attribution 4.0 International
+  page(s): 154
+  language of work or name: English
+  volume: 5
+  publication date: 2020-07-01
+  published in: Wellcome Open Research
+  title: Non-native fold of the putative VPS39 zinc finger domain
+  author name string: Edward J Scourfield
+  cites work: Insights into herpesvirus assembly from the structure of the pUL7:pUL51 complex; ISOLDE: a physically realistic environment for model building into low-resolution electron-density maps; SNARE complex assembly and disassembly.; DIALS: implementation and evaluation of a new integration package.; MolProbity: More and better reference data for improved all-atom structure validation; VPS18 recruits VPS41 to the human HOPS complex via a RING-RING interaction; The C terminus of Pcf11 forms a novel zinc-finger structure that plays an essential role in mRNA 3'-end processing; Validation and correction of Zn-CysxHisy complexes.; Chaperoning SNARE assembly and disassembly; Membrane Tethering Complexes in the Endosomal System (+38 more)
+  copyright status: copyrighted
+Identifiers:
+  DOI: 10.12688/WELLCOMEOPENRES.16078.1
+  PubMed publication ID: 32724865
+  PMC publication ID: 7384125","DOI: https://doi.org/10.12688%2FWELLCOMEOPENRES.16078.2
+PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/32724865","DOI: https://doi.org/10.12688%2FWELLCOMEOPENRES.16078.1
+PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/32724865
+PMC publication ID: https://europepmc.org/articles/PMC7384125",,,,
+R155,"Label: Editorial: Informed consent
+Description: scientific article published on 17 March 2003
+Statements:
+  instance of: scholarly article
+  page(s): 73b-73
+  issue: 1
+  volume: 227
+  publication date: 2003-03-17
+  main subject: informed consent
+  published in: The Journal of the American Medical Association
+  title: Editorial: Informed consent
+  author name string: T. J. O'Donnell
+Identifiers:
+  DOI: 10.1001/JAMA.227.1.73B
+  PubMed publication ID: 4859630","Label: Editorial: Informed consent
+Description: scientific article published on January 1974
+Statements:
+  instance of: scholarly article
+  page(s): 73
+  language of work or name: English
+  issue: 1
+  volume: 227
+  publication date: 1974-01-01
+  main subject: informed consent
+  published in: The Journal of the American Medical Association
+  title: Editorial: Informed consent
+  author name string: T J O'Donnell
+Identifiers:
+  DOI: 10.1001/JAMA.1974.03230140043012
+  PubMed publication ID: 4859630","DOI: https://doi.org/10.1001%2FJAMA.227.1.73B
+PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/4859630","DOI: https://doi.org/10.1001%2FJAMA.1974.03230140043012
+PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/4859630",,,,
+R156,"Label: Category:Chess champions
+Other labels: Kategorija:Šachmatų čempionai; Категория:Чемпионы по шахматам; Категория:Шахмат буйынса чемпиондар; Категорія:Чемпіони з шахів
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: bawiki: Категория:Шахмат буйынса чемпиондар; ltwiki: Kategorija:Šachmatų čempionai; ruwiki: Категория:Чемпионы по шахматам; ukwiki: Категорія:Чемпіони з шахів
+Statements:
+  instance of: Wikimedia category
+  category combines topics: champion; chess tournament
+  category contains: human","Label: Kategorie:Mistryně v šachu
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: cswiki: Kategorie:Mistryně v šachu
+Statements:
+  instance of: Wikimedia category",,,,,,
+R157,"Label: skullcap
+Other labels: Kalot; Kalott; Patalakki; Scheitelkäppchen; barrete
+Description: any of several styles of close-fitting cap, covering only the crown of the head
+Also known as: kalotter; kalotje; mycka; тафья; ермолка
+Wikipedia/Wikimedia pages: commonswiki: Category:Skullcaps; dawiki: Kalot; fiwiki: Kalotti (päähine); nnwiki: Kalott; nowiki: Kalott; olowiki: Patalakki; svwiki: Kalott
+Statements:
+  image: Tashkent-National Uzbek skull-cap (4).jpg; Skullcap (cap).jpg
+  subclass of: cap
+  Commons category: Skullcaps
+  described by source: The Fairchild Books Dictionary of Fashion
+  ‎worn on: head
+Identifiers:
+  Art & Architecture Thesaurus ID: 300046125
+  Google Knowledge Graph ID: /g/11dyl5wf1
+  Europeana Fashion Vocabulary ID: 10196
+  Nomenclature for Museum Cataloging: 2262
+  Lex ID: kalot
+  RKD thesaurus ID: 65648
+  WordNet 3.1 Synset ID: 04239262-n","Label: Skullcap
+Other labels: スカルキャップ
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: enwiki: Skullcap
+Statements:
+  instance of: Wikimedia disambiguation page
+Identifiers:
+  KBpedia ID: Skullcap","Art & Architecture Thesaurus ID: https://vocab.getty.edu/page/aat/300046125
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11dyl5wf1
+Europeana Fashion Vocabulary ID: http://thesaurus.europeanafashion.eu/thesaurus/10196
+Nomenclature for Museum Cataloging: https://www.nomenclature.info/nom/2262
+Lex ID: https://wikidata-externalid-url.toolforge.org/?p=8313&url_prefix=https://lex.dk/&id=kalot
+RKD thesaurus ID: https://rkd.nl/en/explore/thesaurus?term=65648
+WordNet 3.1 Synset ID: https://en-word.net/view/synset/04239262-n",KBpedia ID: https://kbpedia.org/kko/rc/Skullcap,,,,
+R158,"Label: Bridget Clinton
+Description: 1537 - 12 Sep 1580
+Statements:
+  instance of: human
+  sex or gender: female
+  father: Edward Clinton, 1st Earl of Lincoln
+  mother: Elizabeth Blount
+  spouse: Robert Dymoke
+  child: Edward Dymoke
+  date of birth: 1537
+  date of death: 1580-09-12
+  sibling: Lady Katharine Clinton; Lady Margaret Clinton
+Identifiers:
+  WikiTree person ID: Clinton-926
+  Kindred Britain ID: I5685","Label: Bridget Clinton, Countess of Lincoln
+Other labels: Bridget Fiennes; ブリジット・クリントン
+Description: Peerage person ID=172114
+Also known as: Bridget Fiennes; Hon. Bridget Fiennes; Bridget Fiennes
+Wikipedia/Wikimedia pages: enwiki: Bridget Clinton, Countess of Lincoln
+Statements:
+  instance of: human
+  sex or gender: female
+  father: William Fiennes, 1st Viscount Saye and Sele
+  mother: Elizabeth Temple
+  spouse: Theophilus Clinton, 4th Earl of Lincoln
+  child: Lady Catharine Clinton; Lady Arabella Clinton; Margaret Clinton; Edward Clinton, Lord Clinton
+  date of birth: 1604
+  date of death: 1650
+  given name: Bridget
+  sibling: John Fiennes; Nathaniel Fiennes
+Identifiers:
+  genealogics.org person ID: I00125982
+  Google Knowledge Graph ID: /g/11fllbc4st
+  WikiTree person ID: Fiennes-30
+  Kindred Britain ID: I29965
+  WeRelate person ID: Bridget_Fiennes_(2)
+  The Peerage person ID: p17212.htm#i172114
+  Roglo person ID: p=bridget;n=fiennes","WikiTree person ID: https://www.wikitree.com/wiki/Clinton-926
+Kindred Britain ID: http://kindred.stanford.edu/#/kin/full/none/none/I5685","genealogics.org person ID: https://www.genealogics.org/getperson.php?personID=I00125982&tree=LEO
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11fllbc4st
+WikiTree person ID: https://www.wikitree.com/wiki/Fiennes-30
+Kindred Britain ID: http://kindred.stanford.edu/#/kin/full/none/none/I29965
+WeRelate person ID: https://www.werelate.org/wiki/Person:Bridget_Fiennes_%282%29
+The Peerage person ID: https://wikidata-externalid-url.toolforge.org/?p=4638&url_prefix=https://www.thepeerage.com/&id=p17212.htm%23i172114
+Roglo person ID: https://wikidata-externalid-url.toolforge.org/?p=7929&url_prefix=https://roglo.eu/roglo?&id=p%3Dbridget%3Bn%3Dfiennes",,,,
+R159,"Label: Johannes Mager
+Description: Dutch Righteous Among the Nations
+Statements:
+  instance of: human
+  sex or gender: male
+  country of citizenship: Kingdom of the Netherlands
+  award received: Righteous Among the Nations
+  date of birth: 1910-08-04
+  date of death: 1972-06-19
+  given name: Johannes
+Identifiers:
+  Righteous Among The Nations ID: 4043358","Label: Johannes Gerardus Mager
+Description: Nederlands politicus
+Also known as: J.G. Mager
+Wikipedia/Wikimedia pages: commonswiki: Category:Johannes Gerardus Mager
+Statements:
+  instance of: human
+  sex or gender: male
+  position held: municipal councillor of Rotterdam
+  occupation: politician
+  Commons category: Johannes Gerardus Mager
+  date of birth: 1910-08-04
+  date of death: 1972-06-19",Righteous Among The Nations ID: https://collections.yadvashem.org/en/righteous/4043358,,,,,
+R160,"Label: Terraces of Purgatory
+Other labels: Cornici del Purgatorio
+Description: subdivision of Purgatory in Dante's Divine Comedy
+Wikipedia/Wikimedia pages: itwiki: Cornici del Purgatorio
+Statements:
+  instance of: astrological concept
+  present in work: The Divine Comedy
+Identifiers:
+  Google Knowledge Graph ID: /g/120rsckn","Label: Cantos del Purgatorio, la Divina Comedia
+Description: കവിത
+Wikipedia/Wikimedia pages: eswiki: Cornisas del Purgatorio, la Divina Comedia
+Statements:
+  instance of: literary work
+  form of creative work: poem
+Identifiers:
+  Google Knowledge Graph ID: /g/12288rfr",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F120rsckn,Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F12288rfr,,,,
+R161,"Label: University of Montpellier
+Other labels: Fac Medecine; Monpeljė universitetas; Monpelye Universiteti; Montpellier Thai-ho̍k; Montpellier Üniversitesi
+Description: French university located in Montpellier (2022-)
+Also known as: L'Université de Montpellier; université de Montpellier; Université de Montpellier; Université de Montpellier; Université de Montpellier (2022-....); Université de Montpellier; Université Montpellier; Université de Montpellier (2022-....)
+Wikipedia/Wikimedia pages: arwiki: جامعة مونبلييه; arzwiki: جامعة مونبلييه; azbwiki: مونپلیه بیلیم‌یوردو; azwiki: Monpelye Universiteti; bewiki: Універсітэт Манпелье; cawiki: Universitat de Montpeller; cswiki: Université de Montpellier; dewiki: Universität Montpellier
+Statements:
+  instance of: university in France; Experimental Public Establishment (France)
+  country: France
+  image: Montpellier Faculte medecine.jpg
+  headquarters location: Montpellier
+  child organization or unit: Institut de Génétique Moléculaire de Montpellier; Centre d'écologie fonctionnelle et évolutive; Biochemistry and Plant Molecular Physiology; Institut de Génomique Fonctionnelle; Institut Européen des Membranes; Institut d'Electronique et des Systèmes; Institut des Biomolécules Max Mousseron; Institut Charles Gerhardt Montpellier; Institute for the Separation Chemistry in Marcoule; Institut des Sciences de l'Evolution de Montpellier (+18 more)
+  Commons category: Montpellier Universités
+  industry: higher education
+  member of: Mediterranean Universities Union; Coimbra Group; Couperin Consortium; European University Association; Renater; Coordination of French research universities; Languedoc Roussillon Universities; ORCID, Inc.; Agence universitaire de la Francophonie; European Open Science Cloud Association (+1 more)
+  archives at: Departmental archives of Hérault
+  chairperson: Philippe Augé
+  inception: 1289
+  coordinate location: 43.63, 3.86
+  official website: https://www.umontpellier.fr/
+  topic's main category: Category:University of Montpellier
+  professional collaborator: Institut Agro Montpellier
+  ranking: 382; 376; 327; 381; 422; 498; 448
+  replaces: University of Montpellier
+  official name: Université de Montpellier
+  legal form: public scientific, cultural or professional establishment
+  category of associated people: Category:University of Montpellier people
+Identifiers:
+  VIAF cluster ID: 6920163939427101160006
+  IdRef ID: 25843614X
+  X username: umontpellier
+  Facebook username: univmontpellier
+  UAI code: 0342321N
+  Encyclopædia Universalis ID: universite-de-montpellier
+  Quora topic ID: University-of-Montpellier
+  Ringgold ID: 27037
+  Google Maps Customer ID: 1517373875669273285
+  Canal-U channel ID: universite_de_montpellier
+  QS World University ID: universite-de-montpellier
+  Times Higher Education World University ID: montpellier-university
+  U-Multirank university ID: university-of-montpellier
+  EU Participant Identification Code: 888104744
+  JORFSearch organization ID: University of Montpellier
+  OpenAlex ID: (unlabelled)
+  Google Scholar organization ID: 12910636459127148143
+  Bluesky handle: umontpellier.bsky.social
+  SNARC ID: Golden Valley County
+  KISTI ID: K000198673","Label: University of Montpellier (1289-1969)
+Other labels: Université de Montpellier (1289-1969)
+Description: University of Montpellier from 1289 to 1969
+Also known as: University of Montpellier; University of Montpellier (1289-1969); Montpellier (Hérault) -- Université de Montpellier
+Statements:
+  instance of: university in France
+  country: France
+  located in the administrative territorial entity: Montpellier
+  inception: 1289
+  dissolved, abolished or demolished: 1969-11-23
+  replaced by: University of Montpellier 1; Montpellier 2 University; Paul-Valéry University (Montpellier, 1970-2024)
+Identifiers:
+  VIAF cluster ID: 121971354
+  GND ID: 2025027-7
+  Library of Congress Authorities ID: n50029680
+  Bibliothèque nationale de France ID: 12157765v
+  IdRef ID: 030091896
+  NACSIS-CAT author ID: DA07520789
+  Libraries Australia ID: 35359851
+  NL CR AUT ID: ko2003183533
+  BIBSYS ID: 90320948
+  Encyclopædia Britannica Online ID: topic/Universities-of-Montpellier-I-II-and-III
+  National Library of Greece ID: 132853
+  National Library of Brazil ID: 000378025
+  National Library of Poland MMS ID: 9810543618105606
+  FactGrid item ID: Pfaffenheim
+  Canadiana Name Authority ID: ncf10132308
+  J9U entity ID: 987007526225505171
+  Hill Museum & Manuscript Library ID: organization/869751544467
+  CiNii Research ID: 1140000791740971136
+  ‎Yale LUX ID: group/8ec4f811-53fa-460d-8ccb-28e853ccd2fd","VIAF cluster ID: https://viaf.org/en/viaf/6920163939427101160006
+IdRef ID: https://www.idref.fr/25843614X
+X username: https://syndication.twitter.com/srv/timeline-profile/screen-name/umontpellier
+Facebook username: https://www.facebook.com/univmontpellier
+UAI code: https://data.education.gouv.fr/pages/fiche-etablissement/?code_etab=0342321N
+Encyclopædia Universalis ID: https://www.universalis.fr/encyclopedie/universite-de-montpellier/
+Quora topic ID: https://www.quora.com/topic/University-of-Montpellier
+Ringgold ID: https://ido.ringgold.com/search/results?simple=27037
+Google Maps Customer ID: https://www.google.com/maps?cid=1517373875669273285
+Canal-U channel ID: https://www.canal-u.tv/producteurs/universite_de_montpellier
+QS World University ID: https://www.topuniversities.com/universities/universite-de-montpellier
+Times Higher Education World University ID: https://www.timeshighereducation.com/world-university-rankings/montpellier-university
+U-Multirank university ID: https://www.umultirank.org/study-at/university-of-montpellier-rankings/
+EU Participant Identification Code: https://cordis.europa.eu/datalab/datalab.php?lv=en&oid=888104744
+JORFSearch organization ID: https://jorfsearch.steinertriples.ch/Q776223
+OpenAlex ID: https://openalex.org/P4310311164
+Google Scholar organization ID: https://scholar.google.com/citations?view_op=view_org&org=12910636459127148143
+Bluesky handle: https://wikidata-externalid-url.toolforge.org/?p=12361&url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&id=umontpellier.bsky.social
+SNARC ID: https://snarc-llgc.wikibase.cloud/wiki/Item:Q48926
+KISTI ID: https://doi.or.kr/linking/data/search/org/K000198673","VIAF cluster ID: https://viaf.org/en/viaf/121971354
+GND ID: http://d-nb.info/gnd/2025027-7/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n50029680
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb12157765v
+IdRef ID: https://www.idref.fr/030091896
+NACSIS-CAT author ID: https://ci.nii.ac.jp/author/DA07520789
+Libraries Australia ID: https://viaf.org/processed/NLA|000035359851
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ko2003183533
+BIBSYS ID: https://authority.bibsys.no/authority/rest/authorities/html/90320948
+Encyclopædia Britannica Online ID: https://www.britannica.com/topic%2FUniversities-of-Montpellier-I-II-and-III
+National Library of Greece ID: https://catalogue.nlg.gr/cgi-bin/koha/opac-authoritiesdetail.pl?authid=132853
+National Library of Brazil ID: https://acervo.bn.gov.br/sophia_web/autoridade/detalhe/000378025
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9810543618105606
+FactGrid item ID: https://database.factgrid.de/wiki/Item:Q147712
+Canadiana Name Authority ID: https://viaf.org/processed/CAOONL|ncf10132308
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007526225505171
+Hill Museum & Manuscript Library ID: https://haf.vhmml.org/organization%2F869751544467
+CiNii Research ID: https://cir.nii.ac.jp/crid/1140000791740971136
+‎Yale LUX ID: https://lux.collections.yale.edu/view/group%2F8ec4f811-53fa-460d-8ccb-28e853ccd2fd",,,,
+R162,"Label: Connect with Jacob Soboroff
+Description: news program on MSNBC
+Also known as: MSNBC Live with Ali Velshi; Velshi; MSNBC Live with Ali Velshi; Velshi; Velshi; MSNBC Live with Ali Velshi
+Wikipedia/Wikimedia pages: enwiki: Velshi (TV program)
+Statements:
+  instance of: television program
+  logo image: Velshi logo.svg
+  original broadcaster: MS NOW
+  country of origin: United States
+  start time: 2017-06-05
+  official website: https://www.ms.now/velshi
+Identifiers:
+  Google Knowledge Graph ID: /g/11jff8ks0k","Label: Velshi & Ruhle
+Description: news program on MSNBC
+Wikipedia/Wikimedia pages: enwiki: Velshi & Ruhle
+Statements:
+  instance of: news program
+  cast member: Ali Velshi
+  presenter: Ali Velshi; Stephanie Ruhle
+  original broadcaster: MS NOW
+  country of origin: United States
+  official website: https://www.msnbc.com/velshi-ruhle
+  social media followers: 31686; 28972; 37348; 40234
+Identifiers:
+  IMDb ID: tt7006818
+  X username: VelshiRuhle
+  Facebook username: VelshiRuhle
+  Google Knowledge Graph ID: /g/11h3cbqbhz",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11jff8ks0k,"IMDb ID: https://web.archive.org/web/https://www.imdb.com/character/tt7006818/
+X username: https://syndication.twitter.com/srv/timeline-profile/screen-name/VelshiRuhle
+Facebook username: https://www.facebook.com/VelshiRuhle
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11h3cbqbhz",,,,
+R163,"Label: Kříž v Dlouhé Stropnici
+Also known as: Kříž v Dlouhé Stropnici
+Statements:
+  instance of: wayside cross
+  country: Czech Republic
+  located in the administrative territorial entity: Horní Stropnice
+  coordinate location: 48.75, 14.74
+  associated cadastral district: Dlouhá Stropnice
+Identifiers:
+  Drobné památky ID: 88201","Label: Památka u domu č.p. 67 v Dlouhé Stropnici
+Also known as: Památka u domu č.p. 67 v Dlouhé Stropnici
+Statements:
+  instance of: small monument
+  country: Czech Republic
+  located in the administrative territorial entity: Horní Stropnice
+  coordinate location: 48.75, 14.74
+  associated cadastral district: Dlouhá Stropnice
+Identifiers:
+  Drobné památky ID: 88202",Drobné památky ID: https://www.drobnepamatky.cz/node/88201,Drobné památky ID: https://www.drobnepamatky.cz/node/88202,,,,
+R164,"Label: Sahib Yunusov
+Wikipedia/Wikimedia pages: azwiki: Sahib Yunusov
+Statements:
+  instance of: human
+  field of work: petrochemistry
+  occupation: Institute of Petrochemical Processes of Azerbaijan
+Identifiers:
+  Google Scholar author ID: p0vb9PsAAAAJ
+  ResearchGate profile ID: Sahib-Yunusov","Label: petrochemistry
+Other labels: petrokeemia; Петрохимия; Сангкимиё; петрохимия; петрохімія
+Description: branch of geology
+Wikipedia/Wikimedia pages: etwiki: Petrokeemia; kkwiki: Петрохимия; kywiki: Петрохимия; ruwiki: Петрохимия; tgwiki: Сангкимиё; ukwiki: Петрохімія
+Statements:
+  instance of: branch of geology
+  part of: petrology
+  different from: petrochemistry; petrochemical industry
+Identifiers:
+  Google Knowledge Graph ID: /g/120trz11","Google Scholar author ID: https://scholar.google.com/citations?user=p0vb9PsAAAAJ
+ResearchGate profile ID: https://www.researchgate.net/profile/Sahib-Yunusov",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F120trz11,,,,
+R165,"Label: 1988 African Cup of Champions Clubs Final
+Wikipedia/Wikimedia pages: enwiki: 1988 African Cup of Champions Clubs Final
+Statements:
+  instance of: final
+  point in time: 1988
+  sport: association football","Label: نهائي كأس أفريقيا للأندية البطلة 1988
+Wikipedia/Wikimedia pages: arwiki: نهائي كأس أفريقيا للأندية البطلة 1988",,,,,,
+R166,"Label: A rare case of overlapping thoracic outlet syndrome attributed to an anatomical variation in the anterior scalene muscle: Diagnostic challenges and treatment approaches
+Description: scientific article published in April 2024
+Statements:
+  instance of: scholarly article
+  author: Huu Trung Quach
+  page(s): 1596-1607
+  language of work or name: English
+  issue: 4
+  volume: 19
+  publication date: 2024-04
+  number of pages: 12
+  published in: Radiology case reports
+  title: A rare case of overlapping thoracic outlet syndrome attributed to an anatomical variation in the anterior scalene muscle: Diagnostic challenges and treatment approaches
+  author name string: Thuan Quan Lam; Anh Dac-Quynh Nguyen; Thoai Minh Tran; Duc Van Hoang
+Identifiers:
+  DOI: 10.1016/J.RADCR.2024.01.029
+  Scopus EID: 2-s2.0-85184033022","Label: A rare case of overlapping thoracic outlet syndrome attributed to an anatomical variation in the anterior scalene muscle: Diagnostic challenges and treatment approaches
+Other labels: Một trường hợp hiếm gặp hội chứng chèn ép lối thoát ngực chồng lấp do biến thể giải phẫu cơ bậc thang trước: Thách thức chẩn đoán và phương pháp điều trị
+Description: scholarly article
+Statements:
+  instance of: scholarly article
+  author: Huu Trung Quach
+  page(s): 1596-1607
+  language of work or name: English
+  issue: 4
+  volume: 19
+  publication date: 2024-04
+  described at URL: https://www.sciencedirect.com/science/article/pii/S1930043324000268
+  published in: Radiology case reports
+  title: A rare case of overlapping thoracic outlet syndrome attributed to an anatomical variation in the anterior scalene muscle: Diagnostic challenges and treatment approaches
+  author name string: Thuan Quan Lam; Anh Dac-Quynh Nguyen; Thoai Minh Tran; Duc Van Hoang
+Identifiers:
+  DOI: 10.1016/J.RADCR.2024.01.029
+  PubMed publication ID: 38333903
+  Scopus EID: 2-s2.0-85184033022","DOI: https://doi.org/10.1016%2FJ.RADCR.2024.01.029
+Scopus EID: http://www.scopus.com/record/display.url?origin=inward&eid=2-s2.0-85184033022","DOI: https://doi.org/10.1016%2FJ.RADCR.2024.01.029
+PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/38333903
+Scopus EID: http://www.scopus.com/record/display.url?origin=inward&eid=2-s2.0-85184033022",,,,
+R167,"Label: Matthias Lehmann
+Other labels: Матиас Леман
+Description: French painter
+Wikipedia/Wikimedia pages: commonswiki: Category:Matthias Lehmann (comics artist); dewiki: Matthias Lehmann (Grafiker, 1978); frwiki: Matthias Lehmann
+Statements:
+  instance of: human
+  sex or gender: male
+  country of citizenship: France
+  occupation: illustrator; comics artist
+  employer: Libération; Le Monde; Siné Mensuel
+  signature: Signature lehmann.png
+  Commons category: Matthias Lehmann (comics artist)
+  date of birth: 1978
+  family name: Lehmann
+  given name: Matthias
+  languages spoken, written or signed: French
+  official blog URL: http://blocmatthias.blogspot.com/
+  copyright status as a creator: works protected by copyrights
+Identifiers:
+  ISNI: 0000000108785453
+  VIAF cluster ID: 22318327; 305407132
+  GND ID: 1037998642
+  Library of Congress Authorities ID: no2008062376
+  Bibliothèque nationale de France ID: 136205561
+  IdRef ID: 05661411X
+  Open Library ID: OL9158985A
+  National Library of Spain SpMaBN ID: XX5623819
+  NUKAT ID: n2008128289
+  CONOR.SI ID: 90367843
+  Google Knowledge Graph ID: /g/1214g71c
+  RERO ID (legacy): A026107434
+  BNB person ID (OBSOLETE): LehmannMatthias1978-
+  BD Gest' author ID: 4676
+  Canadiana Name Authority ID: ncf11875594
+  CANTIC ID: 981058599251606706
+  WorldCat Entities ID: E39PBJwMGTXxPJ47q3VRcVhfv3
+  ‎Yale LUX ID: person/f3613e3b-7da2-4176-baeb-de61f740462c","Label: Matthias Lehmann
+Description: French-Brazilian comics artist
+Statements:
+  instance of: human
+  image: Matthias Lehmann.jpg
+  place of birth: Paris
+  sex or gender: male
+  occupation: illustrator; comics artist
+  date of birth: 1978
+  family name: Lehmann
+  given name: Matthias
+Identifiers:
+  ISNI: 0000000355909986
+  VIAF cluster ID: 171985699
+  GND ID: 1012848132
+  Library of Congress Authorities ID: no2023076691
+  Bibliothèque nationale de France ID: 18010208s
+  IdRef ID: 262574322
+  BIBSYS ID: 1707991622429
+  ADAGP artist ID: matthias-lehmann-830090
+  Lambiek Comiclopedia artist ID: l/lehmann_matthias
+  Canadiana Name Authority ID: ncf13776212
+  WorldCat Entities ID: E39PBJyRv6FvJ96RHygywG67pP
+  DDB person (GND) ID: 1012848132
+  ‎Yale LUX ID: person/25e1ecd5-bc15-457f-8e97-5715f55dfcac","ISNI: https://isni.org/isni/0000000108785453
+VIAF cluster ID: https://viaf.org/en/viaf/305407132
+VIAF cluster ID: https://viaf.org/en/viaf/22318327
+GND ID: http://d-nb.info/gnd/1037998642/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/no2008062376
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb136205561
+IdRef ID: https://www.idref.fr/05661411X
+Open Library ID: https://openlibrary.org/books/OL9158985A.opds
+National Library of Spain SpMaBN ID: https://datos.bne.es/persona/XX5623819.html
+NUKAT ID: https://wikidata-externalid-url.toolforge.org/?p=1207&url_prefix=http://nukat.edu.pl/aut/&id=n2008128289
+CONOR.SI ID: https://plus-legacy.cobiss.net/cobiss/si/en/conor/90367843
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F1214g71c
+RERO ID (legacy): https://viaf.org/en/processed/RERO|A026107434
+BNB person ID (OBSOLETE): https://bnb.data.bl.uk/doc/person/LehmannMatthias1978-
+BD Gest' author ID: https://www.bedetheque.com/auteur-4676-BD-.html
+Canadiana Name Authority ID: https://viaf.org/processed/CAOONL|ncf11875594
+CANTIC ID: https://cantic.bnc.cat/registre/981058599251606706
+WorldCat Entities ID: https://id.oclc.org/worldcat/entity/E39PBJwMGTXxPJ47q3VRcVhfv3
+‎Yale LUX ID: https://lux.collections.yale.edu/view/person%2Ff3613e3b-7da2-4176-baeb-de61f740462c","ISNI: https://isni.org/isni/0000000355909986
+VIAF cluster ID: https://viaf.org/en/viaf/171985699
+GND ID: http://d-nb.info/gnd/1012848132/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/no2023076691
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb18010208s
+IdRef ID: https://www.idref.fr/262574322
+BIBSYS ID: https://authority.bibsys.no/authority/rest/authorities/html/1707991622429
+ADAGP artist ID: https://www.adagp.fr/en/identities/matthias-lehmann-830090
+Lambiek Comiclopedia artist ID: https://www.lambiek.net/artists/l%2Flehmann_matthias.htm
+Canadiana Name Authority ID: https://viaf.org/processed/CAOONL|ncf13776212
+WorldCat Entities ID: https://id.oclc.org/worldcat/entity/E39PBJyRv6FvJ96RHygywG67pP
+DDB person (GND) ID: https://www.deutsche-digitale-bibliothek.de/person/gnd/1012848132
+‎Yale LUX ID: https://lux.collections.yale.edu/view/person%2F25e1ecd5-bc15-457f-8e97-5715f55dfcac",,,,
+R168,"Label: Hervormde kerk
+Description: Ovezande
+Also known as: rijksmonumentnummer 10018
+Wikipedia/Wikimedia pages: nlwiki: Sint-Petrus-en-Pauluskerk (Ovezande)
+Statements:
+  instance of: church building
+  country: Netherlands
+  image: OvezandeKerkje2.jpg
+  located in the administrative territorial entity: Borsele
+  location: Ovezande
+  postal code: 4441AG
+  Commons category: Sint Petrus en Paulus (Ovezande)
+  coordinate location: 51.43, 3.82
+  located on street: Kerkplein
+  P727: 2020718/DR_10018
+  P969: Kerkplein 8
+  heritage designation: Rijksmonument
+  street address: Kerkplein 8
+Identifiers:
+  Rijksmonument ID: 10018","Label: Toren hervormde kerk
+Description: Ovezande
+Also known as: rijksmonumentnummer 10019
+Wikipedia/Wikimedia pages: commonswiki: Category:Sint Petrus en Paulus (Ovezande)
+Statements:
+  instance of: steeple
+  country: Netherlands
+  image: Toren - Ovezande - 20181380 - RCE.jpg
+  located in the administrative territorial entity: Borsele
+  location: Ovezande
+  postal code: 4441AA
+  Commons category: Sint Petrus en Paulus (Ovezande)
+  coordinate location: 51.43, 3.82
+  located on street: Hoofdstraat
+  P727: 2020718/DR_10019
+  P969: hoofdstraat 35
+  heritage designation: Rijksmonument
+  street address: hoofdstraat 35
+Identifiers:
+  Rijksmonument ID: 10019",Rijksmonument ID: https://monumentenregister.cultureelerfgoed.nl/monumenten/10018,Rijksmonument ID: https://monumentenregister.cultureelerfgoed.nl/monumenten/10019,,,,
+R169,"Label: Imre Ferenczi (etnografo)
+Description: hungara etnografo, folkloristo, instruisto, altlerneja instruisto
+Wikipedia/Wikimedia pages: eowiki: Imre Ferenczi (etnografo)","Label: Imre Ferenczi
+Other labels: Ferenczi Imre
+Description: Hungarian historian (1931–1989)
+Also known as: Ferenczi Imre
+Wikipedia/Wikimedia pages: huwiki: Ferenczi Imre (folklórkutató)
+Statements:
+  instance of: human
+  place of birth: Balmazújváros
+  place of death: Szeged
+  sex or gender: male
+  country of citizenship: Hungary
+  position held: full professor
+  occupation: ethnographer; ethnologist
+  place of burial: Central graveyard in Szeged
+  date of birth: 1931-01-06
+  date of death: 1989-05-08
+  family name: Ferenczi
+  given name: Imre
+Identifiers:
+  ISNI: 0000000118620847
+  VIAF cluster ID: 20042287
+  GND ID: 1141816776
+  Library of Congress Authorities ID: n85128439
+  NSZL (VIAF) ID: 000000019986
+  NSZL name authority ID: 207203
+  PIM authority ID: PIM54194
+  Canadiana Name Authority ID: ncf11291993
+  J9U entity ID: 987007261018405171
+  Magyar életrajzi lexikon ID: ABC03975/04382
+  WorldCat Entities ID: E39PBJxMjFcjtDCWQKDJ689CcP
+  ‎Yale LUX ID: person/2755f0a2-8c9e-4715-9af3-55f6be7d4f0b",,"ISNI: https://isni.org/isni/0000000118620847
+VIAF cluster ID: https://viaf.org/en/viaf/20042287
+GND ID: http://d-nb.info/gnd/1141816776/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n85128439
+NSZL (VIAF) ID: https://viaf.org/en/processed/NSZL%7C000000019986
+NSZL name authority ID: https://nektar.oszk.hu/auth/207203
+PIM authority ID: https://opac-nevter.pim.hu/hu/record/-/record/PIM54194
+Canadiana Name Authority ID: https://viaf.org/processed/CAOONL|ncf11291993
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007261018405171
+Magyar életrajzi lexikon ID: https://mek.oszk.hu/00300/00355/html/ABC03975%2F04382.htm
+WorldCat Entities ID: https://id.oclc.org/worldcat/entity/E39PBJxMjFcjtDCWQKDJ689CcP
+‎Yale LUX ID: https://lux.collections.yale.edu/view/person%2F2755f0a2-8c9e-4715-9af3-55f6be7d4f0b",,,,
+R170,"Label: Diego Correa
+Description: Peruvian rugby player
+Also known as: Diego Ricardo Correa Bravo
+Statements:
+  instance of: human
+  sex or gender: male
+  country of citizenship: Peru
+  occupation: rugby player
+  date of birth: 1989-11-20
+  sport: beach rugby
+  family name: Correa
+  given name: Diego; Ricardo
+  languages spoken, written or signed: Spanish
+  country for sport: Peru
+  second family name in Spanish name: Bravo
+Identifiers:
+  ‎InterSportStats athlete ID: 3000429197","Label: Diego Correa
+Wikipedia/Wikimedia pages: eswiki: Diego Correa
+Statements:
+  instance of: human
+  sex or gender: male
+  occupation: rugby union player
+  sport: rugby
+Identifiers:
+  ‎InterSportStats athlete ID: 3000429197",‎InterSportStats athlete ID: https://intersportstats.com/athletes/3000429197,‎InterSportStats athlete ID: https://intersportstats.com/athletes/3000429197,,,,
+R171,"Label: Point de ramollissement
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: frwiki: Point de ramollissement
+Statements:
+  instance of: Wikimedia disambiguation page","Label: Softening point
+Other labels: Erweichungspunkt RuK; Point de ramollissement bille et anneau; Punto di rammollimento; Temperatura mięknięcia; Метод кольца и шара
+Wikipedia/Wikimedia pages: arwiki: نقطة التلين; dewiki: Erweichungspunkt RuK; enwiki: Softening point; fawiki: نقطه نرم‌شوندگی; itwiki: Punto di rammollimento; plwiki: Temperatura mięknięcia; ruwiki: Метод кольца и шара
+Identifiers:
+  Freebase ID: /m/06wc9f7",,Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F06wc9f7,,,,
+R172,"Label: Pusa saimensis
+Other labels: Phoque marbré du lac Saimaa
+Description: species of mammal
+Wikipedia/Wikimedia pages: enwiki: Saimaa ringed seal; frwiki: Phoque marbré du lac Saimaa; specieswiki: Pusa saimensis
+Statements:
+  instance of: taxon
+  image: Pusa hispida saimensis 304551354.jpg
+  taxon rank: species
+  parent taxon: Pusa
+  taxon name: Pusa saimensis
+  Commons category: Pusa hispida saimensis
+  described at URL: https://marinemammalscience.org/science-and-publications/list-marine-mammal-species-subspecies/
+Identifiers:
+  ASM Mammal Diversity Database ID: 1006964","Label: Pusa saimensis
+Other labels: Fòca marbrat dau lac Saimao; Pusa hispida saimensis; Saimaa halkalı foku; Saimaa hüljes; Saimaa-Ringelrobbe
+Description: species of mammal
+Also known as: Phoca hispida saimensis; Pusa hispida saimensis; Phoca hispida saimensis; Saimaan hylje; Saimaan norppa; Pusa hispida saimensis; saimaanhylje; Саїмська кільчаста нерпа
+Wikipedia/Wikimedia pages: arwiki: فقمة سايما الحلقية; avkwiki: Spedol (Pusa hispida saimensis); azwiki: Sayma nerpası; bswiki: Saimanska prstenasta foka; commonswiki: Category:Pusa hispida saimensis; dewiki: Saimaa-Ringelrobbe; elwiki: Δακτυλιωτή φώκια της λίμνης Σάιμαα; enwiki: Pusa hispida saimensis
+Statements:
+  instance of: taxon
+  image: Pusa hispida saimensis ca 1956.jpg; Pusa hispida saimensis 304551354.jpg
+  taxon rank: subspecies
+  IUCN conservation status: endangered
+  parent taxon: Ringed Seal
+  taxon range map image: Phoca Hispida Saimensis Distribution.PNG
+  taxon name: Pusa hispida saimensis
+  Commons category: Pusa hispida saimensis
+  original combination: Phoca hispida saimensis
+  taxon common name: Saimaa-Ringelrobbe; Saimaa Ringed Seal; Сајменска фока; Сайменская нерпа; Saimenvikare; Саїмська кільчаста нерпа; Saimaa Seal; saimaannorppa
+Identifiers:
+  IUCN taxon ID: 41675
+  Freebase ID: /m/06mtvg
+  NCBI taxonomy ID: 248495
+  NL CR AUT ID: ph886259
+  ITIS TSN: 622064
+  BioLib taxon ID: 805966
+  Fossilworks taxon ID: 147306
+  GBIF-species-ID (before 2026 update): 5219371
+  WoRMS-ID for taxa: 255032
+  MSW ID: 14001073
+  NALT ID: 219666
+  YSO ID: 12477
+  UMLS CUI: C5727244
+  iNaturalist taxon ID: 531609
+  INSDC/RefSeq assembly accession number: GCA_947044825.1
+  YSA ID: Y101726
+  Finnish Biodiversity Information Facility's Species List ID: MX.289298
+  Yle topic ID: 18-219000
+  KBpedia ID: SaimaaRingedSeal
+  Catalogue of Life ID: 5KSQS",ASM Mammal Diversity Database ID: https://www.mammaldiversity.org/taxon/1006964,"IUCN taxon ID: https://www.iucnredlist.org/details/41675/0
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F06mtvg
+NCBI taxonomy ID: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=info&id=248495
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph886259
+ITIS TSN: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=622064
+BioLib taxon ID: https://www.biolib.cz/cz/taxon/id805966
+Fossilworks taxon ID: https://web.archive.org/web/0/http://www.fossilworks.org/cgi-bin/bridge.pl?a=taxonInfo&taxon_no=147306
+GBIF-species-ID (before 2026 update): https://www.gbif.org/species/5219371
+WoRMS-ID for taxa: https://www.marinespecies.org/aphia.php?p=taxdetails&id=255032
+MSW ID: http://www.departments.bucknell.edu/biology/resources/msw3/browse.asp?s=y&id=14001073
+NALT ID: https://lod.nal.usda.gov/nalt/219666
+YSO ID: https://www.yso.fi/onto/yso/p12477
+UMLS CUI: https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncim/C5727244
+iNaturalist taxon ID: https://inaturalist.org/taxa/531609
+INSDC/RefSeq assembly accession number: http://www.ebi.ac.uk/ena/data/view/GCA_947044825.1
+YSA ID: https://www.yso.fi/onto/ysa/Y101726
+Finnish Biodiversity Information Facility's Species List ID: http://tun.fi/MX.289298
+Yle topic ID: https://yle.fi/rss/t/18-219000/fi
+KBpedia ID: https://kbpedia.org/kko/rc/SaimaaRingedSeal
+Catalogue of Life ID: https://www.catalogueoflife.org/data/taxon/5KSQS
+Paleobiology Database taxon ID: https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=147306",,,,
+R173,"Label: caricaturist
+Other labels: Karikaturist; carecaturista; caricaturista; caricaturiste; cartwnydd dychanol
+Description: artist who draws comical or otherwise exaggerated visual cartoons
+Also known as: Karikaturistin; Schnellzeichner; autor komiksů; sarjakuvapiirtäjä; karikaturteknari; speimyndateknari; رسام كاريكاتير; كاريكاتيري
+Wikipedia/Wikimedia pages: arwiki: كاريكاتيري; astwiki: Caricaturista; azwiki: Karikaturçu; cawiki: Caricaturista; dewiki: Schnellzeichner; dewikinews: Kategorie:Karikaturist; eowiki: Karikaturisto; eswiki: Caricaturista
+Statements:
+  instance of: profession
+  subclass of: draftsperson; humorous cartoonist
+  Commons category: Caricaturists
+  field of this occupation: caricature
+  topic's main category: Category:Caricaturists
+  partially coincident with: gag cartoonist; humorous cartoonist
+  different from: cartoonist
+  has list: list of caricaturists
+  female form of label: karikaturistka; karikaturiste; كاريكاتيرية; caricaturiste; karikaturistka; קריקטוריסטית; Karikaturistin; Karikaturistin; caricaturista; карикатуристкиња (+6 more)
+  male form of label: Karikaturist; كاريكاتيري; карикатуриста; caricaturista; caricaturiste; karikaturistas; карикатурист
+Identifiers:
+  GND ID: 4232470-1; 4315151-6
+  BNCF Thesaurus ID: 26367
+  NL CR AUT ID: ph135273; ph1016838
+  Art & Architecture Thesaurus ID: 300025108
+  Dewey Decimal Classification: 741.5092
+  CPP-2010: 2651.3
+  Gran Enciclopèdia Catalana ID (former scheme): 0088731
+  YSO ID: 23186
+  Google Knowledge Graph ID: /g/12z656k__
+  FactGrid item ID: Gravity Corporation
+  RKD thesaurus ID: 47223
+  AniDB tag ID: 451
+  WordNet 3.1 Synset ID: 09915622-n
+  Provenio UUID: b3868666-0814-42fc-b4f0-5b30fd3c998d
+  Gran Enciclopèdia Catalana ID: caricaturista
+  museum-digital tag ID: 3084
+  ‎Yale LUX ID: concept/03f4e7cd-0a5f-4cdc-806e-3a71f90e1dcf","Label: Schnellzeichner
+Other labels: Caricaturista","GND ID: http://d-nb.info/gnd/4315151-6/about/marcxml
+GND ID: http://d-nb.info/gnd/4232470-1/about/marcxml
+BNCF Thesaurus ID: https://thes.bncf.firenze.sbn.it/termine.php?id=26367
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph135273
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph1016838
+Art & Architecture Thesaurus ID: https://vocab.getty.edu/page/aat/300025108
+Dewey Decimal Classification: 741.5092
+CPP-2010: 2651.3
+Gran Enciclopèdia Catalana ID (former scheme): https://www.enciclopedia.cat/ec-gec-0088731.xml
+YSO ID: https://www.yso.fi/onto/yso/p23186
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F12z656k__
+FactGrid item ID: https://database.factgrid.de/wiki/Item:Q484143
+RKD thesaurus ID: https://rkd.nl/en/explore/thesaurus?term=47223
+AniDB tag ID: https://anidb.net/tag/451
+WordNet 3.1 Synset ID: https://en-word.net/view/synset/09915622-n
+Provenio UUID: https://provenio.cz/records/b3868666-0814-42fc-b4f0-5b30fd3c998d
+Gran Enciclopèdia Catalana ID: https://www.enciclopedia.cat/gran-enciclopedia-catalana/caricaturista
+museum-digital tag ID: https://term.museum-digital.de/md-de/tag/3084
+‎Yale LUX ID: https://lux.collections.yale.edu/view/concept%2F03f4e7cd-0a5f-4cdc-806e-3a71f90e1dcf",,,,,
+R174,"Label: Categoria:Filmes infantis do México
+Description: Wikimedia category
+Statements:
+  instance of: Wikimedia category","Label: Category:Mexican children's films
+Other labels: بؤلمه:مکزیکلی اوشاقلار فیلملر; تصنيف:أفلام أطفال مكسيكية; زمرہ:میکسیکی بچوں کی فلمیں; വര്‍ഗ്ഗം:മെക്സിക്കൻ കുട്ടികളുടെ ചലച്ചിത്രങ്ങള്‍; 분류:멕시코의 어린이 영화
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: arwiki: تصنيف:أفلام أطفال مكسيكية; azbwiki: بؤلمه:مکزیکلی اوشاقلار فیلملر; enwiki: Category:Mexican children's films; kowiki: 분류:멕시코의 어린이 영화; ptwiki: Categoria:Filmes infantis do México; urwiki: زمرہ:میکسیکی بچوں کی فلمیں
+Statements:
+  instance of: Wikimedia category
+  category combines topics: film
+  category contains: film",,,,,,
+R175,"Label: Halkosaari (pulo sa Finlandia, Päijänne-Tavastland, Lahti, lat 61,39, long 25,36)
+Other labels: Halkosaari
+Description: island in Päijänne Tavastia, Finland
+Wikipedia/Wikimedia pages: cebwiki: Halkosaari (pulo sa Finland, Päijänne-Tavastland, Lahti, lat 61,39, long 25,36); svwiki: Halkosaari (ö i Päijänne-Tavastland, Lahtis, lat 61,39, long 25,36)
+Statements:
+  instance of: island
+  country: Finland
+  located in the administrative territorial entity: Päijät-Häme
+  coordinate location: 61.39, 25.36
+Identifiers:
+  GeoNames ID: 10074836
+  NLS Geographic Names Register Place ID: 10324919","Label: Halkosaari
+Description: Päijänteen saari Padasjoella
+Wikipedia/Wikimedia pages: fiwiki: Halkosaari (Padasjoki)
+Statements:
+  instance of: island
+  country: Finland
+  located in the administrative territorial entity: Padasjoki
+  located in or next to body of water: Päijänne
+  coordinate location: 61.39, 25.35
+  area: 6.25 hectare","GeoNames ID: https://www.geonames.org/10074836
+NLS Geographic Names Register Place ID: http://paikkatiedot.fi/so/1000772/10324919",,,,,
+R176,"Label: Category:Philias
+Other labels: Categoria:Filias; Category:フィリア; Category:癖; Categoría:Filias; Категория:Филии
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: be_x_oldwiki: Катэгорыя:Філіі; enwiktionary: Category:Philias; eswiki: Categoría:Filias; ptwiki: Categoria:Filias; zhwiktionary: Category:癖
+Statements:
+  instance of: Wikimedia category
+  category's main topic: philia","Label: Категория:Филиалы
+Other labels: Катэгорыя:Філіі
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: ruwiki: Категория:Филиалы
+Statements:
+  instance of: Wikimedia category",,,,,,
+R177,"Label: credit organization (business in Russia)
+Other labels: establiment creditici de Rússia; kreditna organizacija (poslovanje v Rusiji); Насыя уюму; кредитная организация
+Description: specific type of business organization, which was granted a right to perform banking operations by Central Bank of Russia
+Also known as: кредитная организация (Россия); кредитная организация (РФ)
+Wikipedia/Wikimedia pages: ruwiki: Кредитная организация
+Statements:
+  instance of: type of legal entity in Russia
+  country: Russia
+  authority: Central Bank of Russia
+  applies to jurisdiction: Russia
+Identifiers:
+  Google Knowledge Graph ID: /g/11bc65crsh","Label: credit institution
+Other labels: Kredit təşkilatı; Kreditinstitut; Kreditna institucija; Kredito įstaiga; ente creditizio
+Description: enterprise whose primary activity is banking and credit provision
+Also known as: Geldinstitut; кредитное учреждение; КО; institución crediticia; institucion crediticia; institución de crédito; kreditu erakunde; kreditanstalt
+Wikipedia/Wikimedia pages: azwiki: Kredit təşkilatı; dewiki: Kreditinstitut; elwiki: Ιδιωτική τράπεζα; etwiki: Krediidiasutus; euwiki: Kreditu-erakunde; frwiki: Établissement de crédit; gawiki: Institiúid creidmheasa; hrwiki: Kreditna institucija
+Statements:
+  instance of: legal term or legal concept
+  subclass of: financial institution
+  industry: financial sector
+  equivalent class: https://schema.org/BankOrCreditUnion
+  properties for this type: (unlabelled)
+Identifiers:
+  GND ID: 4165579-5
+  YSO ID: 1454
+  Google Knowledge Graph ID: /g/121j1q2r; /g/121kwlz4
+  EuroVoc ID: 3246
+  museum-digital tag ID: 11975",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11bc65crsh,"GND ID: http://d-nb.info/gnd/4165579-5/about/marcxml
+YSO ID: https://www.yso.fi/onto/yso/p1454
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F121kwlz4
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F121j1q2r
+EuroVoc ID: https://op.europa.eu/en/web/eu-vocabularies/concept/-/resource?uri=http://eurovoc.europa.eu/3246
+museum-digital tag ID: https://term.museum-digital.de/md-de/tag/11975",,,,
+R178,"Label: Category:Aoimori Railway Line
+Other labels: 분류:아오이모리 철도선
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: enwiki: Category:Aoimori Railway Line
+Statements:
+  instance of: Wikimedia category
+  category's main topic: Aoimori Railway Line
+  Commons category: Aoimori Railway","Label: 분류:아오이모리 철도
+Other labels: Category:青い森鉄道; Category:青森鐵道; Kategorio:Fervojo Aojmori
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: commonswiki: Category:Aoimori Railway; eowiki: Kategorio:Fervojo Aojmori; jawiki: Category:青い森鉄道; kowiki: 분류:아오이모리 철도; zhwiki: Category:青森鐵道
+Statements:
+  instance of: Wikimedia category
+  category's main topic: Aoimori Railway Company
+  Commons category: Aoimori Railway",,,,,,
+R179,"Label: Category:Sports organisations established in 1968
+Other labels: Categoria:Organizações esportivas fundadas em 1968; Categorie:Sportorganisatie opgericht in 1968; Category:1968年建立的體育組織; Thể loại:Tổ chức thể thao thành lập năm 1968; تصنيف:منظمات رياضية تأسست في 1968
+Description: Wikimedia category
+Also known as: تصنيف:منظمات رياضية تأسست في ١٩٦٨
+Wikipedia/Wikimedia pages: arwiki: تصنيف:منظمات رياضية تأسست في 1968; enwiki: Category:Sports organizations established in 1968; fawiki: رده:سازمان‌های ورزشی بنیان‌گذاری‌شده در ۱۹۶۸ (میلادی); kowiki: 분류:1968년 설립된 스포츠 단체; ptwiki: Categoria:Organizações esportivas fundadas em 1968; urwiki: زمرہ:1968ء میں قائم ہونے والی کھیلوں کی تنظیمیں; viwiki: Thể loại:Tổ chức thể thao thành lập năm 1968; zhwiki: Category:1968年建立的體育組織
+Statements:
+  instance of: Wikimedia category","Label: Kategori:1968'de kurulan spor kuruluşları
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: trwiki: Kategori:1968'de kurulan spor kuruluşları
+Statements:
+  instance of: Wikimedia category",,,,,,
+R180,"Label: Kutacane
+Other labels: Kota Kutacane; Kuta Cane; Kutacanė; クタケーン
+Description: kelurahan
+Also known as: Kutacane, Aceh Tenggara; Kutatjane; Kotatjane; Kutacane; Kota Cane; Koetatjane
+Wikipedia/Wikimedia pages: enwiki: Kutacane; idwiki: Kutacane (kota); ltwiki: Kutacanė; minwiki: Kutacane; nlwiki: Kuta Cane
+Statements:
+  instance of: kelurahan
+  country: Indonesia
+  located in the administrative territorial entity: North Sumatra; Babussalam
+  coordinate location: 3.5, 97.8
+Identifiers:
+  Freebase ID: /m/02z029v
+  GeoNames ID: 1214815","Label: Kutancane
+Wikipedia/Wikimedia pages: enwikivoyage: Kutacane
+Statements:
+  country: Indonesia","Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F02z029v
+GeoNames ID: https://www.geonames.org/1214815",,,,,
+R181,"Label: Парраль
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: ruwiki: Парраль
+Statements:
+  instance of: Wikimedia disambiguation page","Label: Parral
+Other labels: פראל
+Description: Wikimedia disambiguation page
+Wikipedia/Wikimedia pages: cebwiki: Parral; dewiki: Parral; enwiki: Parral; eswiki: Parral; frwiki: Parral; nlwiki: Parral; nowiki: Parral; ptwiki: Parral (desambiguação)
+Statements:
+  instance of: Wikimedia disambiguation page
+  different from: Parral",,,,,,
+R182,"Label: Sandbanks Hotel
+Description: hotel in het Verenigd Koninkrijk
+Wikipedia/Wikimedia pages: commonswiki: Category:Haven Hotel, Sandbanks
+Statements:
+  instance of: hotel
+  country: United Kingdom
+  Commons category: Haven Hotel, Sandbanks
+  coordinate location: 50.69, -1.93
+  historic county: Dorset
+Identifiers:
+  GeoNames ID: 6518522","Label: Haven Hotel
+Description: hotel in het Verenigd Koninkrijk
+Wikipedia/Wikimedia pages: enwiki: Haven Hotel
+Statements:
+  instance of: hotel
+  country: United Kingdom
+  image: Sandbanks HavenPoint.jpg
+  coordinate location: 50.68, -1.95
+  official website: http://www.fjbhotels.co.uk/haven-hotel/
+  floors above ground: 3
+  historic county: Dorset",GeoNames ID: https://www.geonames.org/6518522,,,,,
+R183,"Label: John Martin
+Other labels: জন মার্টিন
+Statements:
+  instance of: human
+  sex or gender: male
+  award received: Guggenheim Fellowship
+  date of birth: 1951
+  given name: John
+  P7859: lccn-n2003036504
+Identifiers:
+  ISNI: 0000 0001 1828 1232
+  VIAF cluster ID: 161899122; 98036953
+  GND ID: 123068967
+  Library of Congress Authorities ID: n2003036504
+  Bibliothèque nationale de France ID: 12524129p
+  IdRef ID: 092739083; 034490108
+  NACSIS-CAT author ID: DA07455202; DA14010873
+  NL CR AUT ID: jx20090903009
+  Nationale Thesaurus voor Auteursnamen ID: 113302916
+  BIBSYS ID: 3022900
+  NUKAT ID: n2006009448
+  NSK (VIAF) ID: 000476673
+  FAST ID: 1579520
+  RERO ID (legacy): 02-A003566452
+  BNB person ID (OBSOLETE): MartinJohn1951-
+  Guggenheim fellows ID: john-j-martin
+  National Library of Poland MMS ID: 9810614994805606
+  National Library of Lithuania ID: LNB:BVtG;=Bp
+  Vatican Library VcBA ID: 495/313991
+  Canadiana Name Authority ID: ncf11344263","Label: John Jeffries Martin
+Other labels: جون جيفريز مارتن
+Description: American historian
+Wikipedia/Wikimedia pages: arzwiki: جون جيفريز مارتن; enwiki: John Jeffries Martin
+Statements:
+  instance of: human
+  place of birth: St. Simons
+  sex or gender: male
+  educated at: St. Paul's School; Harvard University
+  occupation: historian
+  employer: Duke University
+  date of birth: 1951
+  given name: John
+  P7859: lccn-n89616689
+Identifiers:
+  ISNI: 0000 0001 0859 5051
+  VIAF cluster ID: 98036953
+  Library of Congress Authorities ID: n89616689
+  Bibliothèque nationale de France ID: 12524129p
+  IdRef ID: 034490108
+  Freebase ID: /m/05wv85l
+  NL CR AUT ID: jx20090903009
+  Nationale Thesaurus voor Auteursnamen ID: 113302916
+  NUKAT ID: n2005028519
+  Pontificia Università della Santa Croce ID: 50758
+  National Library of Poland MMS ID: 9810614994805606
+  Vatican Library VcBA ID: 495/313991
+  Unione Romana Biblioteche Scientifiche ID: 267174
+  American Academy in Rome ID: 12435320","ISNI: https://isni.org/isni/0000%200001%201828%201232
+VIAF cluster ID: https://viaf.org/en/viaf/161899122
+VIAF cluster ID: https://viaf.org/en/viaf/98036953
+GND ID: http://d-nb.info/gnd/123068967/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n2003036504
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb12524129p
+IdRef ID: https://www.idref.fr/034490108
+IdRef ID: https://www.idref.fr/092739083
+NACSIS-CAT author ID: https://ci.nii.ac.jp/author/DA07455202
+NACSIS-CAT author ID: https://ci.nii.ac.jp/author/DA14010873
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jx20090903009
+Nationale Thesaurus voor Auteursnamen ID: https://data.bibliotheken.nl/doc/thes/113302916.json
+BIBSYS ID: https://authority.bibsys.no/authority/rest/authorities/html/3022900
+NUKAT ID: https://wikidata-externalid-url.toolforge.org/?p=1207&url_prefix=http://nukat.edu.pl/aut/&id=n2006009448
+NSK (VIAF) ID: https://viaf.org/en/processed/NSK|000476673
+FAST ID: https://fast.oclc.org/fast/1579520/
+RERO ID (legacy): https://viaf.org/en/processed/RERO|02-A003566452
+BNB person ID (OBSOLETE): https://bnb.data.bl.uk/doc/person/MartinJohn1951-
+Guggenheim fellows ID: https://www.gf.org/fellows/john-j-martin/
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9810614994805606
+National Library of Lithuania ID: https://wikidata-externalid-url.toolforge.org/?p=7699&url_prefix=https://viaf.org/processed/LIH%7C&id=LNB%3ABVtG%3B%3DBp
+Vatican Library VcBA ID: https://wikidata-externalid-url.toolforge.org/?p=8034&url_prefix=https://opac.vatlib.it/auth/detail/&id=495%2F313991
+Canadiana Name Authority ID: https://viaf.org/processed/CAOONL|ncf11344263
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007265036105171
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007375482405171
+IxTheo authority ID: https://ixtheo.de/AuthorityRecord/283783648","ISNI: https://isni.org/isni/0000%200001%200859%205051
+VIAF cluster ID: https://viaf.org/en/viaf/98036953
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n89616689
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb12524129p
+IdRef ID: https://www.idref.fr/034490108
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F05wv85l
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jx20090903009
+Nationale Thesaurus voor Auteursnamen ID: https://data.bibliotheken.nl/doc/thes/113302916.json
+NUKAT ID: https://wikidata-externalid-url.toolforge.org/?p=1207&url_prefix=http://nukat.edu.pl/aut/&id=n2005028519
+Pontificia Università della Santa Croce ID: https://catalogo.pusc.it/cgi-bin/koha/opac-authoritiesdetail.pl?authid=50758
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9810614994805606
+Vatican Library VcBA ID: https://wikidata-externalid-url.toolforge.org/?p=8034&url_prefix=https://opac.vatlib.it/auth/detail/&id=495%2F313991
+Unione Romana Biblioteche Scientifiche ID: http://koha-urbs.reteurbs.org/cgi-bin/koha/opac-authoritiesdetail.pl?authid=267174
+American Academy in Rome ID: https://library.aarome.org/cgi-bin/koha/opac-authoritiesdetail.pl?authid=12435320",,,,
+R184,"Label: عواد
+Other labels: عواد باع أرضه
+Statements:
+  instance of: operetta
+  director: Anwar Al-Mashri
+  country of origin: Egypt","Label: عواد باع ارضه
+Wikipedia/Wikimedia pages: arzwiki: عواد باع ارضه
+Statements:
+  instance of: musical work/composition",,,,,,
+R185,"Label: Thank you to the outgoing editorial team
+Description: article by Helen Dickinson et al published 9 August 2011 in Journal of Health, Organization and Management
+Statements:
+  instance of: scholarly article
+  language of work or name: English
+  issue: 4
+  volume: 25
+  publication date: 2011-08-09
+  published in: Journal of Health, Organization and Management
+  title: Thank you to the outgoing editorial team
+  author name string: Helen Dickinson; Suzanne Robinson; Russell Mannion; Iestyn Williams
+Identifiers:
+  DOI: 10.1108/JHOM.2011.02525DAA.001
+  PubMed publication ID: 21845980","Label: Mind the gap: policy and practice in the reform of healthcare.
+Description: scientific article published in January 2011
+Statements:
+  instance of: scholarly article; editorial
+  author: Helen Dickinson
+  page(s): 244-246
+  language of work or name: English
+  issue: 3
+  volume: 25
+  publication date: 2011-01-01
+  main subject: reform
+  number of pages: 3
+  published in: Journal of Health, Organization and Management
+  title: Mind the gap: policy and practice in the reform of healthcare
+  author name string: Ross Millar; Michael West
+Identifiers:
+  PubMed publication ID: 21845980","DOI: https://doi.org/10.1108%2FJHOM.2011.02525DAA.001
+PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/21845980",PubMed publication ID: https://pubmed.ncbi.nlm.nih.gov/21845980,,,,
+R186,"Label: muddy buddies
+Description: 2x44 of pupstruction","Label: The Petsburg Kite Festival / Muddy Buddies
+Description: episode of Pupstruction (S2 E22)
+Statements:
+  instance of: television series episode
+  follows: Pet's Peak / Toolin' Around
+  followed by: Monster Truck Pups / Lickety Surprise
+  part of the series: Pupstruction
+  publication date: 2025-07-18
+  title: The Petsburg Kite Festival / Muddy Buddies
+  season: Pupstruction, season 2",,,,,,
+R187,"Label: Uuden Musiikin Kilpailu 2017
+Other labels: 2017 Eurovision Şarkı Yarışması'nda Finlandiya; 2017-a Uuden Musiikin Kilpailu; Finland op het Eurovisiesongfestival 2017; Finlande au Concours Eurovision de la chanson 2017; Uuden Musiikin Kilpailu (2017)
+Description: 6th Finnish music competition and preliminary rounds for Eurovision Song Contest
+Also known as: UMK 2017; UMK2017; UMK17; Tävlingen för ny musik 2017; UMK2017; UMK17; UMK 2017; 6. Uuden Musiikin Kilpailu
+Wikipedia/Wikimedia pages: dewiki: Uuden Musiikin Kilpailu 2017; fiwiki: Uuden Musiikin Kilpailu 2017; huwiki: Uuden Musiikin Kilpailu (2017); itwiki: Uuden Musiikin Kilpailu 2017
+Statements:
+  instance of: recurring event edition
+  country: Finland
+  part of the series: Uuden Musiikin Kilpailu
+  point in time: 2017
+  number of participants: 10
+  duration: 120 minute
+Identifiers:
+  IMDb ID: tt9841686
+  Kinopoisk film ID: 1359561
+  Google Knowledge Graph ID: /g/11c5s2374y","Label: Finland in the Eurovision Song Contest 2017
+Other labels: 2017 Eurovision Şarkı Yarışması'nda Finlandiya; Finland i Eurovision Song Contest 2017; Finland op het Eurovisiesongfestival 2017; Finlande au Concours Eurovision de la chanson 2017; Finlandia all'Eurovision Song Contest  2017
+Wikipedia/Wikimedia pages: commonswiki: Category:Finland in the Eurovision Song Contest 2017; enwiki: Finland in the Eurovision Song Contest 2017; frwiki: Finlande au Concours Eurovision de la chanson 2017; nlwiki: Finland op het Eurovisiesongfestival 2017; nowiki: Finland i Eurovision Song Contest 2017; ruwiki: Финляндия на «Евровидении-2017»; svwiki: Finland i Eurovision Song Contest 2017; trwiki: 2017 Eurovision Şarkı Yarışması'nda Finlandiya
+Statements:
+  instance of: Finland in the Eurovision Song Contest
+  country: Finland
+  follows: Finland in the Eurovision Song Contest 2016
+  followed by: Finland in the Eurovision Song Contest 2018
+  Commons category: Finland in the Eurovision Song Contest 2017
+  point in time: 2017
+  participant in: Eurovision Song Contest 2017
+Identifiers:
+  Google Knowledge Graph ID: /g/11b_2knv1t","IMDb ID: https://web.archive.org/web/https://www.imdb.com/character/tt9841686/
+Kinopoisk film ID: https://www.kinopoisk.ru/film/1359561/
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11c5s2374y",Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11b_2knv1t,,,,
+R188,"Label: Ventspils State Gymnasium No.1
+Other labels: Ventspils Valsts 1. ģimnāzija
+Description: school in Ventspils, Latvia
+Also known as: Ventspils Gymnasium No.1; Ventspils 1. ģimnāzija; VV1Ģ
+Wikipedia/Wikimedia pages: enwiki: Ventspils Gymnasium No.1
+Statements:
+  instance of: school
+  country: Latvia
+  image: Ventspils Gymnasium No. 1, May 2014.jpg
+  founder: Teodors Grīnbergs
+  located in the administrative territorial entity: Ventspils
+  postal code: LV-3601
+  inception: 1918
+  official website: http://gym.ventspils.lv/gym1/
+Identifiers:
+  VIAF cluster ID: 305096643
+  Freebase ID: /m/010pqd09","Label: Ventspils Valsts 1. ģimnāzija
+Wikipedia/Wikimedia pages: lvwiki: Ventspils Valsts 1. ģimnāzija
+Statements:
+  country: Latvia
+  image: Ventspils ģimnāzija.jpg
+  located in the administrative territorial entity: Ventspils
+  inception: 1911
+  coordinate location: 57.4, 21.57
+  heritage designation: local architectural monument
+  appears in the heritage monument list: Cultural heritage monuments in Ventspils
+  street address: Kuldīgas iela 1
+Identifiers:
+  Latvian cultural heritage register ID: 8951","VIAF cluster ID: https://viaf.org/en/viaf/305096643
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F010pqd09",Latvian cultural heritage register ID: https://mantojums.lv/8951,,,,
+R189,"Label: Autor:Roman Melodul
+Description: auteur
+Wikipedia/Wikimedia pages: rowikisource: Autor:Roman Melodul
+Statements:
+  instance of: human
+  occupation: author","Label: Romanos the Melodist
+Other labels: Romain le Mélode; Roman Melod; Roman Melodist; Roman Melodul; Roman Pieśniarz
+Description: Greek hymnographer
+Also known as: Roman Melodos; Romain le Melode; Romano el Meloda; Romano el Melodo; Romano el Melodioso; Romanus Melodus; Romanos melodos; Romano il Melodo
+Wikipedia/Wikimedia pages: cawiki: Romà el Melode; commonswiki: Category:Romanos the Melodist; dewiki: Romanos Melodos; elwiki: Ρωμανός ο Μελωδός; enwiki: Romanos the Melodist; eswiki: Romano el Méloda; fiwiki: Romanos Melodos; frwiki: Romain le Mélode
+Statements:
+  instance of: human
+  image: 1649. Пакроў.jpg
+  place of birth: Homs
+  place of death: Constantinople
+  sex or gender: male
+  country of citizenship: Byzantine Empire
+  occupation: hymnwriter
+  Commons category: Romanos the Melodist
+  canonization status: The Venerable
+  date of birth: 0490; 0485
+  date of death: 0556; 0556
+  given name: Romano; Romanus; Romain
+  feast day: October 1
+  P1273: a10149090
+  described by source: Encyclopædia Britannica 11th edition
+  languages spoken, written or signed: Ancient Greek
+  P6656: 48525
+  writing language: Ancient Greek
+  P7859: lccn-n50082733; viaf-60327102
+Identifiers:
+  ISNI: 0000 0000 7976 2331
+  VIAF cluster ID: 198679898; 324145857894323020803; 357159397587819302785; 841145857055822921388
+  GND ID: 118791087; 1089216572
+  Library of Congress Authorities ID: n50082733
+  Bibliothèque nationale de France ID: 12157743j
+  IdRef ID: 067720056
+  NDL Authority ID: 00819825
+  SBN author ID: IT\ICCU\VIAV\089845
+  Libraries Australia ID: 35833295
+  MusicBrainz artist ID: ce2f72e2-e2a6-41dc-8ab0-ffe602e0cb02
+  Freebase ID: /m/08gd04
+  Open Library ID: OL270912A
+  NL CR AUT ID: xx0030996
+  SELIBR ID: 197859
+  National Library of Spain SpMaBN ID: XX935572
+  Nationale Thesaurus voor Auteursnamen ID: 06880699X
+  BIBSYS ID: 95004533
+  Vatican Library ID (former scheme): ADV10210339
+  NLA Trove people ID: 1108035
+  NSK (VIAF) ID: 000536543",,"ISNI: https://isni.org/isni/0000%200000%207976%202331
+VIAF cluster ID: https://viaf.org/en/viaf/841145857055822921388
+VIAF cluster ID: https://viaf.org/en/viaf/324145857894323020803
+VIAF cluster ID: https://viaf.org/en/viaf/198679898
+VIAF cluster ID: https://viaf.org/en/viaf/357159397587819302785
+GND ID: http://d-nb.info/gnd/118791087/about/marcxml
+GND ID: http://d-nb.info/gnd/1089216572/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/n50082733
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb12157743j
+IdRef ID: https://www.idref.fr/067720056
+NDL Authority ID: https://id.ndl.go.jp/auth/ndlna/00819825
+SBN author ID: http://id.sbn.it/bid/IT%5CICCU%5CVIAV%5C089845
+Libraries Australia ID: https://viaf.org/processed/NLA|000035833295
+MusicBrainz artist ID: https://musicbrainz.org/artist/ce2f72e2-e2a6-41dc-8ab0-ffe602e0cb02
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F08gd04
+Open Library ID: https://openlibrary.org/books/OL270912A.opds
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0030996
+SELIBR ID: https://libris.kb.se/auth/197859
+National Library of Spain SpMaBN ID: https://datos.bne.es/persona/XX935572.html
+Nationale Thesaurus voor Auteursnamen ID: https://data.bibliotheken.nl/doc/thes/06880699X.json
+BIBSYS ID: https://authority.bibsys.no/authority/rest/authorities/html/95004533
+Vatican Library ID (former scheme): https://web.archive.org/web/*/https://viaf.org/processed/BAV|ADV10210339
+NLA Trove people ID: https://nla.gov.au/nla.party-1108035
+NSK (VIAF) ID: https://viaf.org/en/processed/NSK|000536543
+University of Barcelona authority ID (former scheme): https://web.archive.org/web/*/https://crai.ub.edu/sites/default/files/autoritats/permanent/a1093453
+CERL Thesaurus ID: https://data.cerl.org/thesaurus/cnp00589013
+LibriVox author ID: https://librivox.org/author/10230
+Discogs artist ID: https://www.discogs.com/artist/2842410
+FAST ID: https://fast.oclc.org/fast/1844600/
+Great Russian Encyclopedia Online ID (2017): https://old.bigenc.ru/_/text/3514004
+RERO ID (legacy): https://viaf.org/en/processed/RERO|02-A005490591
+Encyclopædia Universalis ID: https://www.universalis.fr/encyclopedie/romanos-le-melode/
+Catholic Encyclopedia ID: https://www.newadvent.org/cathen/13154a.htm
+BAnQ authority ID: https://viaf.org/processed/B2Qncf10924559
+National Library of Greece ID: https://catalogue.nlg.gr/cgi-bin/koha/opac-authoritiesdetail.pl?authid=28566
+Treccani ID: https://www.treccani.it/enciclopedia/romano-il-melode
+TLG author ID: http://data.perseus.org/catalog/urn:cts:greekLit:tlg2881
+Babelio author ID: https://www.babelio.com/auteur/wd/299928
+Treccani's Enciclopedia Italiana ID: https://www.treccani.it/enciclopedia/romano-il-melode_(Enciclopedia-Italiana)
+Nominis saint ID: https://nominis.cef.fr/contenus/saint/1948%2FSaint-Romanos-le-Melode.html
+Biographical Dictionary of Georgia ID: http://www.nplg.gov.ge/bios/en/00010124/
+Brockhaus Enzyklopädie online ID: https://brockhaus.de/ecs/enzy/article/romanos-melodos
+Libris-URI: https://libris.kb.se/rp356l4953hg1b1
+Angelicum ID: https://pust.urbe.it/cgi-bin/koha/opac-authoritiesdetail.pl?authid=37373
+Pontificia Università della Santa Croce ID: https://catalogo.pusc.it/cgi-bin/koha/opac-authoritiesdetail.pl?authid=68146
+Muziekweb performer ID: https://www.muziekweb.nl/Link/M00000421323/
+Santiebeati ID: https://www.santiebeati.it/dettaglio/90455
+Dictionnaire de spiritualité ID: http://www.dictionnairedespiritualite.com/appli/article.php?id=9087
+Gran Enciclopèdia de la Música ID: https://www.enciclopedia.cat/EC-GEM-16565.xml
+De Agostini ID: https://www.sapere.it/enciclopedia/Romano%2Bil%2BMel%C3%B2de.html
+Pinakes author ID: https://pinakes.irht.cnrs.fr/notices/auteur/2454
+Musicalics composer ID: https://musicalics.com/de/node/94913
+Syriac Biographical Dictionary ID: http://syriaca.org/person/706
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9810551399005606
+Europeana entity: https://data.europeana.eu/agent%2Fbase%2F158367
+OrthodoxWiki ID (English): https://orthodoxwiki.org/index.php?curid=9467
+Deutsche Biographie (GND) ID: https://www.deutsche-biographie.de/118791087.html#indexcontent
+CIRIS author ID: https://ciris.huma-num.fr/noticeauteur.php?id=1878
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007336585405171
+Proleksis enciklopedija ID: https://proleksis.lzmk.hr/44230",,,,
+R190,"Label: Category:Bangladeshi politicians
+Other labels: Categori:Gwleidyddion Bangladeshaidd; Categoria:Politici Bangladeshae; Categoria:Politici bengalesi; Categoria:Políticos de Bangladesh; Categorie:Bengalees politicus
+Description: Wikimedia category
+Wikipedia/Wikimedia pages: arwiki: تصنيف:سياسيون بنغلاديشيون; azbwiki: بؤلمه:بنقلادشلی سیاستچیلر; azwiki: Kateqoriya:Banqladeş siyasətçiləri; bawiki: Категория:Бангладеш сәйәсмәндәре; bewiki: Катэгорыя:Палітыкі Бангладэш; bgwiki: Категория:Бангладешки политици; bnwiki: বিষয়শ্রেণী:বাংলাদেশী রাজনীতিবিদ; bpywiki: থাক:বাংলাদেশর রাজনীতিবিদ
+Statements:
+  instance of: Wikimedia category
+  Commons category: Politicians of Bangladesh
+  category combines topics: politician; Bangladesh
+  category contains: human","Label: বিষয়শ্রেণী:বাংলাদেশের রাজনীতিবিদ
+Description: Wikimedia category
+Statements:
+  instance of: Wikimedia category",,,,,,
+R191,"Label: The Missing..
+Other labels: The Missing; The Missing (film 2017); দা মিসিং; 绑架者
+Description: 2017 film by Xu Jinglei
+Also known as: The Missing; Missing; Missing..
+Wikipedia/Wikimedia pages: enwiki: The Missing (2017 film); idwiki: The Missing (film 2017); zhwiki: 绑架者
+Statements:
+  instance of: film
+  director: Xu Jinglei
+  genre: mystery film
+  cast member: Xu Jinglei; Bai Baihe; Stanley Huang; Ming Dow
+  original language of film or TV show: Chinese
+  country of origin: People's Republic of China
+  publication date: 2017
+  described at URL: http://www.cbooo.cn/m/657339
+Identifiers:
+  IMDb ID: tt4823122
+  Kinopoisk film ID: 1009652
+  Google Knowledge Graph ID: /g/11c6_tzzw4
+  EIDR content ID: 10.5240/AC2E-D676-0E5C-BAC1-345B-S
+  Weibo user ID: 6081989614
+  LUMIERE film ID: 75643
+  Douban film ID: 26602933
+  TMDB movie ID: 457320
+  Moviepilot.de film ID: the-missing--2
+  Letterboxd film ID: the-missing-2017
+  Mtime movie ID: 230023
+  Trakt.tv ID: movies/the-missing-2017
+  Plex media key: 5d776d2dad5437001f7cf05a
+  Kinobox film ID: 603135
+  TheTVDB movie ID: 57168
+  Schnittberichte.com title ID: 61782
+  Trakt.tv film ID: 307152","Label: 방가자
+Other labels: 綁架者
+Wikipedia/Wikimedia pages: kowiki: 방가자
+Statements:
+  instance of: film
+  director: Xu Jinglei
+  country of origin: People's Republic of China
+Identifiers:
+  Douban film ID: 26602933","IMDb ID: https://web.archive.org/web/https://www.imdb.com/character/tt4823122/
+Kinopoisk film ID: https://www.kinopoisk.ru/film/1009652/
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11c6_tzzw4
+EIDR content ID: https://ui.eidr.org/content/10.5240%2FAC2E-D676-0E5C-BAC1-345B-S
+Weibo user ID: https://weibo.com/6081989614
+LUMIERE film ID: https://lumiere.obs.coe.int/movie/75643
+Douban film ID: https://movie.douban.com/subject/26602933/
+TMDB movie ID: https://www.themoviedb.org/movie/457320
+Moviepilot.de film ID: https://www.moviepilot.de/movies/the-missing--2
+Letterboxd film ID: https://letterboxd.com/film/the-missing-2017/
+Mtime movie ID: http://movie.mtime.com/230023/
+Trakt.tv ID: https://trakt.tv/movies%2Fthe-missing-2017
+Plex media key: https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776d2dad5437001f7cf05a
+Kinobox film ID: https://www.kinobox.cz/film/603135
+TheTVDB movie ID: https://thetvdb.com/dereferrer/movie/57168
+Schnittberichte.com title ID: https://www.schnittberichte.com/svds.php?Page=Titel&ID=61782
+Trakt.tv film ID: https://trakt.tv/movies/307152",Douban film ID: https://movie.douban.com/subject/26602933/,,,,
+R192,"Label: TcCLB.510121.30
+Description: gen inTcCLB.510121.30
+Also known as: Tc00.1047053510121.30
+Statements:
+  instance of: gene
+  subclass of: protein-coding gene
+  genomic start: 117915
+  genomic end: 119417
+  ortholog: LbrM.21.0300; LinJ.21.0290; TvY486_1001980; Tbg972.10.2390; LbrM.21.0300; LmjF.21.0230; Tb927.10.2000; LdBPK_210290.1; TcIL3000_10_1720; LmxM.21.0230 (+9 more)
+  encodes: actin-like protein, putative
+  found in taxon: Trypanosoma cruzi
+  chromosome: TcChr5-P
+  strand orientation: reverse strand
+Identifiers:
+  GeneDB ID: TcCLB.510121.30","Label: TcCLB.510121.30
+Description: gen in Trypanosoma cruzi
+Also known as: Tc00.1047053510121.30
+Statements:
+  instance of: gene
+  subclass of: protein-coding gene
+  genomic start: 117915
+  genomic end: 119417
+  ortholog: LmjF.21.0230; LbrM.21.0300; LinJ.21.0290; Tb927.10.2000; TvY486_1001980; TcIL3000_10_1720; Tbg972.10.2390; TcCLB.508951.29; Tb927.10.2000; Tb927.10.2000 (+9 more)
+  encodes: actin-like protein, putative
+  found in taxon: Trypanosoma cruzi
+  chromosome: TcChr5-P
+  strand orientation: reverse strand
+Identifiers:
+  GeneDB ID: TcCLB.510121.30",GeneDB ID: https://web.archive.org/web/*/https://www.genedb.org/gene/TcCLB.510121.30,GeneDB ID: https://web.archive.org/web/*/https://www.genedb.org/gene/TcCLB.510121.30,,,,
+R193,"Label: Qmillion
+Other labels: Keith Lewis; কিথ লুইস; 凱斯·路易斯
+Description: musical artist, New Zealand tenor (born 1950)
+Also known as: Keith Lewis; Keith Neville Lewis; Keith Lewis; Keith Lewis; Keith Lewis
+Wikipedia/Wikimedia pages: enwiki: Qmillion
+Statements:
+  instance of: human
+  place of birth: Methven
+  sex or gender: male
+  country of citizenship: New Zealand
+  educated at: Darfield High School
+  occupation: record producer; audio engineer; composer; film director; musician; opera singer
+  genre: soul; gospel music
+  award received: Companion of the New Zealand Order of Merit
+  residence: London
+  date of birth: 1950-10-06
+  family name: Lewis
+  given name: Keith; Keith; Neville
+  instrument: musical keyboard
+  start of work period: 1984
+Identifiers:
+  ISNI: 0000000109219277
+  VIAF cluster ID: 2645165628886342480001; 85854721
+  GND ID: 12876337X
+  Library of Congress Authorities ID: no96057925
+  Bibliothèque nationale de France ID: 13896627z
+  IdRef ID: 157496902
+  IMDb ID: nm2587036
+  MusicBrainz artist ID: c0e71afa-5f8f-4abc-b3fd-c38abdbf8dff; ec145685-fd50-4050-8b1f-b356f2eba901
+  Freebase ID: /m/0138gbdx
+  NL CR AUT ID: xx0083881
+  National Library of Spain SpMaBN ID: XX1297537
+  National Library of Latvia ID: 000040217
+  AllMusic artist ID: mn0001715178
+  Discogs artist ID: 1318246; 1374321
+  X username: qmillion
+  TMDB person ID: 1429074
+  Muziekweb performer ID: M00000240804
+  National Library of Poland MMS ID: 9810606763105606
+  Grammy Awards artist ID: keith-qmillion-lewis/18264
+  Deutsche Biographie (GND) ID: 12876337X","Label: Keith Lewis
+Description: New Zealand tenor (born 1950)
+Also known as: Keith Neville Lewis
+Statements:
+  instance of: human
+  sex or gender: male
+  family name: Lewis","ISNI: https://isni.org/isni/0000000109219277
+VIAF cluster ID: https://viaf.org/en/viaf/2645165628886342480001
+VIAF cluster ID: https://viaf.org/en/viaf/85854721
+GND ID: http://d-nb.info/gnd/12876337X/about/marcxml
+Library of Congress Authorities ID: https://id.loc.gov/authorities/no96057925
+Bibliothèque nationale de France ID: http://ark.bnf.fr/ark:/12148/cb13896627z
+IdRef ID: https://www.idref.fr/157496902
+IMDb ID: https://web.archive.org/web/https://www.imdb.com/character/nm2587036/
+MusicBrainz artist ID: https://musicbrainz.org/artist/ec145685-fd50-4050-8b1f-b356f2eba901
+MusicBrainz artist ID: https://musicbrainz.org/artist/c0e71afa-5f8f-4abc-b3fd-c38abdbf8dff
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F0138gbdx
+NL CR AUT ID: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0083881
+National Library of Spain SpMaBN ID: https://datos.bne.es/persona/XX1297537.html
+National Library of Latvia ID: https://kopkatalogs.lv/F/?func=direct&local_base=lnc10&doc_number=000040217
+AllMusic artist ID: https://www.allmusic.com/artist/mn0001715178
+Discogs artist ID: https://www.discogs.com/artist/1374321
+Discogs artist ID: https://www.discogs.com/artist/1318246
+X username: https://syndication.twitter.com/srv/timeline-profile/screen-name/qmillion
+TMDB person ID: https://www.themoviedb.org/person/1429074
+Muziekweb performer ID: https://www.muziekweb.nl/Link/M00000240804/
+National Library of Poland MMS ID: https://dbn.bn.org.pl/descriptor-details/9810606763105606
+Grammy Awards artist ID: https://www.grammy.com/artists/keith-qmillion-lewis%2F18264
+Deutsche Biographie (GND) ID: https://www.deutsche-biographie.de/12876337X.html#indexcontent
+J9U entity ID: https://merhav.nli.org.il/primo-explore/sourceRecord?vid=AUTH&docId=Authorities_Alma987007457172505171
+Montreux Jazz Festival person ID: https://mjf-database.epfl.ch/public/persons/7312
+Grove Music Online ID: https://doi.org/10.1093/gmo/9781561592630.article.O902835
+Kinobox person ID: https://www.kinobox.cz/osobnosti/1385217
+Dezède person ID: https://dezede.org/individus/id/36847/
+The Oxford Dictionary of Music entry ID: https://www.oxfordreference.com/display/10.1093/acref/9780199578108.001.0001/acref-9780199578108-e-5412",,,,,
+R194,"Label: Craspedocephalus andalasensis
+Description: species of reptile
+Wikipedia/Wikimedia pages: enwiki: Craspedocephalus andalasensis; specieswiki: Craspedocephalus andalasensis
+Statements:
+  instance of: taxon
+  taxon rank: species
+  parent taxon: Craspedocephalus
+  taxon name: Craspedocephalus andalasensis
+Identifiers:
+  GBIF-species-ID (before 2026 update): 11766828","Label: Trimeresurus andalasensis
+Other labels: Kéyah Dah Ndaaʼeełí Łánídę́ę́ʼ atʼaʼ yiltʼąąʼítah chį́į́shkʼání
+Description: species of reptile
+Wikipedia/Wikimedia pages: cebwiki: Trimeresurus andalasensis; commonswiki: Category:Craspedocephalus andalasensis; eswiki: Trimeresurus andalasensis; euwiki: Trimeresurus andalasensis; frwiki: Trimeresurus andalasensis; nvwiki: Kéyah Dah Ndaaʼeełí Łánídę́ę́ʼ atʼaʼ yiltʼąąʼítah chį́į́shkʼání; rowiki: Trimeresurus andalasensis; svwiki: Trimeresurus andalasensis
+Statements:
+  instance of: taxon
+  image: Baby Sumatran Palm Pit Viper (Trimeresurus andalasensis) (23927643320).jpg
+  taxon rank: species
+  IUCN conservation status: least concern
+  parent taxon: Trimeresurus
+  taxon name: Trimeresurus andalasensis
+  Commons category: Trimeresurus andalasensis
+  short name: T. andalasensis
+  taxon common name: Sumatran Palm Pit Viper
+Identifiers:
+  IUCN taxon ID: 192095
+  Freebase ID: /m/0134x8p4
+  NCBI taxonomy ID: 2365002
+  ITIS TSN: 1058485
+  Encyclopedia of Life ID: 290130
+  BioLib taxon ID: 450275
+  GBIF-species-ID (before 2026 update): 5960909
+  ZooBank ID for name or act: 4F93632E-CD55-4A9F-82FF-40211596A71F
+  Plazi ID: 884D9139-5C04-F181-3D32-5FF7878EFFC2
+  UMLS CUI: C5581999
+  iNaturalist taxon ID: 114409
+  The Reptile Database ID: genus=Trimeresurus&species=andalasensis; genus=Craspedocephalus&species=andalasensis
+  Observation.org taxon ID: 103954
+  Open Tree of Life ID: 651949",GBIF-species-ID (before 2026 update): https://www.gbif.org/species/11766828,"IUCN taxon ID: https://www.iucnredlist.org/details/192095/0
+Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F0134x8p4
+NCBI taxonomy ID: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=info&id=2365002
+ITIS TSN: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1058485
+Encyclopedia of Life ID: https://eol.org/ar/pages/290130
+BioLib taxon ID: https://www.biolib.cz/cz/taxon/id450275
+GBIF-species-ID (before 2026 update): https://www.gbif.org/species/5960909
+ZooBank ID for name or act: https://zoobank.org/NomenclaturalActs/4F93632E-CD55-4A9F-82FF-40211596A71F
+Plazi ID: https://treatment.plazi.org/id/884D9139-5C04-F181-3D32-5FF7878EFFC2
+UMLS CUI: https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncim/C5581999
+iNaturalist taxon ID: https://inaturalist.org/taxa/114409
+The Reptile Database ID: https://wikidata-externalid-url.toolforge.org/?url_prefix=https%3A%2F%2Freptile-database.reptarium.cz%2Fspecies%3F&id=genus%3DCraspedocephalus%26species%3Dandalasensis
+The Reptile Database ID: https://wikidata-externalid-url.toolforge.org/?url_prefix=https%3A%2F%2Freptile-database.reptarium.cz%2Fspecies%3F&id=genus%3DTrimeresurus%26species%3Dandalasensis
+Observation.org taxon ID: https://observation.org/species/103954/
+Open Tree of Life ID: https://tree.opentreeoflife.org/opentree/argus/ottol@651949",,,,
+R195,"Label: Jialiang (嘉量)
+Other labels: 嘉量
+Description: Chinese imperial measuring device
+Also known as: 新莽嘉量
+Wikipedia/Wikimedia pages: enwiki: Jialiang; jawiki: 嘉量; zh_yuewiki: 嘉量; zhwiki: 嘉量
+Identifiers:
+  Freebase ID: /m/0x2164g","Label: 嘉量
+Description: 圓筒形，樸素無飾。全器由五個量測容器組成，器身上部為「斛」，下為「斗」，左耳為「升」，右耳上部為「合」，下部為「龠」。五個量器的換算關係為一斛十斗，一斗十升，一升十合，一合二龠，基本體現十進位的度量觀念。全器銘文共六處，分別位於各量測體外壁，說明尺寸、容量數值和計算方法。「斛」部並鑄有長篇銘文，為王莽頒布統一全國度量衡的詔書，內容傳達新朝上承有緒的建國背景，以及復古改制的政治理念。
+Statements:
+  instance of: bronze object
+  image: 嘉量(銅器).jpg
+  collection: National Palace Museum
+  reference URL: https://digitalarchive.npm.gov.tw/Collection/Detail/422?dep=U
+  height: 25.6 centimetre
+  time period: Xin dynasty",Freebase ID: http://web.archive.org/*/www.freebase.com%2Fm%2F0x2164g,,,,,
+R196,"Label: karczma, Twardowskiego 25 w Krakowie
+Description: zabytkowa karczma w Krakowie
+Statements:
+  instance of: inn
+  country: Poland
+  located in the administrative territorial entity: Kraków
+  made from material: brick
+  coordinate location: 50.05, 19.93
+  heritage designation: immovable monument in Poland
+  Polish cultural heritage register number: A-761; A-1373/M
+Identifiers:
+  INSPIRE ID: PL.1.9.ZIPOZ.NID_N_12_BK.192837","Label: Twardowskiego 25
+Description: house in Kraków, Poland
+Statements:
+  instance of: house
+  country: Poland
+  image: Kraków, ul. Twardowskiego 25, zespół dawnej karczmy, A-761.jpg
+  located in the administrative territorial entity: Kraków
+  coordinate location: 50.05, 19.93
+  heritage designation: immovable monument in Poland
+  Polish cultural heritage register number: A-761
+  street address: Twardowskiego 25
+Identifiers:
+  Wiki Loves Monuments ID: PL-617500
+  INSPIRE ID: PL.1.9.ZIPOZ.NID_N_12_BK.192828",INSPIRE ID: PL.1.9.ZIPOZ.NID_N_12_BK.192837,"Wiki Loves Monuments ID: PL-617500
+INSPIRE ID: PL.1.9.ZIPOZ.NID_N_12_BK.192828",,,,
+R197,"Label: Template:Stenhousemuir F.C.
+Description: Wikipedia template page
+Wikipedia/Wikimedia pages: enwiki: Template:Stenhousemuir F.C.
+Statements:
+  instance of: Wikimedia navigational template","Label: Template:Calcio Stenhousemuir
+Description: Wikimedia template
+Wikipedia/Wikimedia pages: itwiki: Template:Calcio Stenhousemuir
+Statements:
+  instance of: Wikimedia template
+  template has topic: Stenhousemuir F.C.",,,,,,
+R198,"Label: Iravani
+Other labels: İravani
+Description: family name
+Also known as: Iravani; Iravani; Iravani; Iravani; Iravani; Iravani; Iravani; Iravani
+Statements:
+  instance of: family name
+  writing system: Latin script
+  native label: Iravani
+  Soundex: I615
+  Cologne phonetics: 0736
+  Caverphone: ARFN11
+  attested in: 2010 United States Census surname index
+Identifiers:
+  Géopatronyme ID: IRAVANI
+  Wolfram Language entity code: Entity[""Surname"", ""Iravani""]
+  Geneanet family name ID: IRAVANI","Label: Iravani
+Other labels: İrəvani; Эривани
+Description: surname
+Wikipedia/Wikimedia pages: azwiki: İrəvani; commonswiki: Category:Iravani (surname); enwiki: Iravani; ruwiki: Эривани
+Statements:
+  instance of: family name
+  writing system: Latin script
+  Commons category: Iravani (surname)
+  language of work or name: Azerbaijani
+  native label: İrəvani","Géopatronyme ID: https://www.filae.com/search?ln=IRAVANI
+Wolfram Language entity code: https://www.wolframalpha.com/input/?i=Entity%5B%22Surname%22%2C%20%22Iravani%22%5D
+Geneanet family name ID: https://en.geneanet.org/surnames/IRAVANI",,,,,
+R199,"Label: எங்கம்மா மகாராணி
+Description: 1981 film
+Wikipedia/Wikimedia pages: tawiki: எங்கம்மா மகாராணி
+Statements:
+  instance of: film
+  composer: Sankar Ganesh
+  cast member: Delhi Ganesh
+  original language of film or TV show: Tamil
+  country of origin: India
+  publication date: 1981","Label: Engamma Maharani
+Description: 1981 film
+Wikipedia/Wikimedia pages: enwiki: Engamma Maharani
+Statements:
+  instance of: film
+  composer: Sankar Ganesh
+  cast member: Delhi Ganesh
+  original language of film or TV show: Tamil
+  color: color
+  country of origin: India
+  publication date: 1981
+Identifiers:
+  IMDb ID: tt6093480
+  Kinopoisk film ID: 1004873
+  Google Knowledge Graph ID: /g/11c55w21rc
+  Indiancine.ma film ID: VPM",,"IMDb ID: https://web.archive.org/web/https://www.imdb.com/character/tt6093480/
+Kinopoisk film ID: https://www.kinopoisk.ru/film/1004873/
+Google Knowledge Graph ID: http://web.archive.org/*/www.freebase.com%2Fg%2F11c55w21rc
+Indiancine.ma film ID: https://indiancine.ma/VPM",,,,
+R200,"Label: Окулова
+Description: human settlement in Russia
+Wikipedia/Wikimedia pages: tgwiki: Окулова (деҳа)
+Statements:
+  instance of: human settlement
+  country: Russia","Label: Окулова
+Description: human settlement in Arkhangelsk Oblast, Russia
+Also known as: Окулова (Архангельская область)
+Wikipedia/Wikimedia pages: cewiki: Окулова (Архангельскан область)
+Statements:
+  instance of: hamlet
+  country: Russia
+  located in the administrative territorial entity: (unlabelled)
+  postal code: 165531
+Identifiers:
+  OKATO ID: 11208812009
+  OKTMO ID: 11608408256",,"OKATO ID: https://classinform.ru/okato/search.php?str=11208812009
+OKTMO ID: https://classinform.ru/oktmo/search.php?str=11608408256",,,,

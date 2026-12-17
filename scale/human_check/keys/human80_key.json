@@ -1,0 +1,482 @@
+{
+ "R021": {
+  "sheet_id": "S537",
+  "pair": "c0807",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R022": {
+  "sheet_id": "S1508",
+  "pair": "k0743",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R023": {
+  "sheet_id": "S413",
+  "pair": "c0194",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R024": {
+  "sheet_id": "S1475",
+  "pair": "k0395",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R025": {
+  "sheet_id": "S1612",
+  "pair": "k0645",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R026": {
+  "sheet_id": "S835",
+  "pair": "c0789",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R027": {
+  "sheet_id": "S032",
+  "pair": "k0509",
+  "kind": "control",
+  "silver": "different"
+ },
+ "R028": {
+  "sheet_id": "S422",
+  "pair": "c0860",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R029": {
+  "sheet_id": "S641",
+  "pair": "c0418",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R030": {
+  "sheet_id": "S424",
+  "pair": "c0572",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R031": {
+  "sheet_id": "S878",
+  "pair": "c0813",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R032": {
+  "sheet_id": "S1092",
+  "pair": "c0694",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R033": {
+  "sheet_id": "S1708",
+  "pair": "c0958",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R034": {
+  "sheet_id": "S1084",
+  "pair": "k0485",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R035": {
+  "sheet_id": "S663",
+  "pair": "c0434",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R036": {
+  "sheet_id": "S1930",
+  "pair": "c0121",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R037": {
+  "sheet_id": "S458",
+  "pair": "k0185",
+  "kind": "control",
+  "silver": "different"
+ },
+ "R038": {
+  "sheet_id": "S1157",
+  "pair": "c0236",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R039": {
+  "sheet_id": "S748",
+  "pair": "k0009",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R040": {
+  "sheet_id": "S1139",
+  "pair": "c0182",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R041": {
+  "sheet_id": "S1870",
+  "pair": "k0577",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R042": {
+  "sheet_id": "S1571",
+  "pair": "k0613",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R043": {
+  "sheet_id": "S821",
+  "pair": "k0787",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R044": {
+  "sheet_id": "S801",
+  "pair": "c0156",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R045": {
+  "sheet_id": "S256",
+  "pair": "c0405",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R046": {
+  "sheet_id": "S1219",
+  "pair": "c0831",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R047": {
+  "sheet_id": "S1452",
+  "pair": "k0803",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R048": {
+  "sheet_id": "S1872",
+  "pair": "k0502",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R049": {
+  "sheet_id": "S1381",
+  "pair": "c0020",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R050": {
+  "sheet_id": "S1028",
+  "pair": "c0869",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R051": {
+  "sheet_id": "S174",
+  "pair": "c0740",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R052": {
+  "sheet_id": "S285",
+  "pair": "c0369",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R053": {
+  "sheet_id": "S1903",
+  "pair": "c0393",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R054": {
+  "sheet_id": "S1499",
+  "pair": "c0408",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R055": {
+  "sheet_id": "S1375",
+  "pair": "c0211",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R056": {
+  "sheet_id": "S1356",
+  "pair": "c0787",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R057": {
+  "sheet_id": "S1760",
+  "pair": "c0214",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R058": {
+  "sheet_id": "S436",
+  "pair": "c0471",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R059": {
+  "sheet_id": "S1894",
+  "pair": "c0570",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R060": {
+  "sheet_id": "S1607",
+  "pair": "c0092",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R061": {
+  "sheet_id": "S1789",
+  "pair": "c0641",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R062": {
+  "sheet_id": "S1351",
+  "pair": "c0874",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R063": {
+  "sheet_id": "S594",
+  "pair": "k0903",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R064": {
+  "sheet_id": "S791",
+  "pair": "k0501",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R065": {
+  "sheet_id": "S1129",
+  "pair": "c0400",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R066": {
+  "sheet_id": "S711",
+  "pair": "c0624",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R067": {
+  "sheet_id": "S948",
+  "pair": "c0239",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R068": {
+  "sheet_id": "S793",
+  "pair": "k0481",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R069": {
+  "sheet_id": "S366",
+  "pair": "c0615",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R070": {
+  "sheet_id": "S1227",
+  "pair": "c0758",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R071": {
+  "sheet_id": "S1301",
+  "pair": "c0489",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R072": {
+  "sheet_id": "S404",
+  "pair": "c0126",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R073": {
+  "sheet_id": "S351",
+  "pair": "c0071",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R074": {
+  "sheet_id": "S1493",
+  "pair": "c0997",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R075": {
+  "sheet_id": "S1315",
+  "pair": "k0793",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R076": {
+  "sheet_id": "S325",
+  "pair": "c0366",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R077": {
+  "sheet_id": "S168",
+  "pair": "c0311",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R078": {
+  "sheet_id": "S864",
+  "pair": "c0832",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R079": {
+  "sheet_id": "S134",
+  "pair": "c0425",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R080": {
+  "sheet_id": "S1323",
+  "pair": "c0595",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R081": {
+  "sheet_id": "S1385",
+  "pair": "k0750",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R082": {
+  "sheet_id": "S1343",
+  "pair": "k0156",
+  "kind": "control",
+  "silver": "different"
+ },
+ "R083": {
+  "sheet_id": "S265",
+  "pair": "c0643",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R084": {
+  "sheet_id": "S804",
+  "pair": "c0532",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R085": {
+  "sheet_id": "S487",
+  "pair": "k0759",
+  "kind": "control",
+  "silver": "different"
+ },
+ "R086": {
+  "sheet_id": "S1386",
+  "pair": "k0897",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R087": {
+  "sheet_id": "S094",
+  "pair": "c0290",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R088": {
+  "sheet_id": "S485",
+  "pair": "c0479",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R089": {
+  "sheet_id": "S455",
+  "pair": "c0908",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R090": {
+  "sheet_id": "S643",
+  "pair": "c0881",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R091": {
+  "sheet_id": "S1186",
+  "pair": "c0134",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R092": {
+  "sheet_id": "S1446",
+  "pair": "c0704",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R093": {
+  "sheet_id": "S618",
+  "pair": "c0272",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R094": {
+  "sheet_id": "S782",
+  "pair": "c0853",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R095": {
+  "sheet_id": "S1518",
+  "pair": "c0005",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R096": {
+  "sheet_id": "S1866",
+  "pair": "c0267",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R097": {
+  "sheet_id": "S1182",
+  "pair": "c0838",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R098": {
+  "sheet_id": "S1821",
+  "pair": "c0124",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R099": {
+  "sheet_id": "S150",
+  "pair": "c0449",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R100": {
+  "sheet_id": "S546",
+  "pair": "c0248",
+  "kind": "case",
+  "silver": "same"
+ }
+}

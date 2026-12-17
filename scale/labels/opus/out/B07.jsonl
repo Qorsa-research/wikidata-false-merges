@@ -1,0 +1,35 @@
+{"sheet_id": "S1763", "label": "same", "error_type": "", "notes": "Both Spanish RNE Radio 3 station; 'Zoey' label is vandalism, aliases and wiki pages match.", "fetches": 0, "exposure": false}
+{"sheet_id": "S852", "label": "same", "error_type": "", "notes": "Both disambiguation pages for 'grotesque' term; Finnish Groteski is the same disambiguation topic.", "fetches": 0, "exposure": false}
+{"sheet_id": "S593", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 labelled 'Funding penalty...' with DOI 20034 but carries the Australia article's title and PMID; mixes two Nature items.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1083", "label": "same", "error_type": "", "notes": "Galician and English categories for University of Gdańsk alumni.", "fetches": 0, "exposure": false}
+{"sheet_id": "S619", "label": "same", "error_type": "", "notes": "Same GeoNames ID 4559477 and coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S616", "label": "same", "error_type": "", "notes": "Same OKTMO ID and postal code; Tatar record lists Беловодье as other label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1364", "label": "different", "error_type": "homonym", "notes": "1997 Škoda Vagonka class (2 built) vs 2020 DPOV class (15 built), distinct Commons categories.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1745", "label": "same", "error_type": "", "notes": "Estonian 'junior chess world championship' page matches World Junior Chess Championship.", "fetches": 0, "exposure": false}
+{"sheet_id": "S416", "label": "different", "error_type": "class", "notes": "Wikimedia list article of Cimahi districts vs Wikimedia category Districts of Cimahi.", "fetches": 0, "exposure": false}
+{"sheet_id": "S090", "label": "same", "error_type": "", "notes": "Uzbek 'Manzarali/Dekorativ oʻsimliklar' means ornamental/decorative plants.", "fetches": 0, "exposure": false}
+{"sheet_id": "S513", "label": "same", "error_type": "", "notes": "Persian and English pages for village Javadabad in Delfan, Iran.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1121", "label": "same", "error_type": "", "notes": "Portuguese Wikinews category is listed as other label of Internet in the United Kingdom category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1253", "label": "same", "error_type": "", "notes": "Identical GO ID GO:0038124 and label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1557", "label": "same", "error_type": "", "notes": "Both Polish painter Adam, died Warsaw; de and it wiki pages for same painter.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1035", "label": "same", "error_type": "", "notes": "Swedish and English categories for places/villages of Nisporeni District.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1455", "label": "different", "error_type": "homonym", "notes": "GND 1117229106 is a school sports consultant; record 2 is a 1955-born publisher/editor with separate GND.", "fetches": 1, "exposure": true}
+{"sheet_id": "S911", "label": "same", "error_type": "", "notes": "Russian and English categories for Polish women (film) directors.", "fetches": 0, "exposure": false}
+{"sheet_id": "S388", "label": "different", "error_type": "homonym", "notes": "Quaestor of 101/100 BCE vs Augustan-era comedy writer born c. 50 BCE; two Romans of same name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1400", "label": "different", "error_type": "class", "notes": "Communism in Germany topic vs male given name Jesus; unrelated.", "fetches": 0, "exposure": false}
+{"sheet_id": "S818", "label": "same", "error_type": "", "notes": "Leiwuqi (类乌齐县) is Riwoche County; aliases and nearby coordinates match.", "fetches": 0, "exposure": false}
+{"sheet_id": "S136", "label": "partial conflation", "error_type": "homonym", "notes": "Wikivoyage Harbour suburbs region overlaps only partly with Eastern Suburbs precinct; record 2 already mixes Central/Harbour Wikivoyage page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1149", "label": "different", "error_type": "class", "notes": "Dalloz legal publishing house (1845) vs Librairie Dalloz Paris bookshop (1984), distinct organisations.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1321", "label": "same", "error_type": "", "notes": "Same species Kundurosaurus nagornyi, same parent taxon.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1357", "label": "same", "error_type": "", "notes": "Same iHerb description and inception 1996; 'santemagasin' label is spurious.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1654", "label": "same", "error_type": "", "notes": "Both male opera singers born Cluj-Napoca; sparse record 1 consistent with bass Attila Kovács.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1614", "label": "same", "error_type": "", "notes": "Turkish male writer Mehmet Erte born 1978 in both.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1370", "label": "different", "error_type": "class", "notes": "Ceredigion district (territorial entity) vs Ceredigion District Council (governing body).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1868", "label": "same", "error_type": "", "notes": "Shared VIAF cluster; GND page for Daniel (b.1978) also shows 'David'; likely name typo.", "fetches": 2, "exposure": true}
+{"sheet_id": "S1652", "label": "same", "error_type": "", "notes": "Same VIAF 17142096, philologist 1846-1911, spelling variant Friedersdorf/ff.", "fetches": 0, "exposure": false}
+{"sheet_id": "S587", "label": "same", "error_type": "", "notes": "Western Armenian rendering of Grigori Gyardushyan; record 2 is a stub for the same actor.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1922", "label": "same", "error_type": "", "notes": "Russian award 'Почётный полярник' in both.", "fetches": 0, "exposure": false}
+{"sheet_id": "S721", "label": "same", "error_type": "", "notes": "ORCID shows Lukas Marek, geoinformatics PhD Olomouc; matches Czech geoinformatician record.", "fetches": 2, "exposure": false}
+{"sheet_id": "S421", "label": "same", "error_type": "", "notes": "Russian/Armenian and English disambiguation pages for April 25.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1292", "label": "same", "error_type": "", "notes": "Same PMC ID 3691557 and identical cited works.", "fetches": 0, "exposure": false}
+{"sheet_id": "S040", "label": "same", "error_type": "", "notes": "Micalvi class also known as Taitao class; Chilean patrol vessels.", "fetches": 0, "exposure": false}

@@ -1,0 +1,122 @@
+{
+ "R01": {
+  "sheet_id": "S1569",
+  "pair": "c0064",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R02": {
+  "sheet_id": "S1370",
+  "pair": "c0474",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R03": {
+  "sheet_id": "S1816",
+  "pair": "c0485",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R04": {
+  "sheet_id": "S1185",
+  "pair": "c0451",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R05": {
+  "sheet_id": "S1158",
+  "pair": "k0995",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R06": {
+  "sheet_id": "S604",
+  "pair": "k0951",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R07": {
+  "sheet_id": "S1853",
+  "pair": "c0963",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R08": {
+  "sheet_id": "S1307",
+  "pair": "c0207",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R09": {
+  "sheet_id": "S882",
+  "pair": "c0759",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R10": {
+  "sheet_id": "S565",
+  "pair": "c0343",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R11": {
+  "sheet_id": "S226",
+  "pair": "c0606",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R12": {
+  "sheet_id": "S702",
+  "pair": "k0043",
+  "kind": "control",
+  "silver": "different"
+ },
+ "R13": {
+  "sheet_id": "S405",
+  "pair": "k0682",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R14": {
+  "sheet_id": "S1125",
+  "pair": "c0875",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R15": {
+  "sheet_id": "S1871",
+  "pair": "c0349",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R16": {
+  "sheet_id": "S1524",
+  "pair": "c0388",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R17": {
+  "sheet_id": "S214",
+  "pair": "c0884",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R18": {
+  "sheet_id": "S466",
+  "pair": "k0245",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R19": {
+  "sheet_id": "S975",
+  "pair": "c0998",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R20": {
+  "sheet_id": "S142",
+  "pair": "c0090",
+  "kind": "case",
+  "silver": "different"
+ }
+}

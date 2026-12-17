@@ -1,0 +1,35 @@
+{"sheet_id": "S1525", "label": "same", "error_type": "", "notes": "Labels match record 2's dewiki and frwiki page titles; both are Czech Republic at Eurovision 2019.", "fetches": 0, "exposure": false}
+{"sheet_id": "S016", "label": "same", "error_type": "", "notes": "Same label Wikimania 2020; sparse swwiki record consistent with the conference edition.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1960", "label": "same", "error_type": "", "notes": "Turkish template title translates IFFHS World's Best Playmaker; both are Wikimedia templates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S624", "label": "same", "error_type": "", "notes": "Identical title, type and download URL of the 2015 Rosstat bulletin.", "fetches": 0, "exposure": false}
+{"sheet_id": "S396", "label": "same", "error_type": "", "notes": "Ruwiki name Ошакан, Акоп is listed as an alias of Hagop Oshagan.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1424", "label": "same", "error_type": "", "notes": "The only statement in record 2, native name Davud Rasim oğlu Davudov, matches record 1.", "fetches": 0, "exposure": false}
+{"sheet_id": "S875", "label": "same", "error_type": "", "notes": "Same name, male Swedish painter/artist born 1985; no conflicting facts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1816", "label": "same", "error_type": "", "notes": "Same name, Ivorian male, identical birth date 1962-03-17; painter occupation likely an error (given name Meiway).", "fetches": 0, "exposure": false}
+{"sheet_id": "S583", "label": "same", "error_type": "", "notes": "Same STAI Al-Hikmah Pariangan Batusangkar, identical official website.", "fetches": 0, "exposure": false}
+{"sheet_id": "S947", "label": "different", "error_type": "homonym", "notes": "German category covers commanders of the Estonian armed forces; English covers all Estonian military leaders, a broader scope.", "fetches": 0, "exposure": false}
+{"sheet_id": "S386", "label": "same", "error_type": "", "notes": "Enwiki page Keelin is consistent with the given-name record; nothing points to another entity.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1124", "label": "same", "error_type": "", "notes": "Identical records, same Bavarian monument ID D-1-7932-0182.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1815", "label": "same", "error_type": "", "notes": "Both are the Ukrainian family name Klymenko/Клименко, same Commons category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S424", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 is the name Acacia capensis (own IPNI/GBIF IDs) but carries the ptwiki Vachellia karroo article; synonym name mixed with the accepted taxon.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1297", "label": "same", "error_type": "", "notes": "Same GeoNames ID 8742523, same coordinates, alias 西池乡.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1241", "label": "same", "error_type": "", "notes": "Same PubMed ID 21489763, volume, issue, pages and authors.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1181", "label": "partial conflation", "error_type": "class", "notes": "Record 2 mixes the townland (same Logainm ID) with the Fahan beehive-hut archaeological site.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1452", "label": "same", "error_type": "", "notes": "Same name, 18th-century Navahrudak official; bewiki title equals record 1's label; differing offices are plausibly held by one person.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1028", "label": "partial conflation", "error_type": "class", "notes": "Record 1 is the Fandom News and Stories site (2016); record 2 is the Wikia hosting service, which lists it as a part.", "fetches": 0, "exposure": false}
+{"sheet_id": "S550", "label": "different", "error_type": "homonym", "notes": "Different GND IDs; GND 1187204838 is an educator writing on curricula, record 2 a surgeon and children's author.", "fetches": 1, "exposure": true}
+{"sheet_id": "S703", "label": "different", "error_type": "homonym", "notes": "GND 120555832's work is on anorexia treatment; record 1 is a computer scientist (Saarland PhD 1996).", "fetches": 1, "exposure": true}
+{"sheet_id": "S582", "label": "same", "error_type": "", "notes": "Both are hiragana small o, U+3049.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1098", "label": "same", "error_type": "", "notes": "Same IMO number 9113599, ship built in 1995.", "fetches": 0, "exposure": false}
+{"sheet_id": "S370", "label": "same", "error_type": "", "notes": "Same name core, male, identical birth date 1982-07-31.", "fetches": 0, "exposure": false}
+{"sheet_id": "S981", "label": "same", "error_type": "", "notes": "Both are categories for Asian championships in 1995.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1288", "label": "same", "error_type": "", "notes": "Same Freeden book, shared ISBN 978-0-19-280281-1 and DOI.", "fetches": 0, "exposure": false}
+{"sheet_id": "S061", "label": "same", "error_type": "", "notes": "Armenian label transliterates Castellgalí, country Spain; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1909", "label": "same", "error_type": "", "notes": "Both are categories of New Zealand national basketball team players.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1788", "label": "different", "error_type": "homonym", "notes": "Two different kelurahan, Aur Kuniang and Sawah Padang, with codes 13.76.05.1008 and 1009.", "fetches": 0, "exposure": false}
+{"sheet_id": "S457", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 is Icelandic Ingimundur but carries frwiki/svwiki Ingemund pages; two given-name variants mixed.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1769", "label": "different", "error_type": "homonym", "notes": "Different structures: Ag2O (InChIKey NDVL...) vs H2Ag2O, PubChem 88641 (VFWR...), a distinct chemical entity record.", "fetches": 0, "exposure": false}
+{"sheet_id": "S025", "label": "different", "error_type": "homonym", "notes": "Module:Calendrical Calculations and Module:Calendar are different Lua modules with different names.", "fetches": 0, "exposure": false}
+{"sheet_id": "S914", "label": "partial conflation", "error_type": "class", "notes": "Record 1 is the insurer Wüstenrot poisťovňa; skwiki Wüstenrot Slovensko likely covers the wider Slovak group.", "fetches": 0, "exposure": false}
+{"sheet_id": "S930", "label": "same", "error_type": "", "notes": "Same DOI 10.1002/NAD.2018.21.ISSUE-2, same journal and issue.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1689", "label": "same", "error_type": "", "notes": "Same name Aleksander Antoni Ciechanowiecki, male, born 1833.", "fetches": 0, "exposure": false}

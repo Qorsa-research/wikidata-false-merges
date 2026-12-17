@@ -1,0 +1,35 @@
+{"sheet_id": "S701", "label": "same", "error_type": "", "notes": "Disambiguation pages for the same abbreviation; Cyrillic АГД transliterates to AGD.", "fetches": 0, "exposure": false}
+{"sheet_id": "S702", "label": "same", "error_type": "", "notes": "Disambiguation pages for the same surname; Бурдиссо is the Russian spelling of Burdisso.", "fetches": 0, "exposure": false}
+{"sheet_id": "S703", "label": "different", "error_type": "homonym", "notes": "GND record: born 1963, dissertation in medical faculty; other is computer scientist with Dr. rer. nat. Saarland 1996.", "fetches": 1, "exposure": false}
+{"sheet_id": "S704", "label": "partial conflation", "error_type": "class", "notes": "General ecological breeding season versus bird incubation period (Brutzeit, ornithology); concepts overlap only partly.", "fetches": 0, "exposure": false}
+{"sheet_id": "S705", "label": "different", "error_type": "homonym", "notes": "States/territories disestablished 2021 versus abolished administrative divisions 2021; record 1 already carries a distinct Japanese category label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S706", "label": "same", "error_type": "", "notes": "Disambiguation pages for the same term; Адамас is the Cyrillic spelling of Adamas.", "fetches": 0, "exposure": false}
+{"sheet_id": "S707", "label": "same", "error_type": "", "notes": "Both the French Parti animaliste founded 2016; Spanish page is the same party.", "fetches": 0, "exposure": false}
+{"sheet_id": "S708", "label": "different", "error_type": "class", "notes": "Record 1 is the 2006 shooting event; record 2 holds biography pages titled for the person Sean Bell.", "fetches": 0, "exposure": false}
+{"sheet_id": "S709", "label": "same", "error_type": "", "notes": "Both disambiguation pages for 中庸, on zhwikisource and zhwiki.", "fetches": 0, "exposure": false}
+{"sheet_id": "S710", "label": "same", "error_type": "", "notes": "Same battle, same coordinates, shared National Library of Spain ID XX5191155.", "fetches": 0, "exposure": false}
+{"sheet_id": "S711", "label": "same", "error_type": "", "notes": "Both categories for islands in Central Sulawesi (Sulawesi Tengah), in different languages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S712", "label": "same", "error_type": "", "notes": "Same name, Labour politician, identical birth date 1985-02-06.", "fetches": 0, "exposure": false}
+{"sheet_id": "S713", "label": "same", "error_type": "", "notes": "Same GeoNames ID 754333, same name, near-identical coordinates in Poland.", "fetches": 0, "exposure": false}
+{"sheet_id": "S714", "label": "same", "error_type": "", "notes": "Shared VIAF 23470284; same name, jurist, born Odesa 1918, died 2008.", "fetches": 0, "exposure": false}
+{"sheet_id": "S715", "label": "same", "error_type": "", "notes": "Chinese category's main topic is the 3rd Central Executive Committee of the CCP, matching the English category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S716", "label": "same", "error_type": "", "notes": "Same name transliterated; identical birth and death dates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S717", "label": "cannot tell", "error_type": "", "notes": "Record 2 has only label and country; ruwiki title disambiguator implies several places named Скартынь.", "fetches": 0, "exposure": false}
+{"sheet_id": "S718", "label": "same", "error_type": "", "notes": "Same concept: unaccredited institutions of higher education/learning; record 2 is sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S719", "label": "different", "error_type": "homonym", "notes": "Category on transidentity among European peoples versus category of transgender topics by continent; different scopes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S720", "label": "cannot tell", "error_type": "", "notes": "Same name and rounded coordinates but different municipalities; could be one masia misassigned or two neighbouring ones.", "fetches": 0, "exposure": false}
+{"sheet_id": "S721", "label": "same", "error_type": "", "notes": "ORCID shows geoinformatics PhD at Palacký University Olomouc 2015, matching the Czech geoinformatician born 1985.", "fetches": 2, "exposure": false}
+{"sheet_id": "S722", "label": "same", "error_type": "", "notes": "Identical records: same IAPH code and Guía Digital ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S723", "label": "different", "error_type": "homonym", "notes": "Polish regulatory sign class (znaki dodatkowe) versus generic/Luxembourg supplementary sign concept; country-specific classes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S724", "label": "same", "error_type": "", "notes": "Record 1 lists Manfluencer as alias; both subclasses of influencer for the same phenomenon.", "fetches": 0, "exposure": false}
+{"sheet_id": "S725", "label": "same", "error_type": "", "notes": "Identical labels, location and street address in Tabriquet, Salé.", "fetches": 0, "exposure": false}
+{"sheet_id": "S726", "label": "same", "error_type": "", "notes": "Chinese category title means leaders of Belgian political parties, matching the other category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S727", "label": "same", "error_type": "", "notes": "Record 1 is a bare human named Jack Charlton; nothing points to a second person.", "fetches": 0, "exposure": false}
+{"sheet_id": "S728", "label": "partial conflation", "error_type": "homonym", "notes": "Distinct genes (Entrez 51507 chr20 vs 23168 chr15); record 2 already carries RTF2 label and bswiki RTF2 page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S729", "label": "different", "error_type": "homonym", "notes": "Record 1 is the 2110s BC decade category (slwiki title); record 2 is the single-year 2110 BC category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S730", "label": "same", "error_type": "", "notes": "Same full name with patronymic in transliteration and same birth year 1946.", "fetches": 0, "exposure": false}
+{"sheet_id": "S731", "label": "same", "error_type": "", "notes": "Same dry stone walls in Partida de la Herrada, El Pinós, same heritage designation and aliases.", "fetches": 0, "exposure": false}
+{"sheet_id": "S732", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 mixes a Margot Friedländer née Schwarz (Stolperstein bio 2352, Friedrichshain) with the survivor's Bendheim plaque image.", "fetches": 0, "exposure": false}
+{"sheet_id": "S733", "label": "same", "error_type": "", "notes": "Record 1 is a bare label identical to the song title (fullwidth sign as in the wiki page name).", "fetches": 0, "exposure": false}
+{"sheet_id": "S734", "label": "different", "error_type": "class", "notes": "A human researcher versus petrochemistry, a branch of geology.", "fetches": 0, "exposure": false}
+{"sheet_id": "S735", "label": "same", "error_type": "", "notes": "Same title, 9th Earl Temple of Stowe, identical birth date 1955-09-11.", "fetches": 0, "exposure": false}

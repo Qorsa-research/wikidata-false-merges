@@ -1,0 +1,35 @@
+{"sheet_id": "S1121", "label": "same", "error_type": "", "notes": "Same category; record 2 is the Portuguese Wikinews page, whose label matches record 1's pt label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1122", "label": "different", "error_type": "homonym", "notes": "Entertainment events category vs Organized (planned) events category; distinct scopes, differing combined topics.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1123", "label": "same", "error_type": "", "notes": "Same hotel name, Chinese name, coordinates, 3-star rating in Taipei; differing booking IDs only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1124", "label": "same", "error_type": "", "notes": "Identical records with same Bavarian monument ID D-1-7932-0182.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1125", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 mixes Armenian Hovsep with Hebrew Yosef (Hebrew script, native label, Israel frequency); record 2 is plain Hovsep.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1126", "label": "same", "error_type": "", "notes": "Same taxonomy template Locustelloidea on different wikis.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1127", "label": "same", "error_type": "", "notes": "Same UAI code 0530048P, website immac.fr, coordinates in Laval.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1128", "label": "same", "error_type": "", "notes": "Same khutor Krutoy Log in Kikvidzensky District, Volgograd Oblast.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1129", "label": "partial conflation", "error_type": "class", "notes": "Car museum vs former cinema building at same address; record 1 aliases Kino Na Travnici, mixing organisation and building.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1130", "label": "same", "error_type": "", "notes": "Same DOI, title, journal, volume, pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1131", "label": "different", "error_type": "homonym", "notes": "Ism masdar explicitly 'different from' masdar; two distinct Arabic grammar concepts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1132", "label": "same", "error_type": "", "notes": "Same NZ river name; coordinates differ (source vs mouth) along a 28 km river.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1133", "label": "same", "error_type": "", "notes": "Same game title RollerCoaster Tycoon Wonderworks, upcoming video game.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1134", "label": "different", "error_type": "class", "notes": "Henry Stickmin video game series (series IDs) vs The Henry Stickmin Collection single 2020 game.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1135", "label": "different", "error_type": "homonym", "notes": "Fiction set in 1916 vs broader Works set in 1916; distinct categories.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1136", "label": "same", "error_type": "", "notes": "Catalan llenguatge juridic = legal language; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1137", "label": "different", "error_type": "homonym", "notes": "Yugoslav admirals generally vs admirals of the Royal Yugoslav Army only; narrower distinct category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1138", "label": "same", "error_type": "", "notes": "Record 2 is an unlabelled Wikipedia category; sparse, nothing contradicts record 1.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1139", "label": "different", "error_type": "homonym", "notes": "Botanist 1884-1945 vs living Slovak AI computer scientist in Kosice.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1140", "label": "same", "error_type": "", "notes": "Thinkfree Inc. is an alias of the Thinkfree company record.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1141", "label": "same", "error_type": "", "notes": "Same GND and Yale LUX IDs, same dates 1906-1944, literary critic; kana reads Hisao.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1142", "label": "same", "error_type": "", "notes": "IPNI: Ales Horak, algae, fl. 2009, protist Roombia paper; matches Czech molecular biologist/protistologist.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1143", "label": "same", "error_type": "", "notes": "Same DOI (case only), title, author, journal, pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1144", "label": "different", "error_type": "class", "notes": "Disambiguation page vs the economic five-year plan concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1145", "label": "partial conflation", "error_type": "class", "notes": "Railway station vs settlement/electoral district of same name; record 1 mixes station with village pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1146", "label": "different", "error_type": "class", "notes": "Qing-dynasty literati group vs the general literati profession concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1147", "label": "same", "error_type": "", "notes": "Same title, journal, volume 236, pages 102-110, authors.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1148", "label": "same", "error_type": "", "notes": "Same Dreamcast/arcade shooter Charge'n Blast; 1999 vs 2000 regional release dates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1149", "label": "different", "error_type": "class", "notes": "Librairie Dalloz bookshop (1984, Paris) vs Editions Dalloz publishing house (1845).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1150", "label": "same", "error_type": "", "notes": "Same name and shared ISNI 0000000139162419.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1151", "label": "same", "error_type": "", "notes": "Identical records, same DOI.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1152", "label": "same", "error_type": "", "notes": "Both are the Tuesday disambiguation page on different wikis.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1153", "label": "same", "error_type": "", "notes": "Same election, date 1934-11-06, labels identical.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1154", "label": "same", "error_type": "", "notes": "Los bultos cubanos is the Spanish name of Cuban packages; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1155", "label": "different", "error_type": "homonym", "notes": "Different monuments: Fortin de Veracierto vs Fortin de Santa Rosa, different WLM IDs.", "fetches": 0, "exposure": false}

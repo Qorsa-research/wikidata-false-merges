@@ -1,0 +1,1963 @@
+sheet_id,label,error_type,notes
+S001,different,class,Record 1 is the JAVMA periodical; record 2 is a 2000 article in Journal of Southern History.
+S002,same,,"Heritage monument 'Faro de José Ignacio' in José Ignacio, Maldonado is the lighthouse itself."
+S003,same,,Both are Crispin disambiguation pages; svwiki page simply another language version.
+S004,same,,"Nepali label is a transliteration of Gwangju; sparse record, nothing points to Gwangju, Gyeonggi."
+S005,same,,Both American anthropologist and author David Vine; record 2 employed at American University.
+S006,same,,"Same category scope: Cameroonian sports executives/administrators, in English, French and Italian."
+S007,different,homonym,Different MémorialGenWeb IDs and arrondissements: 5th-arrondissement memorial vs Île du Souvenir memorial in 6th.
+S008,same,,"Record 1 itself links dewiki Schnellzeichner; record 2 labelled Schnellzeichner/Caricaturista, same occupation concept."
+S009,same,,Positions agree within one arcsecond; identical SIMBAD and Gaia identifiers.
+S010,same,,Record 2 is only the euwiki page with the identical song title.
+S011,same,,Same name; enwiki and nlwiki pages for the Dutch politician.
+S012,same,,Commons category and skwiki article for Red Bottoms Tour match the tour article record.
+S013,same,,Chinese category name means municipalities of Calabria region.
+S014,different,homonym,"1537-1580 daughter of 1st Earl of Lincoln vs Bridget Fiennes 1604-1650, wife of 4th Earl."
+S015,partial conflation,homonym,"Record 1 labelled Sandbanks Hotel (GeoNames, different coordinates) but carries Haven Hotel Commons category; two hotels mixed."
+S016,same,,Identical label Wikimania 2020; swwiki page for the same conference edition.
+S017,same,,Kotava page name for 24th of August; day-of-year item.
+S018,same,,"Chechen page 'Чариклар (Мерам)' transliterates Çarıklar, Meram."
+S019,same,,Both 'Awad sold his land' Egyptian operetta; record 1 lists the full title as alias.
+S020,same,,Dutch title of the Rosary mysteries painting series; matches the Antwerp St. Paul's cycle; inception date likely loose.
+S021,same,,Both the history of medieval Rome; label and descriptions match.
+S022,same,,Uzbek 'Pyezoelektr effekt' is piezoelectricity.
+S023,different,homonym,"Different Peerage IDs; Maj.-Gen. with daughter Margaret likely the father Charles Warren, not the 1840-1927 general."
+S024,same,,"Identical DOI, title, author, volume, issue and pages."
+S025,different,homonym,Module:Calendar and Module:Calendrical Calculations are differently named Lua modules.
+S026,different,homonym,"AM America ran Jan-Oct 1975, the predecessor; GMA began 1975-11-03."
+S027,different,class,Disambiguation page vs the EU monitoring mission organisation in Georgia.
+S028,partial conflation,class,Library institution (founded 1965) vs heritage-listed building at same address; organisation and building.
+S029,same,,Record 2 is an empty Wikimedia category stub; nothing indicates a different entity.
+S030,same,,Same SIMBAD ID MCC 858; M-type star in Cepheus within ROSAT positional error.
+S031,different,homonym,Category of people who died in 2026 vs category of lists of 2026 deaths.
+S032,same,,1728 US predates independence; 'United States' and 'Thirteen Colonies' categories cover the same scope.
+S033,same,,Both navigation templates for municipalities of the Prättigau/Davos region.
+S034,same,,Identical Apple Podcasts and Spotify IDs and official website.
+S035,same,,"Same 2024 Maury and Bustillo film, Le Mangeur d'âmes."
+S036,same,,"Same star: shared catalog codes, SIMBAD ID, near-identical coordinates and distance."
+S037,different,homonym,"Two Avsyuk glaciers: Dzungarian Alatau (45.12,80.63) vs Trans-Ili Alatau (43.12,77.46)."
+S038,same,,Slovak 'Tlač v Belgicku' (press in Belgium) category plausibly the Belgian newspapers category; nothing points to two.
+S039,partial conflation,homonym,"Record 1 mixes Microsoft article (label, Masood, DOI 42321) with Italian universities article (title, Abbott, PMID)."
+S040,same,,Micalvi class record lists alias Taitao-class; same Chilean patrol vessel class.
+S041,same,,Same name in Cameroon; Bogo lies within Diamaré; village vs neighborhood typing differs only.
+S042,different,homonym,Distinct Rijksmonument numbers 511623 vs 511625: separate components of Fort Honswijk complex.
+S043,same,,Kochi-Shinden is listed alias of Tosa-Shinden Domain; same branch domain.
+S044,same,,"Identical records, same GND ID."
+S045,different,class,Catalan illustrator (human) vs Chinese residential community.
+S046,different,class,Disambiguation page vs type of museum concept.
+S047,same,,"Same game Fragment's Note+, shared IGDB ID; record 2 is its Steam Windows release."
+S048,same,,Record 2 lists 'historien moderniste' alias; same historian occupation.
+S049,same,,"Same article: identical DOI, title, author, pages."
+S050,same,,"Same Bahşılı district of Kırıkkale Province, spelling variant."
+S051,different,homonym,"Lund/Basel hospital researcher (ORCID) vs French scholar born 1945, advisor Le Moigne; different careers."
+S052,same,,Arabic page on US diplomatic cables leak (Iran) matches same topic.
+S053,same,,Shared GTAA ID 99516; Tonny is listed alias of Dutch actor Tonnie Foletta.
+S054,different,class,Nynorsk article on vehicle decoration (topic) vs Wikimedia category Decorated vehicles.
+S055,same,,UNRWA Director and Commissioner-General are the same office under old/new title.
+S056,partial conflation,homonym,"Same 1899-1963 man, but record 2 also carries a 1924 birth date and writer role from another Schunke."
+S057,same,,Identical DOI and bibcode.
+S058,same,,"Citadel basketball player, consistent; unnamed record matches Bill Machorek."
+S059,same,,"Shared ISNI and VIAF, birth year 1921; poet Peter Russell."
+S060,same,,Turkish category title translates to entertainment companies established in the 1910s.
+S061,same,,"Armenian transliteration of Castellgalí, Spain."
+S062,different,homonym,Distinct Rijksmonument numbers 511623 vs 511629: separate components of Fort Honswijk.
+S063,same,,Sparse mgwiki Noble Park page; nothing points to a different Noble Park.
+S064,same,,"Same Washington state IT agency, inception 1987, matching names."
+S065,same,,羊肉 is Chinese for sheep meat/mutton.
+S066,same,,Same gene: identical GeneDB ID and coordinates.
+S067,different,homonym,Writer born 1966 vs historian 1894-1964; different GND and VIAF.
+S068,same,,"Identical journal records, same DOI."
+S069,same,,"Identical article records, same PMID."
+S070,same,,Turkish category title means births in İzmir Province.
+S071,same,,"Same name, painter, birth and death years 1910-1986 match."
+S072,different,homonym,"Two Villafalletto churches: distinct BeWeb (24462 vs 24461) and WLM IDs, different names; only coordinates shared."
+S073,same,,Catalan 'Defensors de la pseudociència' category matches 'Advocates of pseudoscience' category.
+S074,different,class,Topic item (homophobia in Brazil) versus a Wikimedia category page on the same topic.
+S075,different,class,"Church building (Rijksmonument 10018) versus its separately listed steeple (Rijksmonument 10019), different addresses."
+S076,cannot tell,,"Record 2 only labels; record 1 says 'different from' an identically named item, so record 2 may be that other item."
+S077,same,,"Identical ISBN-13, DOI, publisher, date and author: one 2009 Princeton publication."
+S078,partial conflation,class,Settlement (GeoNames 3469984) versus municipality; record 2 already carries the settlement's 3469984 as OpenWeatherMap ID.
+S079,same,,Marathi label transliterates Hilary Fernandes; nothing points to a different person.
+S080,different,class,A rabbi (1886-1928) versus a 2016 scholarly article on fluidic photography.
+S081,same,,"Fasano del Garda locality and Fasano settlement, both in Gardone Riviera."
+S082,same,,Portuguese and English categories for buildings and structures in Évora District.
+S083,same,,German and Italian disambiguation pages for the same name Tassoni.
+S084,same,,Polish 'Pałac w Jabłonnie' is Jabłonna Palace.
+S085,partial conflation,class,Record 1 is flagged 'Wikidata item that needs to be split' and mixes philosophical concept with PATO quality; record 2 bare label.
+S086,same,,Savannah River Plant is the former name of Savannah River Site; same description.
+S087,same,,"Record 1 labels include 'O Porto Interior' and Inner Harbour; same latitude, Macau."
+S088,same,,Same Latin-script family name Siara; language attribution differs but name items are per spelling.
+S089,same,,"Shared ISNI and VIAF, same birth year 1977."
+S090,same,,Uzbek 'Manzarali/Dekorativ oʻsimliklar' means ornamental plants.
+S091,same,,Polish navigation template for Broye district matches the Broye municipalities template.
+S092,same,,"Loop profile: director, L V Prasad Eye Institute; sparse enwiki person record consistent, nothing indicates a second person."
+S093,same,,"Full name matches record 1 alias; same birth date 1938-02-22, economist."
+S094,same,,Both disambiguation pages for surname Falin; record 1 already holds dewiki Falin.
+S095,same,,"Same round cairn, Rhiw Arw, identical coordinates."
+S096,same,,"Same name, composer, born 1794, died 1870; Serbian name variants."
+S097,partial conflation,class,Record 1 labelled as minister/list of persons but linked to ministry article; record 2 is the Greek ministry.
+S098,different,homonym,"Born c.1562 died by 1597 versus 1646-1690, different children; two women."
+S099,same,,Swedish category Gera matches the multilingual category Gera.
+S100,same,,"Russian 'Книга Кемит' is the Book of Kemit/Kemyt, Egyptian text."
+S1000,different,class,Disambiguation page vs family name Bezzola.
+S1001,same,,Cherkashchany village in Ukraine; sparse cewiki record consistent with Myrhorod village.
+S1002,same,,"Alexander Manasse, production designer born 1962 in both."
+S1003,same,,Both 1960 Norwegian road cycling championships (nn and no wiki).
+S1004,same,,Istanbul Financial Center in Turkish and English/French.
+S1005,same,,Both categories of Tanzania-Uganda relations.
+S1006,partial conflation,homonym,Record 1 mixes English name Innocent with Ukrainian Inokentiy; record 2 is Russian given name Innokentiy.
+S1007,same,,"Same product mimex: agave aguamiel food by AGMEL, same website."
+S1008,same,,"Same DOI 10.3847/0004-637X/819/2/98, title, volume and page."
+S1009,same,,"Alan N. Schechter, biochemistry researcher; name matches, nothing indicates two people."
+S101,different,class,Slovene disambiguation page Franc Novak versus SS officer Franz Novak (person).
+S1010,different,class,"Disambiguation page vs Böckl, a luge sled (Rennböckl)."
+S1011,same,,"El Ermitaño, Álvaro Obregón, identical coordinates 19.3, -99.27."
+S1012,same,,Same Rome church; record 1 lists alias Santa Maria in Campo Marzio and matching Turkish label.
+S1013,same,,"Suurijärvi/Suri-Yarvi lake in Karelia; names consistent, no contradiction. Catalogue link gave unrelated page."
+S1014,same,,"KOI-721 = Kepler-654: same catalog codes, coordinates, SIMBAD ID."
+S1015,same,,"Kuhpayeh Rural District, Saveh County; pnbwiki title names Saveh County."
+S1016,same,,Record 1 is an empty Wikimedia category; nothing contradicts the Genocide category.
+S1017,same,,"Same river Tresna in Tver Oblast, identical coordinates 57.25, 35.9."
+S1018,same,,Both categories cover streets in Uzbekistan; Russian label is the same scope.
+S1019,partial conflation,class,Tram stop versus tramway track loop at same site; record 2 itself mixes stop complex and track loop.
+S102,different,homonym,Paganelli family of Fabriano versus Paganelli family of Ostra; different civic nobilities.
+S1020,different,homonym,"NN and AEGON life insurers: different names, LEIs and Slovak registration IDs."
+S1021,same,,"Same Sellars article, Classical Philology 98(3) 2003; publisher DOI and JSTOR DOI."
+S1022,same,,"Same Lviv building: identical Wiki Loves Monuments ID, image and coordinates."
+S1023,same,,"Economist Roger Sherman, born 1930, died 2010 in both records."
+S1024,same,,"kkwiki page names Ignatovtsi in Veliko Tarnovo oblast, matching record 2."
+S1025,same,,Sauce Nantua and Nantua sauce are the same sauce in French and English.
+S1026,same,,"Village Nyinezara in Masindi District, Uganda in both."
+S1027,same,,"Aparavirus tauraense is the binomial name for Taura syndrome virus, same genus Aparavirus."
+S1028,partial conflation,class,Wiki hosting service versus its Fandom News and Stories site (has part); record 2 also carries Fandom brand aliases.
+S1029,same,,"Chardin still life, Ashmolean Museum, 1733 in both."
+S103,same,,Russian 'Гренки' corresponds to crouton; record 1 already includes fried-bread variants.
+S1030,same,,"Record 2 contains GeoNames 3729976 of record 1; same river in Ouest, Haiti."
+S1031,same,,E-hindamine is Estonian for e-assessment.
+S1032,same,,Identical label Category:Saudi Arabia templates.
+S1033,different,class,"Manor house versus village named after the manor, with own population and postal code."
+S1034,partial conflation,class,Amsterdam neighbourhood Marineterrein versus Rijksmonument building complex on it; shared aliases and image.
+S1035,same,,Both categories list localities of Nisporeni District.
+S1036,different,homonym,"Distinct Rijksmonument IDs 511626 and 511623, two components of the Fort Honswijk complex."
+S1037,same,,Halmfrucht means cereal crops; both describe the crop class.
+S1038,different,class,Individual male person (GND) versus Tschirnhaus noble family.
+S1039,same,,Meranti sarang punai bukit is a Malay common name for Shorea ovata; no conflicting evidence.
+S104,same,,Lyn is short for Lynette; both female literary academics named Innes.
+S1040,different,homonym,Composer born 1981 versus Thomas Newman's daughter born 2004; different spelling.
+S1041,same,,Both are geography of Oceania by country categories.
+S1042,same,,"Same building Steinenberg 4 Basel, same image and coordinates."
+S1043,same,,Both disambiguation pages for the name Joel Miller.
+S1044,same,,Both albums titled First Strike; sparse but nothing indicates two albums.
+S1045,same,,"South Sudanese politician, member of National Legislative Assembly; Bol Toby Maduot is consistent."
+S1046,same,,"Same name 陸輿, male jinshi holder; no conflicting details."
+S1047,same,,Ácido quermésico is Spanish for kermesic acid.
+S1048,same,,"Shared Yale LUX ID, same diplomat born Madrid 1900, died 1983."
+S1049,same,,Both disambiguation pages for Contento.
+S105,same,,Estonian 'UK and South Korea trade agreement' matches the UK-South Korea FTA.
+S1050,same,,فروشنده means salesman; both disambiguation pages for Salesman.
+S1051,partial conflation,class,Heritage arsenal building vs Brussels neighbourhood named Arsenal on the same site; building and district overlap only in part.
+S1052,same,,enwiki Prince Arran and azwiki Arran (ruler) both name the legendary ruler Arran; nothing points to two people.
+S1053,same,,Greek name Μπάμπης Κανδηλάπτης transliterated two ways; sparse but consistent.
+S1054,different,class,Canton of Bas-Mono prefecture (admin unit) vs human settlement Attitogon; same coordinates but different kinds of thing.
+S1055,partial conflation,homonym,Record 1 already mixes the Córdoba school (CUE 140288400) with the Buenos Aires school José Ignacio Gorriti (CUE 020088000).
+S1056,same,,Etimesgut district and cebwiki Etimesgut İlçesi (district) are one district; coordinates nearly match.
+S1057,same,,Portuguese-label category is the ptwiki page of the Mexican children's films category.
+S1058,different,class,"Pseudohistory (broad concept) vs RationalWiki 'Alternate historical chronology', a narrower subtopic; not one concept."
+S1059,same,,Disambiguation pages for the identical string Schin on dewiki and nlwiki.
+S106,same,,"Identical records: same title, authors, volume and ADS bibcode."
+S1060,same,,Same Tissot painting with the same Joconde ID M5009000700 at Compiègne.
+S1061,same,,akwiki 'Nkyekyem:User or' is the Akan page of Category:User or.
+S1062,same,,"Same name, 1904-1963 dates, Győr birthplace and diplomat role."
+S1063,same,,"BALaT: Albert Devos born 1868 Oostakker (Ghent); Devos-Fernez active 1902-05 with works at Ghent STAM. Consistent, but the link is weak."
+S1064,different,class,Facebook Reels platform/service vs an individual Facebook reel (visual work).
+S1065,same,,"Romanian 'Flotor' means float, the buoyant object; nothing conflicting."
+S1066,same,,"Wars of Vendée is typed as a war in Vendée, described by Britannica 11th edition; same conflict despite the stray disambiguation description."
+S1067,same,,Teubel/Teubelius with identical birth and death dates 1593-01-06 and 1653-09-10.
+S1068,different,class,"Interrobang punctuation mark (concept, several code points) vs the specific Unicode character U+203D."
+S1069,same,,Both are Wikimedia categories with Commons category 'Cities in Mali'.
+S107,same,,Sorgenfrey line is the reals with lower limit topology; record 2 aliases include Sorgenfrey line names.
+S1070,same,,"suwiki Adirejo, Pekalongan, Lampung Wétan is the village Adi Rejo, Pekalongan, East Lampung."
+S1071,different,class,rowiki article on a MATLAB parallel tool vs the enwiki list article of MATLAB software.
+S1072,same,,"Same title, author, journal, volume, issue and pages; two DOIs (Wiley and the legacy Academic Press DOI) for one article."
+S1073,same,,"Same APA Xeriuini in Caracaraí, inception 1999, area 1671694 ha."
+S1074,different,class,Fictional club as organisation vs fictional club as weapon type; homograph label.
+S1075,same,,Identical records with the same PubMed ID 15367843.
+S1076,different,class,Queenstown suburb vs bight in Lake Wakatipu; different NZ Gazetteer IDs 56154 and 5647.
+S1077,partial conflation,class,"Record 2 mixes the publishing firm (business, 1840-1888) with the person's birth and death data; record 1 is the person."
+S1078,different,homonym,"Two Villa Banfi in Vimercate: Via Mazzini 50 vs Via Cereda 15 (ex-convent), distinct Lombardia IDs."
+S1079,different,class,"Rugbrød, the Danish rye bread, vs rye bread in general (broader class)."
+S108,same,,Urdu category title translates to Skiing in Spain; both Wikimedia categories.
+S1080,same,,Catalan and French navigation templates for the Fortified Position of Liège.
+S1081,different,homonym,Encyklopedia Teatru page 77546 (1763-1805) links a son also named Dominik; record 2 is the separate entry 77547.
+S1082,same,,Italian-label category Miss Corea is the itwiki page of Category:Miss Korea.
+S1083,same,,Galician category of University of Gdańsk alumni matches the multilingual category.
+S1084,same,,Same itch.io numeric ID 1514149 and IGDB ID path-of-achra.
+S1085,different,homonym,Jaan Üksküla c.1520-before 1563 with adult children vs Johann von Uexküll who died 1535 in Tallinn; dates are incompatible.
+S1086,same,,"Shared VIAF 172262544, same name, female, born 1963."
+S1087,same,,"Disambiguation pages for the same phrase, Italian title is a direct translation of Commonwealth District."
+S1088,different,homonym,Disambiguation pages for different strings: 'Village' vs Russian 'Деревня'; record 1 even says different from Village.
+S1089,different,class,Family name item Corrêa vs disambiguation page Correia; different kinds and spellings.
+S109,same,,Thai category title means trams in Morocco; matches Category:Tram vehicles in Morocco.
+S1090,same,,"Same uncommon name, researcher; GND record (b. 1984) consistent with Tilburg scholar; nothing points to two people."
+S1091,same,,Both categories for July 2023 in Australia; enwiki and commons both titled 'July 2023 in Australia'.
+S1092,same,,"Identical label; record 1 is empty stub, nothing contradicts."
+S1093,same,,Urdu label is the Urdu name listed as urwiki/skrwiki title for Sulaym ibn Qays.
+S1094,same,,inornatus/inornata are gender-agreement spellings of one Pemphredon species.
+S1095,same,,"Same village name, both in Mbale District, Uganda."
+S1096,same,,Both categories for Eastern Mande languages; Croatian label translates the English.
+S1097,different,class,Half-title page vs half-title leaf; distinct TDKIV terms 000001322/1324 vs 000001323.
+S1098,same,,"Record 2 is Commons category IMO 9113599, matching record 1's IMO number."
+S1099,same,,"Same nagari Bawan, Ampek Nagari, Agam across ms/id/min wikis."
+S110,same,,"Identical records: same title, author, ISBNs and DOI."
+S1100,different,homonym,"Different genealogics IDs; Nieroth woman married a Hauenschildt; record 1 is a Hauenschild (Rosen-married), likely descendant. Fetch failed (401)."
+S1101,different,homonym,Two distinct Mecosaspis species names (laeta vs chalybeata) with separate GBIF/CoL IDs; fetches failed (403).
+S1102,same,,Λιάπηδες is the Greek name of the Liapes/Labs Albanian subgroup.
+S1103,different,homonym,Different ORCIDs (0000-0003-1797-2888 vs 0000-0003-0390-1501); record 2 is a 1938-born Georgia ecologist.
+S1104,same,,"Same SIPA ID 4555, same Faro location and coordinates."
+S1105,same,,Chinese category title means administrative divisions disestablished in 1949.
+S1106,different,class,System-theory concept vs Italian disambiguation page 'Singolarità'.
+S1107,same,,Same school board name; frwiki stub matches the Quebec school board record.
+S1108,partial conflation,class,"NRHP library building (114 E 3rd, 1936) vs Pope County system main library organisation (116 E Third); shared Libraries.org ID."
+S1109,same,,French SIREN entry is a foreign company not in RCS: the Indian Mazagon Dock Limited registered in France.
+S111,same,,Both disambiguation pages for Cathedral of Saints Peter and Paul; Czech title is direct translation.
+S1110,different,class,French disambiguation page vs Italian word 'tregenda' (witches' gathering).
+S1111,different,homonym,Flower-based drinks category is broader than Flower tea category; distinct topics.
+S1112,different,homonym,"Thiruvananthapuram village (8.54,77.06; PIN 695102) vs Kollam village (8.71,76.79; PIN 691566)."
+S1113,same,,Same title; Robbins ballet to Beethoven bagatelles matches ballet with composer Beethoven.
+S1114,same,,"Shared CERL cnp01958001, same death date and place, Dutch admiral; spelling variant."
+S1115,same,,"Both an industrial-estate village in Ayask, Sarayan County; Persian name means Sarayan Industrial Estate."
+S1116,same,,Azerbaijani title transliterates Tarikh-i Alam-ara-yi Amini.
+S1117,different,class,Research organisation WTZ Roßlau vs its specialist library (ISIL DE-Ma12).
+S1118,different,homonym,"Different names, dates (1700-1775 vs 1878-1945) and Saxon Biography IDs."
+S1119,partial conflation,class,"First season (12 episodes, 2011) vs whole anime series (3 seasons, 36 episodes)."
+S112,same,,"Same name, both male Catholic theologians; Czech record adds Austrian Benedictine detail, nothing conflicting."
+S1120,same,,Same taxonomy template Pristilepis across wikis.
+S1121,same,,"Same category; record 2 is the Portuguese Wikinews page, whose label matches record 1's pt label."
+S1122,different,homonym,"Entertainment events category vs Organized (planned) events category; distinct scopes, differing combined topics."
+S1123,same,,"Same hotel name, Chinese name, coordinates, 3-star rating in Taipei; differing booking IDs only."
+S1124,same,,Identical records with same Bavarian monument ID D-1-7932-0182.
+S1125,partial conflation,homonym,"Record 1 mixes Armenian Hovsep with Hebrew Yosef (Hebrew script, native label, Israel frequency); record 2 is plain Hovsep."
+S1126,same,,Same taxonomy template Locustelloidea on different wikis.
+S1127,same,,"Same UAI code 0530048P, website immac.fr, coordinates in Laval."
+S1128,same,,"Same khutor Krutoy Log in Kikvidzensky District, Volgograd Oblast."
+S1129,partial conflation,class,"Car museum vs former cinema building at same address; record 1 aliases Kino Na Travnici, mixing organisation and building."
+S113,different,homonym,"Ahmad al-Farabriy, hadith scholar in Renaissance Scholars encyclopedia, vs Ahmed Raza Khan of Bareilly (1856-1921); names differ."
+S1130,same,,"Same DOI, title, journal, volume, pages."
+S1131,different,homonym,Ism masdar explicitly 'different from' masdar; two distinct Arabic grammar concepts.
+S1132,same,,Same NZ river name; coordinates differ (source vs mouth) along a 28 km river.
+S1133,same,,"Same game title RollerCoaster Tycoon Wonderworks, upcoming video game."
+S1134,different,class,Henry Stickmin video game series (series IDs) vs The Henry Stickmin Collection single 2020 game.
+S1135,different,homonym,Fiction set in 1916 vs broader Works set in 1916; distinct categories.
+S1136,same,,Catalan llenguatge juridic = legal language; sparse but consistent.
+S1137,different,homonym,Yugoslav admirals generally vs admirals of the Royal Yugoslav Army only; narrower distinct category.
+S1138,same,,"Record 2 is an unlabelled Wikipedia category; sparse, nothing contradicts record 1."
+S1139,different,homonym,Botanist 1884-1945 vs living Slovak AI computer scientist in Kosice.
+S114,same,,Identical records with same GND ID.
+S1140,same,,Thinkfree Inc. is an alias of the Thinkfree company record.
+S1141,same,,"Same GND and Yale LUX IDs, same dates 1906-1944, literary critic; kana reads Hisao."
+S1142,same,,"IPNI: Ales Horak, algae, fl. 2009, protist Roombia paper; matches Czech molecular biologist/protistologist."
+S1143,same,,"Same DOI (case only), title, author, journal, pages."
+S1144,different,class,Disambiguation page vs the economic five-year plan concept.
+S1145,partial conflation,class,Railway station vs settlement/electoral district of same name; record 1 mixes station with village pages.
+S1146,different,class,Qing-dynasty literati group vs the general literati profession concept.
+S1147,same,,"Same title, journal, volume 236, pages 102-110, authors."
+S1148,same,,Same Dreamcast/arcade shooter Charge'n Blast; 1999 vs 2000 regional release dates.
+S1149,different,class,"Librairie Dalloz bookshop (1984, Paris) vs Editions Dalloz publishing house (1845)."
+S115,partial conflation,class,Nature reserve vs island of same name and coordinates; protected area and landform overlap only partly.
+S1150,same,,Same name and shared ISNI 0000000139162419.
+S1151,same,,"Identical records, same DOI."
+S1152,same,,Both are the Tuesday disambiguation page on different wikis.
+S1153,same,,"Same election, date 1934-11-06, labels identical."
+S1154,same,,Los bultos cubanos is the Spanish name of Cuban packages; sparse but consistent.
+S1155,different,homonym,"Different monuments: Fortin de Veracierto vs Fortin de Santa Rosa, different WLM IDs."
+S1156,different,homonym,Category of Kirov Plant military products is a narrower category than Kirov Plant products in general.
+S1157,different,homonym,"Different Mérimée IDs, addresses and coordinates; record 2 description places it in Avrainville."
+S1158,same,,"Identical title, authors, date, journal and PubMed ID."
+S1159,different,class,"Lamination process for printed products versus lamination paper, a material."
+S116,partial conflation,class,Record 1 mixes Ballum rijksmonumenten list with NT Place Names ID; record 2 is a Tiwi Islands cape.
+S1160,same,,"Same name, Indian politician, shared Google Knowledge Graph ID."
+S1161,same,,"Same name, ETH Zurich physicist, shared Google Knowledge Graph ID."
+S1162,same,,Record 1 is a bare label identical to the cyclist's name; nothing points to two people.
+S1163,same,,"Both great helm, a helmet subclass; Czech label kbelcová přilba is the standard term."
+S1164,same,,"Same name, screenwriter/writer, identical birth and death dates."
+S1165,different,class,Wikimedia list article about Djibouti regions versus the class 'region of Djibouti'.
+S1166,same,,Нова-Сажина is the Cyrillic form listed among Nowa Sarzyna's labels.
+S1167,same,,"Same art movement, same name and Concarneau link; inception 1867 vs 1870 minor discrepancy."
+S1168,same,,Turkish category name translates as 19th-century British actors.
+S1169,different,class,Ethnic group item versus a Wikimedia category about it.
+S117,same,,Armenian category title means Memorials; matches Category:Memorials.
+S1170,same,,Db-g10 is the attack-page deletion template; Romanian Șr-attack is the same template variant (Șr-g10 already listed).
+S1171,same,,"Galician category name means high-speed lines, matching the high-speed railway lines category."
+S1172,different,homonym,User cop and User cop-N are distinct language-level user templates.
+S1173,different,class,Embassy organisation versus the Mazurin mansion heritage building that houses it at Kursovoy 5.
+S1174,same,,"Same name, birth year, shared ISNI and VIAF."
+S1175,different,class,Class wheeled vehicle versus an Indonesian Wikimedia list article 'Kereta'.
+S1176,same,,"Same village name; coordinates fit Çal district, Denizli; nothing indicates two places."
+S1177,partial conflation,class,Record 1 mixes jialiang device type with the Xin Mang jialiang; record 2 is the specific NPM bronze object.
+S1178,same,,"Vanina river in Russia, shared coordinate 66.32, 52.79."
+S1179,same,,"Same edition: identical OCLC, LCCN, HathiTrust; only digitised copies (BHL, IA) differ."
+S118,same,,Same rare name; reproductive endocrinology professor and Aarhus University researcher consistent.
+S1180,same,,Russian category 'Enterprises of Udmurtia' matches Companies based in Udmurtia.
+S1181,same,,"Same townland Fahan, County Kerry, shared Logainm ID and coordinates."
+S1182,partial conflation,homonym,Male Sverre Johan vs female Gustava with separate prisoner IDs; record 2 already carries Sverre's alias and data.
+S1183,same,,"Same dates 1880-06-09 to 1958-11-11, sibling Jan Herman van Heek, Enschede."
+S1184,same,,Shared VIAF cluster 37985837; sparse record 2 consistent.
+S1185,same,,Both categories of bishops of the (arch)diocese of Turku.
+S1186,different,homonym,Cairo journal editor versus Palestinian writer from Haifa (1934-1991) sharing a common name.
+S1187,same,,Same live album title and performer Optimal Problem.
+S1188,different,homonym,Agency as professional service provider versus agency as administrative division type.
+S1189,different,homonym,National flag of Republic of Genoa versus municipal flag of the city of Genoa.
+S119,same,,Spanish label is the translation of androgen insensitivity syndrome.
+S1190,same,,Lielzalves muiža is Latvian for Lielzalve Manor; same Commons category.
+S1191,partial conflation,homonym,Trade union federation vs Fachverband (professional/trade association); record 2 itself mixes German Fachverband with Scandinavian Fagforbund (trade union).
+S1192,partial conflation,homonym,"Wards category vs category of communes, wards and townships (viwiki: all administrative units); scopes overlap only in part."
+S1193,same,,"Same name Germania VI, de and fr wiki pages; sparse but consistent, nothing suggests two yachts."
+S1194,same,,Both entrepreneur born 1863; record 2 aka Alexander von Peez; separate authority IDs likely duplicates.
+S1195,different,homonym,"Two unrelated family names, Girlington and Hiddingh."
+S1196,same,,"Same developer, engine, Steam ID 364390 and Metacritic ID; 2016 Downfall is the Redux release."
+S1197,same,,"Same painter: births Reșița 1881-12-27, death Chľaba 1960, same PIM ID."
+S1198,same,,Bosnian and English category for treaties of the Soviet Union.
+S1199,cannot tell,,"Different names, genera and IPNI IDs, yet enwiki Weingartia cardenasiana sits on record 2; synonymy unresolved, fetches blocked (403)."
+S120,partial conflation,homonym,Japanese iryo jimu is medical office clerical work; medical assistant (ISCO 3221) is a clinical support profession; overlap only partly.
+S1200,partial conflation,homonym,"Record 2 mixes acoustician 安藤四一 (b.1939, Kobe) with physicist 安藤陽一 at Cologne (ORCID, WoS); shared ISNI fits only the acoustician."
+S1201,same,,Doteli page name means carrot halwa; same dish.
+S1202,same,,Identical Scottish Witchcraft accused ID A/EGD/1528.
+S1203,partial conflation,class,"Record 1 mixes the Sejersted committee (SNL ID, alias) with report NOU 2012:2; record 2 is the report."
+S1204,same,,Lankford disambiguation page and its Russian transliteration counterpart.
+S1205,same,,"Unlabelled record only says subclass of footwear, consistent with horseshoe; nothing indicates a second entity."
+S1206,same,,"Same dates 1892-1955; record 2 already holds GND 1053094442 of Gotthelf Ekkehardt, evidently a pseudonym."
+S1207,different,class,Language family (Arawak Paraná-Mamoré) vs Mamoré-Guaporé linguistic area (sprachbund).
+S1208,different,class,Apostolic nuncio (office) in Nigeria vs apostolic nunciature (mission/building) in Abuja.
+S1209,same,,Both Hungarian ethnographer/folklorist Imre Ferenczi; huwiki page qualified folklórkutató matches eo 'etnografo'.
+S121,same,,"Same tournament edition label, 2026 Canadian Masters men's singles, in both records."
+S1210,same,,Singer stub template and Portuguese cantor stub template are equivalent.
+S1211,same,,Podlaskie Voivodeship category and Turkish equivalent.
+S1212,same,,Same category Iceland–Nigeria relations; record 2 marked duplicated category.
+S1213,same,,"Jac./Jacob Zwarts, born 1899, Dutch Jewish art historian; death 1942/1943 minor discrepancy."
+S1214,different,class,"C header signal.h vs Wikibooks chapter about it (a textbook page, not the header)."
+S1215,same,,Identical label Kartik 11 (calendar date) in Bengali and Bishnupriya wikis.
+S1216,same,,"Same Prado artwork ID, dimensions 54x37 cm, subject Francisco Verdugo."
+S1217,same,,Same Russian microelectronics company Kremny El.
+S1218,different,homonym,"Farm museum in Chillán, Chile vs GeoNames place Doña Rita in Mexico."
+S1219,different,class,Disambiguation page vs family name article Sukin.
+S122,same,,Slovak/Czech label translates to relative molecular mass.
+S1220,different,homonym,Category for the Oscar for animated short vs broader category of all animated-short film awards.
+S1221,same,,"Ice hockey players at 2026 Winter Olympics category in sk, eu, fr."
+S1222,same,,Ribadumia disambiguation pages in ceb/sv and gl.
+S1223,different,class,Russian disambiguation page vs family name item Echols.
+S1224,same,,Same human gene DEFB104A; record 2 sparse but consistent.
+S1225,cannot tell,,"Both Leonardo drawings at Christ Church; record 1 is verso JBS 17v with Envy, unclear if same as Pleasure and Pain (likely recto)."
+S1226,same,,Both are the 'Media templates' category in te and en; disambiguation-category subtype difference is minor.
+S1227,different,class,Wikimedia category versus the nationalism concept it covers.
+S1228,same,,"Same ISNI and VIAF, same name, sex and birth year 1962."
+S1229,different,homonym,Coburg Schlossplatz monument (Ernst I of Saxe-Coburg) versus Gotha monument to Ernest the Pious; different towns and coordinates.
+S123,partial conflation,class,Paper mill article vs heritage monument covering the mill plus historic housing; overlap only partly.
+S1230,same,,Finnish 'Liikenneonnettomuudet Espanjassa' is the same transport-disasters-in-Spain category.
+S1231,same,,"Same IMO 9755153, builder Vard Vung Tau and yard number 806; ship renamed and reflagged."
+S1232,different,class,Korean disambiguation page versus a US musical group.
+S1233,same,,"Aragonese 'Pico d'o Puerto' plausibly names the same Pyrenean peak; sparse but consistent, nothing points to two."
+S1234,same,,Identical name; sparse kuwiki record consistent with the Istanbul district.
+S1235,same,,Podocarpus falcatus is a listed synonym of Afrocarpus falcatus; same species (yellowwood).
+S1236,partial conflation,homonym,Record 2 labelled Pinus sylvestris category but its cs page is the narrower memorial Scots pines category.
+S1237,same,,"Same name, Russian settlement; sparse record consistent with the Ivanovo hamlet."
+S1238,same,,"Identical name, occupation botanist and floruit 1842."
+S1239,same,,Arabic qirsh/shark disambiguation corresponds to the Shark disambiguation pages.
+S124,different,homonym,"Good Afternoon America was a separate ABC programme; GMA3 began 2018 under other titles, never this name."
+S1240,same,,eswiki page name is listed as a label of the Paris church Notre-Dame de Fatima.
+S1241,same,,"Same PubMed ID 21489763, pages, volume, issue and authors."
+S1242,different,class,Noble family versus the family name 'von Schaffgotsch'.
+S1243,same,,"Italian male comics artist born 1980, same name; itwiki title 'fumettista' matches."
+S1244,same,,"Same village name in (North) Musi Rawas; alias 'Muara Rupit, Rupit, Musi Rawas' matches."
+S1245,same,,Both categories of SUNY Potsdam Bears basketball players.
+S1246,different,class,Penal-servitude concept versus Chinese disambiguation page.
+S1247,different,class,Venezuelan artist versus a French company founded 2024.
+S1248,same,,"Same DOI, DBLP ID and title; ISBNs differ only by print versus ebook."
+S1249,different,class,Family name item versus disambiguation page.
+S125,same,,Swedish Wikinews category Trosa kommun matches Trosa municipality category.
+S1250,same,,Same Austrian women's football championship season 1972/73.
+S1251,different,homonym,Capitoline Hill Dioscuri versus Quirinal (Monte Cavallo) Horse Tamers; two distinct sculpture groups.
+S1252,same,,"tgwiki title names Mezhdurechensky, Vologda, matching the other record."
+S1253,same,,Same GO:0038124 and label.
+S1254,cannot tell,,"Gazebos of Eduard and Kristián springs, separate registry entries about 6 m apart; may be two gazebos or one."
+S1255,same,,"Identical coordinates 1.42, 97.23, both islands in North Sumatra; Git/Hiligito naming variant."
+S1256,same,,Spanish category is the same 1950s demonstrations and protests category.
+S1257,different,class,Footballer born 2003 versus a disambiguation page for the name.
+S1258,same,,Same GeoNames ID 2262865 and coordinates.
+S1259,different,homonym,"German Kittel (smock/coat) versus Jewish ritual kittel, which is marked different from smock."
+S126,same,,Russian and German categories both mean organisations of Radom.
+S1260,same,,Mongolian category is the Wikipedia WikiProjects category.
+S1261,same,,"Jina Embeddings v3 LNCS chapter and the jina-embeddings-v3 preprint title: same work, published vs preprint naming."
+S1262,different,class,Heritage building record vs the Polatsk college organisation housed there; building vs institution.
+S1263,different,class,Townland in Knocknalower vs a mountain sharing the Irish name Barr na Coilleadh.
+S1264,same,,"Same PMID 12811281, journal, volume, issue, pages and authors; title variants only."
+S1265,different,homonym,Physics professor James D. Edmonds b.1939 vs climate economist James A. (Jae) Edmonds at PNNL; separate VIAF/LoC.
+S1266,same,,DAT Sami publisher and nnwiki Forlaget DAT: same publishing house.
+S1267,same,,Alberto Borges Peixoto vs Alberto B Peixoto researcher; sparse but consistent name expansion.
+S1268,same,,"Same VIAF 39926779, same name and birth year 1943."
+S1269,partial conflation,class,Company WKD sp. z o.o. vs commuter rail line WKD; record 2 also carries company aliases.
+S127,same,,Record 2 lists AS Franz Krull as alternative label; same Estonian business under Soviet-era name.
+S1270,different,homonym,Dutch Javawafel/vanilla wafer pastry vs Manner Neapolitan wafer; two distinct foods.
+S1271,same,,Korean wiki page name for Copperajah; same Pokemon species.
+S1272,different,class,Majlis term/concept vs Wikimedia disambiguation page.
+S1273,same,,"Both are brine source no. 11 fountain 'Grzybek' in Ciechocinek, same coordinates."
+S1274,same,,Same author and same Australian Faunal Directory publication ID; title variant.
+S1275,same,,Tibetan wiki page transliterates Bonaire; nothing indicates another entity.
+S1276,same,,Psittinus cyanurus abbotti and Psittinus abbotti are the same Simeulue bird ranked as subspecies vs species.
+S1277,different,homonym,"Kindergarten vs elementary school Henri Bassis; different UAI, SIRET, addresses."
+S1278,same,,Cuniculariae insulae is the Latin name of the Maddalena archipelago; both Wikimedia categories.
+S1279,same,,"Same Tourer.it ID 6387, San Bartolomeo di Musiano church in Pianoro."
+S128,same,,Dutch category Scheldwoord in het Engels equals English profanity category.
+S1280,same,,Same 2019 Camila studio album Hacia adentro.
+S1281,same,,Same VIAF cluster and birth year 1656; Czech and German name forms.
+S1282,partial conflation,class,Heritage fortification of Castrovalva vs the frazione settlement; overlap only in part.
+S1283,same,,"Karamanlar disambiguation pages in en, tr and ce wikis (ce title marks disambiguation)."
+S1284,same,,"Colonia Insurgentes (San Juan del Rio) and Insurgentes, San Juan del Rio: same Mexican locality."
+S1285,different,homonym,German history teacher b.1950 vs mathematician PhD Louvain 1998.
+S1286,different,homonym,University of Montpellier 2022- vs historic university 1289-1969 dissolved; distinct institutions.
+S1287,same,,Fahala in Spain vs Rio Fahala watercourse; sparse but consistent.
+S1288,same,,"Same Freeden 'Ideology' VSI monograph, shared ISBN and DOI."
+S1289,different,homonym,Kanji family name 田所 vs Latin-script family name Tadokoro; distinct script-specific name items.
+S129,different,homonym,Agentic state (Milgram obedience) vs agenticity (belief in agents controlling world); only name similarity.
+S1290,different,class,WTA tennis tournament in Andorra la Vella vs mountain Bony de la Pica.
+S1291,different,class,Small katakana ku letter vs Unicode character U+31F0 encoding it.
+S1292,same,,Same PMC 3691557 and identical cited works.
+S1293,same,,"Both Gölcük district of Kocaeli, near-identical coordinates."
+S1294,same,,Italian/Spanish and English pages for 1982 French Open men's doubles.
+S1295,same,,"American writer Amber Smith born 1982 in both; consistent, nothing indicates two people."
+S1296,same,,Same name variants and life dates 1926-1994; Russian painter Zakharov.
+S1297,same,,"Shared GeoNames ID 8742523, same coordinates, same Chinese name 西池乡."
+S1298,partial conflation,class,"VBL-Supercup (league body, likely men and women) vs men-only DVV supercup; overlapping scope, different organizer."
+S1299,different,homonym,"Filipino actor Dagul (b.1958/64, d.2013) vs Malaysian bodybuilder Malek Noor (b.1954, Batu Pahat)."
+S130,same,,Identical records with same DBLP ID.
+S1300,different,class,Male given name vs family name Abayomi; record 2 marked 'different from Abayomi'.
+S1301,different,homonym,Ukrainian checkpoint vs Polish checkpoint (Medyka-Szeginie); record 2 lists Ukrainian one as adjacent structure.
+S1302,cannot tell,,"Both born Bihać, same name; IMF IT staffer vs former RS minister b.1980; career overlap unclear."
+S1303,different,homonym,Memphis colossus found 1820 by Caviglia vs Grand Egyptian Museum statue found 1882.
+S1304,same,,"Same 2016 Baltic Futsal Cup season in Estonia, same sequence context."
+S1305,different,class,"Record 1 is the disputed Engishiki seat Itateno, 'said to be the same as' Date Shrine; seat vs modern shrine."
+S1306,different,class,Commons/uk template Potd/2026-02 vs enwiki Picture of the day project page; different page types.
+S1307,partial conflation,homonym,"Record 1 described as Italian sports journalist but IDs (IdRef=theses.fr 057323542, advisor Moreau) fit French philosopher."
+S1308,same,,Bosnian label 'Prirodne katastrofe u Hrvatskoj' = Natural disasters in Croatia category.
+S1309,same,,"Identical GeneDB ID, coordinates, chromosome and encoded protein."
+S131,partial conflation,class,"Gymnasium building (image of Stepanov gymnasium) vs the school Gymnasium No. 36 housed there, same coordinates."
+S1310,same,,Commons category with same main topic Forest Finns; Commons counterpart of the Wikipedia category.
+S1311,same,,Category:虐待 means abuse; matches Category:Abuse.
+S1312,same,,"Viktor Jirsa, University of Stuttgart PhD; consistent with full researcher record."
+S1313,same,,"Sorgun district in Yozgat Province, Turkey, in both."
+S1314,same,,Same doctoral advisor Henry de Lumley; Anna Échassoux is a listed alias.
+S1315,same,,"Desa Kekeran in Bali, near-identical coordinates -8.58/-8.57, 115.16."
+S1316,same,,"Shared NUKAT ID n2016261440, Dagly family, death 1715; birth year 1657/1660 variance."
+S1317,different,homonym,"Naka disambiguation vs yue-wiki 仲 disambiguation, which lists Naka as different from it."
+S1318,same,,Sparse eswiki Smögen record consistent with Swedish urban area Smögen; nothing points elsewhere.
+S1319,same,,"Identical birth and death dates 1834-09-26/1914-04-15, shared VIAF 308209424; duplicate GND."
+S132,partial conflation,class,"Yali building vs Egyptian consulate general; same Kulturenvanteri ID, record 2 already mixes building and mission."
+S1320,same,,"Identical DOI, title, authors, volume, issue, pages."
+S1321,same,,"Same species name Kundurosaurus nagornyi, same parent genus."
+S1322,different,class,Human gene ENGASE vs InterPro protein family/enzyme class EC 3.2.1.96 (Endoglycosidase H).
+S1323,same,,"WMF Group GmbH, German, parent SEB; record 1 is WMF with GmbH legal form, parent Groupe SEB."
+S1324,different,homonym,Valentin Bulgakov b.1886 vs Veniamin Fedorovič Bulgakov b.1889; different given names and IDs.
+S1325,same,,Same name and identical image file; sparse record consistent.
+S1326,different,homonym,Distinct GeoNames IDs 6225295 vs 6225117; second likely another NZ river of same name.
+S1327,different,homonym,"Bureau of Cannabis Control (DCA, 2015) vs successor Department of Cannabis Control (BCSA); distinct agencies."
+S1328,same,,"Same stolpersteine-berlin ID 24, inscription and address Friedrichstr. 76."
+S1329,same,,"Shared GND 1013053427, born London 1946, philosopher."
+S133,same,,Czech category means Moroccan patrol boats; matches Patrol vessels of Morocco.
+S1330,different,homonym,"Pauline Tantot is listed as sibling of Mathilde Tantot; twin sisters, two people."
+S1331,same,,"Identical birth 1910-08-04 and death 1972-06-19 dates, same name, Dutch male."
+S1332,same,,"Same IMDb ID tt3528756, Mexican Spanish-language 2014 thriller."
+S1333,same,,"Same rare name Emil Burok, both male; sparse but consistent, nothing suggests two people."
+S1334,cannot tell,,GND 1096366444 is an undated Filmportal screenwriter; politician has separate GND/VIAF; no evidence links or separates them.
+S1335,same,,Same taxonomy template Sporormiaceae in different language wikis.
+S1336,same,,Same NHLE number 1007903 and coordinates; same henge at Eamont Bridge.
+S1337,same,,"English and French categories for players of the same team, Shawinigan-Falls Cataracts."
+S1338,same,,"Same category, 1983 Soviet films, in different wikis."
+S1339,same,,Both are the NewJeans awards and nominations list article (es vs en/ru).
+S134,different,homonym,"Different surnames, nationalities (Tunisia vs Syria) and InterSportStats IDs; shared birth date likely copied."
+S1340,same,,"Selfville (Alabama) page matches Selfville hamlet in Blount County, Alabama."
+S1341,different,homonym,Chilean music lists category versus Chinese music-related lists category.
+S1342,same,,Same GeoNames ID 3294436 and coordinates for river Krušćica.
+S1343,different,homonym,Weight thrower (weight throw) versus shot putter (shot put): distinct athletic occupations.
+S1344,same,,"Saimaa ringed seal in both; species vs subspecies rank is a taxonomic treatment difference, same image."
+S1345,same,,Kazakh category Val-d'Oise matches Category:Val-d'Oise.
+S1346,same,,"Same ISNI and VIAF cluster, birth year 1887."
+S1347,same,,"Same DOI 10.3386/W4265, title and author."
+S1348,same,,Both categories for Asian championships in 1989 (ru vs fr/ko).
+S1349,same,,"Roman Melodul is the Romanian name of Romanos the Melodist, listed among his labels."
+S135,same,,"Both the settlement/capital of Valdemaluque municipality, Spain; settlement vs capital is the same place."
+S1350,different,homonym,"Pollack Mihály College (1970-1995, later a faculty) versus University of Pécs; distinct institutions, different ISNI/LCCN."
+S1351,different,class,Male given name item versus Chinese Wikimedia disambiguation page.
+S1352,same,,"Record 1's idwiki page is 'Yufri, Joerat, Asmat', matching record 2's village."
+S1353,same,,"Identical title, journal, volume, issue, pages, date; two DOIs for one article."
+S1354,same,,Same US Navy Neosho ship class; enwiki Neosho-class oiler.
+S1355,different,class,Indonesian disambiguation page 'Spania' versus permanent duplicate item for the country Spain.
+S1356,different,homonym,Minor orders category versus minor clerics (people) category; different main topics.
+S1357,same,,"Identical description, iHerb label, 1996 inception; odd label santemagasin only."
+S1358,same,,"Same grade, same ribbon image and recipient category; Commander of Order of Saint James of the Sword."
+S1359,same,,Same heritage code 513Г000482 and coordinates in Krychaw.
+S136,same,,Record 1 aliases Harbour Suburbs and links Mumbai Harbour Suburbs wikivoyage page; record 2 is that region.
+S1360,same,,Both disambiguation pages for the string Goh.
+S1361,same,,Обжицко is listed as a label of Obrzycko.
+S1362,same,,"Same heritage code 412Г000658, Talheim doctor's house, Hrodna, 1911."
+S1363,same,,Same ORCID 0000-0001-7249-2014 and Scilit ID.
+S1364,different,homonym,2020 DPOV class (15 built) versus 1997 Škoda Vagonka class (2 built); different Commons categories.
+S1365,same,,"Same name Jonathan Lionel Cohen, British judge, birth 1951-05-08."
+S1366,same,,"Identical exact birth and death dates (1656-09-23, 1715-08-04) and surname; given-name variant likely catalogue error."
+S1367,different,homonym,"Distinct epithets longistila vs longispina; shared GBIF 1505037 resolves to Tipula longispina only, so record 1 carries wrong ID."
+S1368,same,,"Both mountain range in Clark County, Nevada; Highland Mountains/Highland Range name variants, matching Arabic labels."
+S1369,same,,"Same Stolperstein ID 773, inscription, address and image."
+S137,same,,"Same mountain range name in British Columbia, Canada; sparse record consistent."
+S1370,partial conflation,class,District council (organisation) vs district (territory) 1974-1996; record 2 also carries council name label.
+S1371,same,,"Same name, birth date 1973-09-18, Texas House member, Democrat."
+S1372,same,,"Same title, author and DOI 10.1017/CBO9780511902628."
+S1373,same,,"Same Ukrainian name, inception 2002, same website usz.org.ua."
+S1374,same,,"Sparse Russian settlement Окулова consistent with Arkhangelsk hamlet; nothing indicates a second village, though name is common."
+S1375,partial conflation,homonym,"Record 2 mixes two players: births 1997 and 2003, two Transfermarkt and TFF IDs."
+S1376,different,class,Dutch Mariakapel disambiguation page vs lady chapel architectural concept.
+S1377,same,,"Arabic newspaper الجامعة العربية and Al-Jami'a Al-'Arabiya: same name, both newspapers."
+S1378,same,,"Identical description, birth year 1957, fields; Jaroshenko/Khorvatova likely real name and pseudonym; consecutive NKP IDs."
+S1379,same,,"Same ISNI 0000000083999307 and VIAF 91439147, born 1921."
+S138,same,,Both disambiguation pages titled Hlava.
+S1380,partial conflation,class,ruwiki Хрущёв surname page vs disambiguation pages (ruwiki Хрущёв (значения)); record 2 mixes disambiguation and family name.
+S1381,partial conflation,homonym,"Canfranc village vs Canfranc-Estación locality; record 1 has Estación label and coordinates 42.75,-0.52 mixed in."
+S1382,different,homonym,"Two different reviews of the same exhibition: different authors, journals and DOIs."
+S1383,same,,"Same given name Teresie, Latin script; record 2 sparse but consistent."
+S1384,same,,"Same 2024 compilation film, same IMDb tt32561659 and Japanese title."
+S1385,same,,"Steadroy Benjamin, Antigua and Barbuda Attorney General in both; full name variant."
+S1386,same,,"Identical GeneDB ID, coordinates, chromosome and strand."
+S1387,same,,Same NT Place Names Register ID 12318 and name.
+S1388,same,,"Yefremivka fortress of the Ukrainian Line: cultural property record and ukwiki article, same name."
+S1389,same,,"Ratkavarri is Norwegian spelling of Northern Sami Rátkkavárri, hill in Kautokeino; consistent."
+S139,same,,Same name and identical birth and death dates; duplicate GND records for one journalist.
+S1390,different,class,Skullcap garment concept vs English Wikipedia disambiguation page Skullcap.
+S1391,same,,Same Pro Football Reference ID M/MoorNi00 and birth date 1992-12-09.
+S1392,different,class,"Scherl Verlag publishing house (founded 1883) vs PK Scherl, Wehrmacht propaganda photographer credit."
+S1393,same,,Swedish and English categories for geography of Gjirokastër prefecture/county; same topic.
+S1394,same,,Record 2 lists record 1's company name 常熟印力企业管理集团有限公司 as alias of SCPG.
+S1395,different,homonym,"Nominotypical subspecies vs species: different ranks, NCBI, GBIF and WoRMS IDs."
+S1396,same,,Full name Thora Juliane Margrethe Lund matches alias of Norwegian politician born 1853; Who's Who 1912 fits.
+S1397,same,,"Same name Óscar Brayson, eswiki page vs other wikis; sparse but consistent."
+S1398,same,,Both categories for Azerbaijani film studios/companies; ruwiki variant is near-identical scope.
+S1399,different,homonym,Italian name Abdia vs Obadiah; record 2 explicitly lists Abdia as different from.
+S140,different,class,Novel Los eufemismos vs its author Ana Negri; work vs person.
+S1400,different,class,Male given name Jesus vs Communism in Germany topic; unrelated.
+S1401,same,,"Identical title, publisher, date, both ISBNs and DOI."
+S1402,same,,"Endike/Indeke are spelling variants; both villages in Republic of the Congo, nothing contradicts."
+S1403,different,homonym,"Same child, but one female and one male with distinct Geni profiles: mother and father."
+S1404,cannot tell,,"Distinct GND IDs; Low's record only shows Emergency Rescue Committee letters, which may or may not be the Klimt sitter Löw."
+S1405,partial conflation,class,"Record 1 mixes the general wild-vegetable list (de/zh) with Japanese sansai (jawiki 山菜), which overlaps record 2."
+S1406,different,class,Mountainous area (terrain region) vs group of mountains (set of peaks): distinct concepts.
+S1407,same,,"Same genus name in Chiridotidae; differing author citation looks like an error, not two genera."
+S1408,same,,"Both disambiguation pages for the same name, accent variants only."
+S1409,same,,"Sorani/Persian labels transliterate Ibrahim Pasha Baban, matching record 1."
+S141,different,class,Village in Kannauj district vs the 2015-in-transport year article; nothing shared.
+S1410,same,,Same football cup season 1995–96 Estonian Cup; record 2 a sparse duplicate.
+S1411,different,homonym,Danish Høg/Høeg disambiguation vs English Hog/HOG disambiguation: different terms listed.
+S1412,same,,Same name and birth year 1964; sparse record consistent with French artist.
+S1413,different,class,Family name item vs disambiguation page (also covering a Tibetan township).
+S1414,same,,Both are Sarah disambiguation pages; dewiki Begriffsklärung matches.
+S1415,partial conflation,class,Record 1 mixes the genus Dracomonticola (enwiki) with species Neobolusia virginea; record 2 is the genus.
+S1416,same,,"Slovak title of the Czechoslovak sports TV programme; alias 'Branky, body, sekundy' matches."
+S1417,different,class,Family name item vs disambiguation page.
+S1418,same,,Both are Babel categories for users who know Serbian (User sr).
+S1419,same,,Same article; DOI differs only in case.
+S142,different,homonym,Console/PC edition of Ratatouille game vs separate Nintendo DS edition; distinct MobyGames IDs and platforms.
+S1420,same,,Heritage record for the Tbilisi Opera House building: same coordinates and Commons category.
+S1421,same,,Hebrew 'east wind' disambiguation matches the East wind disambiguation page.
+S1422,same,,"Same DOI, title and authors; dates are online vs issue publication."
+S1423,different,class,Ukrainian disambiguation page vs family name/noble family item.
+S1424,partial conflation,homonym,"Record 2 mixes Davud Jafar oglu Davudov (scientist, director) with Davud Rasim oglu (born 1987 jurist)."
+S1425,same,,Same legal concept in different languages; shared topic category Administrative procedure.
+S1426,same,,Both are sortkey Wikimedia templates; nothing indicates distinct templates.
+S1427,same,,"Same township, Union County, Iowa."
+S1428,same,,French 'gestion de la sécurité' is a label of security management.
+S1429,same,,Same GeoNames ID 2264456 and coordinates.
+S143,cannot tell,,Two NLW family authority records; unclear whether generic Ramsay family is Andrew Crombie Ramsay's family; NLW page returned 403.
+S1430,same,,Same Danish name and lif.dk website.
+S1431,partial conflation,class,Gungthang kingdom vs zhwiki 贡塘王系 (Gungthang royal lineage): state vs dynasty overlap.
+S1432,same,,"Same village name in Malur taluk, Karnataka."
+S1433,same,,Hungarian navigation template for Intercontinental Rally Challenge years.
+S1434,different,class,Disambiguation page vs Salvadoran settlement-type class.
+S1435,different,class,French disambiguation page vs the physical concept softening point.
+S1436,same,,"Identical label, description and official website audivi.ai."
+S1437,different,class,Family name item versus Wikimedia disambiguation page.
+S1438,same,,Both categories cover Thai television series/dramas of 2019 in different languages.
+S1439,different,homonym,Category 1960 Rhodesia and Nyasaland versus category Namibia 1915: different topics and years.
+S144,same,,"Identical title, Egyptian TV series, same elCinema ID 2096582."
+S1440,same,,"Shared ISNI and VIAF; same birthplace Gdańsk, 1953, journalist/historian."
+S1441,different,class,Volume 6 of the series versus the whole 11-volume edition: part versus whole work.
+S1442,same,,Finnish list of Goldberg Variations recordings equals Goldberg Variations discography.
+S1443,different,homonym,Generic Landmarschall position versus specific Rechitsa land marshal office of the Commonwealth.
+S1444,cannot tell,,"Different children (George vs Henry L'Estrange) and surnames, but could be one mother née Peisley; unresolved."
+S1445,different,class,Literary festival 2023 versus Indonesian diplomat Dino Patti Djalal.
+S1446,same,,LOOP Juices official name Mission LOOP matches LOOP Mission; same Montreal enterprise.
+S1447,same,,"Identical family name Couroyer, Latin script."
+S1448,different,class,Pro-China camp/groups in Taiwan versus PRC United Front policy toward Taiwan.
+S1449,same,,"Same name, both MIT-educated; MIT PhD 2012 matches Harvard computer scientist."
+S145,same,,"Disambiguation pages for Péridier/Peridier, same surname spelling variants across wikis."
+S1450,same,,Both are Trepassey Bay disambiguation pages in different wikis.
+S1451,different,class,"Hill chain Rusel versus village Rusel in Schaufling, same coordinates."
+S1452,same,,"Same name, 18th-century Navahrudak official; record 1 holds several positions, consistent."
+S1453,different,homonym,Landscape designer H. Buijs versus Dutch-Canadian physicist-engineer Henry Buijs; no shared evidence.
+S1454,different,homonym,Born 1906 died 1972 versus colonel general born 1955.
+S1455,cannot tell,,"Separate GND/VIAF records; second is bare, nothing confirms or contradicts the 1955 editor."
+S1456,different,homonym,"Anna Zuckmantel and Leonhard König are co-parents of Johannes, different persons and sexes."
+S1457,same,,Russian Ба surname alias 巴 equals Chinese family name Bā (巴).
+S1458,different,homonym,Erzin district in Hatay versus Erzincan district in Erzincan; distinct coordinates.
+S1459,same,,Edred Thorsson is Flowers' pseudonym; shared GND 1234091496.
+S146,same,,Same name and birth date 1918-06-26; WWII prisoner later killed 1943 is consistent.
+S1460,different,homonym,Rhythmic gymnast born 1977 versus weightlifter born 1999.
+S1461,same,,Uzbek Xususiy sektor means private sector.
+S1462,same,,Same name Santa María Cortijo; second record sparse sitelinks only.
+S1463,partial conflation,class,"Carpena settlement record carries srwiki Riccò sitelink; frazione versus comune, different coordinates."
+S1464,same,,Same species andalasensis under synonym genera; Reptile Database lists both combinations.
+S1465,same,,Fuente de las Granadas is the Granada fountain of the pomegranates.
+S1466,same,,"Same name, aliases and futurist/keynote speaker description."
+S1467,same,,"Identical DOI, pages and author."
+S1468,same,,Both categories: royal family of the Later Lê dynasty.
+S1469,same,,"Same name Ram P. Kanwal, mathematics professor, 1924-2006."
+S147,different,homonym,1992 Philippine film Magdaleno Orbos vs Malaysian film Ops Belantara; different titles and countries.
+S1470,same,,Identical birth and death dates 1920-05-01 / 1970-05-21; Gershon likely variant of Gerhard.
+S1471,same,,"Same name, male human; sparse ptwiki record consistent with French lithographer record."
+S1472,same,,"Same village name in Malaysia; sparse records consistent, nothing indicating two settlements."
+S1473,same,,"Identical ISBN, DOI, title, author and publisher."
+S1474,different,class,"Kana surname まつだ item vs Latin-script family name item; record_1 lists Matsuda as parts, distinct name entities."
+S1475,same,,All labels mean 'established in Angola in 1923' category.
+S1476,same,,Both the number 454; arwiki page 454 (number).
+S1477,different,homonym,Disambiguation for 'Luminosidade' (luminosity) vs disambiguation for 'Enlightenment/Aufklärung'; different terms.
+S1478,same,,Both categories have main topic classical mythology; Античная мифология equals classical mythology.
+S1479,different,homonym,"Money, Power, Politics (started 2026) vs The 11th Hour (2016); distinct programs sharing presenter."
+S148,same,,"Municipality seat of Winnigstedt at 52.07,10.77 is Ortsteil Groß Winnigstedt at 52.06,10.77; same settlement."
+S1480,same,,"Jan Benisławski, Catholic bishop from Latgale; Latvian form Jānis Benislavskis, Catholic, born Balvi area; consistent."
+S1481,same,,"Same DOI, PubMed ID, authors, volume and page."
+S1482,same,,"Same GeoNames ID 8510276, coordinates and name 榛子乡."
+S1483,same,,Both categories of bishops of the Catholic diocese of Kaolack.
+S1484,same,,"Identical records: vice consul born 1826, same source."
+S1485,same,,"Painter born Lomnice nad Popelkou, died 1943; birth dates differ slightly (1884 vs 1886) but same person."
+S1486,same,,"Same name, same image, dates 1846-1910."
+S1487,same,,"Same taxon name Taraxacum praticola, species rank."
+S1488,different,homonym,Different IČO (03291715 vs 29145465) and inception dates; holding company vs operating company.
+S1489,partial conflation,class,Record_2's eswiki page is Cornisas (terraces) but statements and label describe a poem/cantos; concept vs work mixed.
+S149,different,class,"Concept pair literal/figurative language vs 比喻 (metaphor/figure of speech), a narrower single concept."
+S1490,same,,"Same GeoNames ID 1910107, coordinates and name 谭店乡."
+S1491,same,,"Both male given name Andon/Андон, Bulgarian; consistent."
+S1492,same,,"Same name variant Siggaguolba, same coordinates, same municipality."
+S1493,different,homonym,Croatian general born 1920 vs Baltic German cleric 1749-1800; different names and lives.
+S1494,same,,"Same DOI, title, authors, volume, issue, pages."
+S1495,same,,Identical records with same UGSpace ID 7602.
+S1496,same,,Both the office Wali Kota Cimahi (Mayor of Cimahi).
+S1497,partial conflation,homonym,"Record_2 already mixes spellings Marciana, Marcjana and Marcjanna; record_1 is the distinct Marcjanna name."
+S1498,same,,"Former riding school at Oldway Mansion, same coordinates; the Rotunda is that riding school."
+S1499,different,homonym,Male given name Janick vs female given name Janick; separate name entities.
+S150,partial conflation,class,"Golden-haired hou mythical creature vs Sai Tai Sui, Journey to the West character whose true form it is."
+S1500,cannot tell,,"Record_2 has no label, only alias 'Sulfad', unrelated to silibinin; too little to judge."
+S1501,same,,"Same name, grocer, identical birth and death dates 1905-11-13 / 1944-11-18."
+S1502,same,,Same name and identical birth/death dates; '(birokrat)' label matches idwiki page.
+S1503,same,,Both the Synodal manuscript collection in Moscow (German and Russian names).
+S1504,different,homonym,Higher symmetry vs Bäcklund transform: related but distinct mathematical concepts.
+S1505,same,,Turkish title means pulse repetition frequency; same Freebase ID /m/03wflr.
+S1506,different,homonym,"Joseph Engel Gerich, Franciscan fl. 1792-1803 vs Johann Anton Gerich, Teutonic priest 1724-1789; distinct names, ISNIs, dates."
+S1507,same,,"Semecarpus calcicola vs calcicolus: same species, gender-ending spelling variant, same parent genus."
+S1508,same,,"Both disambiguation pages for Yuri Pimenov, English and Russian spellings of one name."
+S1509,same,,"Both disambiguation pages for Davit Mujiri, different transliterations of the same Georgian name."
+S151,different,homonym,"Elias VII (father Elias VI, c.1200) vs Elias IX (1255-1311, father Archambaud III); different counts."
+S1510,same,,Both disambiguation pages titled SHV in different wikis.
+S1511,same,,"Identical title, authors, ISBN-13 and DOI."
+S1512,same,,"Both the San Isidro district, capital of San Isidro Canton, Costa Rica; matching coordinates."
+S1513,same,,Polish 'Katedry w Peru' is the same category as Cathedrals in Peru.
+S1514,same,,Both disambiguation pages for BI.
+S1515,same,,城池/城郭 (walled city) matches fortified/walled town concept; jawiki 城郭都市 aligns.
+S1516,same,,"Russian category 'Women artists of France, 21st century' equals 21st-century French women artists."
+S1517,cannot tell,,Le Nid du scorpion is a bare French book record; cannot confirm it translates Weasel's Luck.
+S1518,partial conflation,class,Monastery in Kungur vs prison church building (Theotokos of Vladimir); record 1 image shows the church.
+S1519,same,,"Same full birth name, same father, shared WikiTree ID Von_Oppen-1."
+S152,same,,Both Billie Jean King Cup / Fed Cup navigation templates; skwiki page titled Pohár Billie Jean Kingovej.
+S1520,same,,Albanian name of the Queen Geraldine obstetrics-gynaecology university hospital matches record 1's other label.
+S1521,same,,Korean category 'churches of Valencia' equals Category:Churches in Valencia.
+S1522,same,,"Same commune name, country and coordinates 20.81, 106.31."
+S1523,same,,Record 2 'Heap memory' with Ukrainian heap label matches record 1 heap memory concept.
+S1524,different,homonym,QLS Holdings (qlshd.co.jp) vs QPS Holdings (parent of iQPS); different companies.
+S1525,partial conflation,class,Country's Eurovision 2019 participation vs national selection show Eurovision Song CZ 2019; record 1 already holds dewiki selection page.
+S1526,same,,Bat Trang Pottery Village is the Bát Tràng village in Hanoi.
+S1527,different,class,Record 1 is a collective pseudonym (group of authors); record 2 a human born 1961 with own GND.
+S1528,same,,"Same name, shared ISNI, birth year 1797 consistent."
+S1529,different,class,State park/historic site in Santo André vs Brazilian dish arrumadinho.
+S153,different,class,Kiryat Eliezer neighbourhood vs Hebrew Wikimedia category about it.
+S1530,same,,"Russian category buildings and structures of Gori equals English category for Gori, Georgia."
+S1531,partial conflation,class,"Guesthouse business vs heritage-listed house at 193 Milton Street, same site; business vs building."
+S1532,same,,"Same title, author, journal volume, issue, pages; two DOIs from publisher migration."
+S1533,same,,Same Tajik name and official website gmit.tj.
+S1534,same,,"Watts portrait of the Ionides family; 'The Ionides Family' artwork record consistent, nothing indicates a second work."
+S1535,same,,Russian 'Tho second register' Khmer letter equals Khmer letter tho U+1792.
+S1536,same,,Same taxon name Petrophila hodgesi.
+S1537,same,,Urdu transliteration of asteroid 21015 Shigenari.
+S1538,different,class,Pokrova Orthodox parish (congregation) vs its church building in Helsinki.
+S1539,different,homonym,"Hope 209 plantation was merged into De Hoop in 1840; distinct plantations, separate source URLs."
+S154,different,homonym,Latin category for things begun in 1901 vs narrower category of publications established in 1901.
+S1540,different,homonym,Different Wyspiański drawings: catalogue 082 wax crayon 48x38 vs 062 charcoal 40x29.5.
+S1541,same,,"Ana/Anita Garbín Alonso, anarchist born Almería 1915, died 1977; Béziers burial vs Montpellier death is minor."
+S1542,different,homonym,Disambiguation pages for distinct spellings Azzam and Azam; each cites a different-from item.
+S1543,different,homonym,"Two Lancet letters with same title/page but different authors (Dunstan vs Butterworth, Bath) and distinct PMIDs."
+S1544,same,,Uzbek and Russian names of Turin Polytechnic University in Tashkent.
+S1545,same,,Template:Ok tick template; record 2 lists Template:Ok and Ok aliases across wikis for same function.
+S1546,partial conflation,homonym,Slovak brutal death metal band vs Macedonian thrash band; record 2 already holds Slovak Discogs ID and SANATORIUMbrutal Facebook.
+S1547,same,,Record 2 already lists lawiki Formula:DuCange; same du Cange reference template.
+S1548,partial conflation,homonym,Portuguese and English versions with distinct PMIDs and DOIs (bjan vs bjane); record 2 already carries both DOIs.
+S1549,different,homonym,Full Generation V list (494-649) vs a sub-range list page (599-649); different list extents.
+S155,same,,"Same-named Category:São Sebastião on Commons and enwiki, both disambiguation-type categories for the name."
+S1550,same,,"Slovenian vs Slovene literature: same concept, literature in Slovene language."
+S1551,same,,"Identical gene ID TcCLB.510121.30, coordinates and GeneDB ID."
+S1552,same,,Telugu and English/Bengali category for geographical indications in Assam.
+S1553,same,,"中道玲夏 = Reika Nakamichi, Japanese; sparse but consistent."
+S1554,cannot tell,,GmbH business (.net) vs nonprofit gemeinnützige GmbH (.eu) may be distinct legal entities; alias overlap leaves it unresolved.
+S1555,same,,"Chondrosida is variant spelling of sponge order Chondrosiida; same type image, record 2 lists Chondrosida label."
+S1556,same,,Vietnamese and Commons/zh categories for genus Schizonepeta.
+S1557,same,,"Painter Adam, male, died Warsaw; it 'pittore polacco' vs de 'Maler' consistent."
+S1558,same,,Russian and other-language categories for FK Shkëndija.
+S1559,different,homonym,Births in Taitung County category vs category combining Taitung City; different places.
+S156,same,,"Ivan Georgiev alias Ivan Komita; same birth date 1986-05-03, Pleven, Technical University of Sofia."
+S1560,different,homonym,Modern Italian Baroque ensemble Concerto delle Dame di Ferrara vs 16th-century Concerto delle donne; separate authority IDs.
+S1561,same,,Aphodius sticticus is synonym of Volinus sticticus; shared Open Tree of Life ID 724425.
+S1562,different,class,Polish spółka akcyjna (jurisdiction-specific form) vs generic S.A. corporation type.
+S1563,same,,"Pearl Perlmuter sculpture Verschijning, 1963, Emmaplein Amsterdam in both."
+S1564,same,,Rafayel Atayan in classical vs reformed Armenian spelling; label-only record consistent.
+S1565,different,homonym,Stepmother of Li Jichun vs mother of Li Maochun; distinct CBDB and Shanghai Library IDs.
+S1566,same,,Same Geni profile ID and House of Światopełk-Mirski; differing children not conflicting.
+S1567,same,,"Somali poets categories; record 1 includes enwikiquote 'Poets from Somalia', same topic."
+S1568,same,,"Same title, authors, volume, pages and PMID 8132156; two publisher DOIs."
+S1569,partial conflation,homonym,Species Aspidogyne mendoncae vs orchid genus Rhamphorhynchus; record 2 already has species alias and shared Freebase ID.
+S157,same,,"M(ahmut) Deniz Yılmaz, Turkish male researcher/chemist; consistent name and profile, nothing indicating two people."
+S1570,partial conflation,homonym,Events in Cyprus vs Organized events in Cyprus; record 1 already includes enwiki Organized events sitelink.
+S1571,same,,"Identical DOI, title, authors and pages."
+S1572,same,,Same inHerit Place 18392 and coordinates; St Patrick's Cathedral Bunbury.
+S1573,same,,Macedonian Pleminja = Category:Tribes.
+S1574,same,,Sam Goody born Samuel Gutowitz 1904-1991; shared WikiTree ID Gutowitz-1.
+S1575,different,homonym,Episcopal palace in Verona vs Palazzo Vescovile in Pienza; different cities.
+S1576,same,,"Same prince of Saxe-Coburg-Saalfeld, born 1792-12-12, died 1793; dates and family consistent."
+S1577,same,,Sparse eswiki 'Junkhead' page consistent with the Alice in Chains song; nothing suggests another entity.
+S1578,same,,Vietnamese category name is the reading of 靜海軍節度使; same Wikimedia category topic.
+S1579,cannot tell,,"Holocaust-event infobox vs Russian ghetto infobox; may be equivalent template or narrower one, records don't settle."
+S158,same,,"Same title, year 2009 and DOI 10.2307/j.ctvm7bc9h."
+S1580,same,,Sparse plwiki Stanča consistent with the Slovak municipality Stanča; no sign of a second place.
+S1581,same,,"Same church of Santi Filippo e Giacomo in Nosedo, Milan; identical image and location."
+S1582,same,,Norwegian professor born 1945 and Norwegian physicist with MIT PhD 1978 consistent; unusual name.
+S1583,partial conflation,homonym,Record 1 mixes record producer Qmillion (Keith Lewis) with NZ tenor Keith Lewis; record 2 is only the tenor.
+S1584,different,homonym,Latin-script given name Kristina vs Cyrillic-script given name Кристина; separate name items by writing system.
+S1585,same,,Same boxer Earnie Shavers; itwiki sitelink-only record consistent.
+S1586,different,homonym,"Two natural monuments: spruce in Rättvik vs beech in Kalmar; different NVR IDs, coordinates; shared WDPA ID erroneous."
+S1587,partial conflation,class,Karatepe bilingual inscription vs Memory of the World archival collection of Karatepe-Aslantaş inscriptions; overlap only in part.
+S1588,same,,"Same architect Leopold Gerstel: shared GND ID, Iași birth, Haifa death, 1925-2010."
+S1589,partial conflation,homonym,Record 1 has 1872 Canadian candidate statements but wikiquote sitelink of historian J.R. Hamilton (record 2).
+S159,different,homonym,"Torre di Velate (via alla Torre, WLM 0007) vs Torre di Velate II (via Carini, WLM 0008)."
+S1590,same,,Degmaptera olivacea and Smerinthulus olivacea are names for one moth species; identical specimen image.
+S1591,same,,"Harry Morgan, born 1992, classical historian in both; consistent authority records."
+S1592,same,,Unlabelled empty disambiguation item consistent with Dean disambiguation; nothing points to two entities.
+S1593,same,,"Same article: identical PMID 6251528, authors, pages; journal renamed Reviews/Clinical Infectious Diseases."
+S1594,same,,"Same UK SI 2005/1803, identical legislation.gov.uk ID."
+S1595,same,,"Same Bahraini footballer, identical birth date 1997-03-17."
+S1596,different,homonym,"Two Thaulow paintings: Oslo NG.M.01137 (1887, 60x97) vs Orsay RF 565 (1886, 98x159)."
+S1597,different,homonym,Atti vs Memorie of the Accademia dei Nuovi Lincei are distinct serials; shared IPNI ID only.
+S1598,different,homonym,"Different articles: distinct titles, authors, PMIDs 12067920 vs 12067921; shared DOI erroneous."
+S1599,same,,Langdale Boulders also called Copt Howe; identical coordinates.
+S160,different,homonym,Photographer born 1920 vs Swiss ship historian/economist born 1942 in Thun.
+S1600,different,homonym,"Disambiguation pages for different spellings, Makron vs Macron; svwiki Makron sitting in record 2 blurs it slightly."
+S1601,same,,"zhwiki 布魯夫 (阿拉巴馬州) is Bluff, Alabama."
+S1602,same,,"Identical records: same DOI, bibcode, title, authors."
+S1603,same,,"Same Dolci St Cecilia at the Organ, Dresden, 1671, identical dimensions."
+S1604,same,,Same printer Kaspar Rötel; shared VIAF cluster 304942993.
+S1605,different,class,Family name Petrino vs Russian/Ukrainian disambiguation page Петрино.
+S1606,same,,Commons gallery 'Book of Esther' item is about the biblical book; consistent.
+S1607,different,homonym,"Two David Dicksons: born 1947 vs 1950 communication academic; disjoint ISNI, VIAF, GND."
+S1608,same,,Same computer scientist Thomas Knauth; shared GND 1080391126.
+S1609,same,,iswiki 'River Plate F.C.' matches enwiki title of the Uruguayan club; sparse but consistent.
+S161,different,homonym,General quarry concept vs narrower stone quarry concept; distinct NL CR IDs ph508921 vs ph508920.
+S1610,different,class,Wikimedia list article of Caribbean music genres vs the music genre/topic itself.
+S1611,same,,"Same roundabout, same image, coordinates and district; Commons category vs enwiki sitelinks."
+S1612,same,,Both Wikimedia categories for Eriocnema; only the language wikis differ.
+S1613,different,homonym,"General chess champions category vs Czech 'Mistryně v šachu' (female chess champions), a narrower distinct category."
+S1614,same,,"Same name, Turkish male writer born 1978; no conflicting facts."
+S1615,different,homonym,"Roger vs Richard de Clifford, both sons of Walter II and Agnes; separate Peerage IDs, so siblings."
+S1616,different,homonym,NSC politician vs thriller writer and ex-police officer; record 1 states 'different from: Marcel van de Ven'.
+S1617,same,,"Identical family-name records, Hemström in Latin script."
+S1618,same,,"Hungarian heart surgeon, 1929-2015, Semmelweis; birthplace Pécs vs nearby Sásd is a minor discrepancy."
+S1619,different,homonym,CMU machine-learning PhD (Carbonell/Blum) vs a speech-recognition scientist; different fields and IDs.
+S162,same,,"Anderson Packers seasons category in en, es and it wikis."
+S1620,same,,"Same novella by Catherine Webb, same date 2020-09-22; duplicate ISFDB title IDs."
+S1621,same,,Same political group at the European Committee of the Regions.
+S1622,different,class,"Wikimedia category vs Hebrew article on the Jewish community of Brisk (a topic), different kinds."
+S1623,same,,NKC authority xx0351789 is the St John of Nepomuk chapel in Velký Hlavákov; page links to Wikidata.
+S1624,same,,James Oglethorpe Patterson listed as an alias of J. O. Patterson Sr.; consistent.
+S1625,partial conflation,homonym,Filipino officer Antonio C. Torres vs Brazilian Antônio dos Santos Torres (b. 1885) share a VIAF; record 1 has the 'Antônio Torres' label.
+S1626,different,homonym,"Wonosobo kecamatan (district, 33.07.09) vs the Wonosobo kelurahan inside it, two administrative units."
+S1627,same,,Both are categories for 12 September 2024.
+S1628,different,homonym,Tram stop codes 1788 and 1789: separate platforms of the Pabianicka-Mierzejowa stop.
+S1629,same,,"Telugu-wiki person with the same name, Manju Sharma; nothing conflicts."
+S163,same,,Both writers born 1918; record 2 carries record 1's GND 110566533X; Herleth likely alternate name.
+S1630,same,,"Same Stelkovo church: same Commons category, 1779 inception, same coordinates."
+S1631,same,,English and Italian navigation templates for Stenhousemuir F.C.
+S1632,same,,"Same hypothetical PRC-Taiwan war, same Google KG ID, overlapping labels."
+S1633,same,,"Record 1 is an empty unlabelled category; sparse but consistent, nothing points to two entities."
+S1634,same,,"Commons and zh-wikisource categories for courts in Jiangsu, equivalent scope."
+S1635,different,class,"Broad 'industrial shelving' product category vs the narrower pallet-racking concept, distinct classes."
+S1636,different,homonym,"Bulgarian historical region Zagore vs Serbian Shopluk Zagore (Шопско загорје), two regions."
+S1637,different,homonym,"Decade list '2030s in spaceflight' vs the year overview '2030 in astronautics', different scope."
+S1638,same,,Same name and same birth and death dates (1847-09-21 to 1929-01-13).
+S1639,same,,"Same DOI, 10.2307/286468."
+S164,different,homonym,"Teacher born 1860-03-26 Bischofsheim vs man born 1860-10-07, died 1886, buried Brno."
+S1640,same,,"Same 2021 24kGoldn song '3, 2, 1': single vs composition record of one work."
+S1641,same,,Sept Pagodes is the French colonial name for Phả Lại.
+S1642,partial conflation,class,"Rijksmonument 14558 (tower) vs 14557 (church), sharing a Commons category and Reliwiki ID."
+S1643,same,,"Same politician, same dates and place of death; duplicate GND records."
+S1644,same,,Danish AFA page fits the multilingual AFA disambiguation item.
+S1645,same,,"Same name, sex and exact birth and death dates."
+S1646,different,class,Specific heritage building in St Petersburg vs a generic class of medical institution (dermatovenerologic dispensary).
+S1647,same,,"Both are the Wikimedia category for 1962 Formula One World Championship races, English vs German naming."
+S1648,partial conflation,class,Record 1 mixes city and second-level division (two GeoNames IDs); record 2 is the district of Turkey.
+S1649,same,,"Identical DOI, pages 135-148, authors Boyer and Hedley, Methods in Cell Biology 1994."
+S165,same,,"Same name, birth 1738, shared ISNI and VIAF 53677575."
+S1650,same,,Cebuano prefecture stub Wuzhong Shi (吴忠市) matches prefecture-level city Wuzhong; coordinates fall within prefecture area.
+S1651,same,,Both are the category for Spain's Ministry of Foreign Affairs; record 1 already lists the Spanish label.
+S1652,same,,"Shared VIAF 17142096, philologist 1846-1911, spelling variant Friedersdorf/Friedersdorff."
+S1653,different,homonym,Latin-script Karta disambiguation vs Cyrillic Карта/card disambiguation pages; distinct strings and page sets.
+S1654,same,,"Both male opera singers born in Cluj-Napoca named Attila Kovács; sparse record consistent, likely duplicate authority."
+S1655,different,homonym,Sant Miquel de Marmellar (church) vs Castell de Marmellar (castle): two distinct buildings at same site.
+S1656,same,,"Same 1953 Carasso/Kalff sundial sculpture on Noord Brabantlaan, Eindhoven (Evoluon)."
+S1657,different,homonym,Ratatouille console/PC game versions vs separate Game Boy Advance version with distinct MobyGames ID.
+S1658,same,,"Shared VIAF 57942553, male, born 1929; sparse record consistent with historian Cha Ha-soon."
+S1659,same,,Oxford St Edmund Hall emeritus education professor matches pedagogue David Phillips (b. 1944); nothing indicates two people.
+S166,same,,"Merimasku parish in Archdiocese of Turku, Finnish and Swedish names."
+S1660,different,class,Record 1 is the FSCS library system (network) having the library as part; record 2 is the library/NRHP building itself.
+S1661,different,homonym,Hungarian sculptor b. 1906-05-29 d. USA 1989-09-03 vs French painter b. 1906-03-22 d. Neustadt 1989-10-20.
+S1662,same,,"Cheronge/Ceronge spelling variants, identical coordinates, same Kenyan province; duplicate gazetteer entries."
+S1663,same,,Polish szpunt is the wooden barrel bung; record 2 is the bung/stopper concept.
+S1664,same,,Identical SIREN 808634075 and OpenCorporates ID; same company Charles Christ.
+S1665,different,homonym,Russian Letopis zhurnalnykh statey vs Ukrainian Litopys zhurnalnykh statey: separate national bibliographic serials.
+S1666,different,class,Russian disambiguation page vs male given name Alfredo.
+S1667,same,,Record 1's enwiki page is Renew Europe in the CoR; the ALDE group renamed Renew Europe.
+S1668,cannot tell,,Record 1 is an unlabelled empty Wikimedia category; nothing to compare.
+S1669,same,,Rebutia mentosa and Weingartia mentosa are synonyms for one species; record 1's enwiki is Weingartia mentosa.
+S167,same,,Joan McIntyre activist (Project Jonah) matches enwiki 'Joan McIntyre (activist)'; consistent.
+S1670,same,,"Japanese title 氷の疑惑/ノー・アリバイ is No Alibi, the 2000 film; same year, film."
+S1671,different,homonym,Category for Qatar Open badminton championships vs category for Qatar Open tennis tournament.
+S1672,same,,Shared TMDB TV ID 79481; both the 2017 donghua based on Fights Break Spheres.
+S1673,different,class,Disambiguation/list page of storms named Goni vs the cyclone name Goni itself.
+S1674,same,,"Identical records: same DOI 10.1007/BF02726677, title, pages and bibcode."
+S1675,same,,"Both the category for Kazakhstani mixed martial artists, English vs Italian wiki."
+S1676,same,,"Shared ORCID 0000-0003-4576-5616, same employer State University of Malang."
+S1677,same,,"Shared VIAF 102414102, female, born 1956, same name."
+S1678,different,homonym,Paul Keller born 1862 (GND) vs French alpinist born 1926; birth years incompatible despite shared VIAF.
+S1679,same,,"Union Township, Bergen County at near-identical coordinates is Lyndhurst's former name."
+S168,same,,"Ceres-2 Chinese launch vehicle, same Chinese name."
+S1680,different,class,"2026 South American Youth Games badminton event vs a residential community in Guizhou, China."
+S1681,same,,"Same name, birth year 1970 and shared GND 128902728."
+S1682,different,homonym,Distinct stop codes 1395 vs 1396: two platforms of the same named tram stop.
+S1683,same,,Same Template:R49 across language wikis; Portuguese version of the same template.
+S1684,different,homonym,"Latin-script German family name vs Arabic-script name; script-specific name items, distinct name entities."
+S1685,same,,Iowa Stars 1969-70 was the CHL team; dewiki CHL article matches enwiki 1969-70 page.
+S1686,same,,Same name Kailakhur; svwiki and cebwiki bot articles for the same GeoNames mountain.
+S1687,same,,Jakob Heinrich is the German form of Jacob Hendrik; Latin poet Hoeufft fits Teuchos philology register.
+S1688,same,,Same aircraft L-39ZA 2418 displayed at Namest airport.
+S1689,same,,"Aleksander Antoni (Jan) Ciechanowiecki, male, born 1833 in both; consistent."
+S169,same,,"Moneglia town hall building, same coordinates 44.24,9.49, both city hall."
+S1690,same,,Nl and en pages for the 2018 KNSB women's 1000 m event; subclass is a modelling slip.
+S1691,different,class,Record 1 is the E stereoisomer (InChIKey NSCUHMNN); record 2 the unspecified-stereo compound (UHFFFAOY).
+S1692,different,homonym,Female politician Tencho Gyatso vs actor Gyurme Tethong; different IMDb IDs; shared LoC ID is an error.
+S1693,same,,English and Italian categories for 2012 Coleman Vision Tennis Championships.
+S1694,cannot tell,,"Record 1 is empty except an unlabelled P107 (GND main type), which hints at a real entity, not disambiguation."
+S1695,different,class,Swedish metal band vs Silver Mountain disambiguation page.
+S1696,partial conflation,homonym,"Two different editorials (issue 4 vs 3, different titles); record 2 already carries record 1's PMID and author."
+S1697,same,,Same genus name Oligoneuron; viwiki article on the goldenrod genus.
+S1698,different,homonym,Swedish parent company vs Latvian subsidiary Bonava Latvija; different registration numbers.
+S1699,partial conflation,homonym,Prisoner IDs differ: Vardo worker b.13-02-1912 vs Oslo merchant b.24-03-1912 at Grini 1945; record 2 mixes partisan data.
+S170,same,,"Same Thai title, 2013 horror film, same IMDb tt3175476."
+S1700,same,,Record 1 is a bare Wikimedia category with no conflicting data; sparse but consistent.
+S1701,same,,Same name; sparse researcher record consistent with Romanian immunologist.
+S1702,same,,Euclosia obtusifrons and Euclosiana obtusifrons are the same species under old and new genus.
+S1703,same,,He Yong disambiguation pages in en/fr and zh (何勇).
+S1704,same,,"Identical DOI, title, authors, pages."
+S1705,same,,Greek and other language versions of Template:Accessdate.
+S1706,same,,Leptorhynchos elegans recombined as Citipes elegans; record 1 already links Citipes elegans articles.
+S1707,different,homonym,Philias (philia) category vs Russian category for branches (Филиалы); different topics.
+S1708,different,class,Category of Timurid viziers vs an individual vizier (human).
+S1709,same,,Label-only Dokufest record matches the Prizren festival.
+S171,same,,Same telenovela title and IMDb tt0324736.
+S1710,same,,Same Infobox geopolitical organisation/organization template in several wikis.
+S1711,same,,"Same GeoNames 2738108 and coordinates, Luso in Mealhada."
+S1712,same,,Russian Парраль disambiguation corresponds to Parral disambiguation.
+S1713,same,,"Same name, male, born 1849 in both; nothing conflicting."
+S1714,same,,"Same IMDb tt14726670, 2021 Japanese film Ushiku."
+S1715,different,homonym,"Same-named houses at Bolshaya Sovetskaya 16 vs 14, different heritage IDs."
+S1716,same,,Same NZ river name; differing coordinates fit mouth vs upper course (728 m elevation); duplicate GeoNames entries common.
+S1717,partial conflation,class,Record 1 is the Bofill theatre building; record 2 is the national theatre company/organisation housed in it.
+S1718,partial conflation,class,UMK 2017 national selection event vs Finland's Eurovision 2017 participation; record 1 already carries the participation labels.
+S1719,same,,"Same title, author, year and identical DOI 10.7208/CHICAGO/9780226925110; monograph vs edition record of one book."
+S172,different,homonym,Scottish Gaelic given name Mìcheal vs English spelling Micheal; distinct name forms and languages.
+S1720,different,class,Record 1 is the publication-type class 'academic journal article'; record 2 is one specific 2010 conference paper.
+S1721,same,,Both a statue of a woman/girl in front of the school in Ústí nad Orlicí at identical coordinates.
+S1722,same,,Sparse 'work' record titled Bibliothèque de la Compagnie de Jésus matches the Sommervogel bibliography; nothing indicates two works.
+S1723,same,,"Identical title, author, publisher, date, ISBN and DOI."
+S1724,same,,Turkish category 'sports organisations established in 1968' is the same Wikimedia category.
+S1725,same,,"Same coordinates, same GB1900 ID, both manor houses in County Durham (Low Dinsdale in Neasham parish)."
+S1726,same,,"Both Delta, Ukrainian military situational awareness software."
+S1727,different,homonym,"Record 2's LC n2001033903 is Paul Marcus co-author with Irene Wineman Marcus (psychoanalytic writer), not the NYC painter n82257875."
+S1728,different,homonym,"Ophthalmologist Christopher Kai Shun Leung vs civil engineer Christopher Kin Ying Leung (b.1962, zbMATH); distinct LC, ISNI, VIAF."
+S1729,same,,Green Ox demon (青牛怪) is the common name of the One-horned Rhinoceros King (独角兕大王) in Journey to the West.
+S173,same,,"Gran Cruz de la Real Orden del Mérito Deportivo, Spain, both subclass of Order of Sports Merit."
+S1730,same,,Kolho disambiguation page and its Russian transliteration Колхо disambiguation page.
+S1731,same,,"Former Ille-et-Vilaine commune at 48.32,-1.8 (Hédé area) matches Saint-Méloir-sous-Hédé; 'des-Bois' label likely misnamed. Sparse but consistent."
+S1732,same,,Same category 'football teams by dissolution date'; Asturian page title is a typo variant.
+S1733,same,,"Same journal title, Canadian; record 2 adds ISSN 0576-5544 matching this journal."
+S1734,same,,"Same hotel name, identical coordinates on Lantau; Marriott brand."
+S1735,same,,Rodic and Rodić disambiguation pages; diacritic-less variant of the same name.
+S1736,same,,Categories for mystery/crime novel series; Finnish and French equivalents of the same category scope.
+S1737,same,,Working capital concept; both share Freebase /m/04rpn2.
+S1738,same,,"Same Wyspiański 1897 'Stań się!' design, same catalogue code 220 and image; museum branch and dimensions differ slightly."
+S1739,partial conflation,class,Record 1 is the 'Muddy Buddies' segment (2x44); record 2 is the full S2E22 episode containing it plus another segment.
+S174,different,homonym,"Swedish legal concept barnadråp (maternal neonaticide, subclass) vs general infanticide concept."
+S1740,same,,Same Wikimedia category 'French computer-animated films'; Hungarian sitelink vs other languages.
+S1741,same,,Sparse NKP geographic authority 'Vaněčkova' consistent with the Železný Brod street; nothing points to two entities.
+S1742,same,,"Same ship USS LST-75, tank landing ship; pt and en sitelinks."
+S1743,cannot tell,,"Same Coorte 1703 subject, but NG6664 (35.7x42.8, plum) vs private collection RKD 16163 (36.8x43.5); variants or one work unclear. RKD page unreadable."
+S1744,same,,"Max Biegel, Elberfeld postcard publisher; 'Blegel' in record 2 commons names is a misspelling."
+S1745,same,,Estonian 'junior chess world championships' page is the World Junior Chess Championship.
+S1746,same,,"Identical title, ISBNs and DOI."
+S1747,different,homonym,"GND 123685439X is Arialdus, Count of Bergamo (11th c.), distinct from Saint Arialdo, Milanese deacon d.1066."
+S1748,same,,"Jean-Noël Fenwick, French writer born 1950; Czech authority record of the same author."
+S1749,same,,"Same title, author, year and identical DOI 10.7208/CHICAGO/9780226096674."
+S175,same,,"John Cotton MP 1671-1736, same History of Parliament ID."
+S1750,same,,"Same district, identical coordinates and GeoNames ID 8714550."
+S1751,same,,"Same Belarus heritage reference 213Г000700, same coordinates and style; Glazko manor in Rasony."
+S1752,same,,"Same name, coordinates and state; library organisation and its single main library describe one public library."
+S1753,same,,Macedonian 'lattice/mesh network' article is the mk equivalent of mesh networking; nothing indicates another concept.
+S1754,same,,'E banking' label matches E-banking alias of online banking.
+S1755,same,,Both are Withey disambiguation pages (fr and it); 'different from' likely refers to another Withey item.
+S1756,same,,"Slime-mould order Cribrariida listed as synonym of Cribrariales; same rank, parent differs only by classification."
+S1757,different,class,ISCO-08 occupation group 1112 classification unit versus general profession 'high civil servant'; distinct concepts.
+S1758,partial conflation,class,"Healthcare system topic versus SSN organisation (ROR, ISNI); record 2 already carries 'Healthcare in Italy' labels."
+S1759,different,homonym,Same father but different spouses (Zúñiga vs Álvarez Osorio) and separate genealogics IDs: likely sisters.
+S176,same,,"Same Korean name 조은정, both South Korean writers (screenwriter vs 작가); nothing indicates two people."
+S1760,same,,Actinomorphic flower and actinomorphism articles cover the same botanical concept.
+S1761,different,homonym,"Canadian spongiologist (Stanford PhD) versus William E.N. Austin, Bangor/Aberystwyth ocean researcher; different IdRef."
+S1762,different,homonym,Finnish category is Swedish minelayers ('miinalaivat'); English is broader mine warfare vessels of Sweden.
+S1763,same,,"Both Spanish RNE Radio 3 station; 'Zoey' label is vandalism, aliases match."
+S1764,same,,"Fengshan town, Luotian, Hubei; identical coordinates 30.79, 115.39."
+S1765,different,class,"Wildflower strip (planting scheme, Blühstreifen) versus bee pasture habitat/forage (Bienenweide); distinct concepts."
+S1766,same,,"Databazeknih lists Róbert Ďurec as Slovak, 1990, matching the Slovak director born 1990."
+S1767,different,homonym,1586 woodcut book by Le Moyne versus 1839 Labiche novel; same title only.
+S1768,same,,Indonesian Fantastic Four category matches the multilingual Fantastic Four category.
+S1769,same,,"PubChem 88641 is labelled Silver oxide (Ag2O), a variant structure record of the same compound."
+S177,same,,Identical ISSNs 2005-3851 and 2636-0446; same scientific journal.
+S1770,same,,"Births in Barth category in English, French and Spanish."
+S1771,same,,Cattle mascots and cow-motif mascots categories; same topic.
+S1772,same,,"Same church in Waimate North, same image file."
+S1773,same,,German court presidents by state category is the dewiki counterpart of chief justices by country.
+S1774,same,,"Heinrich Rohrbeck/Rorbeck, about 1320 to about 1391 Schorndorf; same dates and place."
+S1775,same,,"Version 1 and 2 of the same article, same PMID 32724865, authors and title."
+S1776,partial conflation,homonym,Record 1 names Vielle-Calzada but carries Herrera-Estrella's ORCID and employers (Texas Tech); two distinct scientists.
+S1777,same,,"French female basketball player Aline Dumont; consistent, Arras-Toulouse image."
+S1778,same,,Same Discogs ID 840646 and birth date 1955-04-13.
+S1779,different,class,eswiki 'Prinzapolca' likely the municipality; record 2 is the river located in Prinzapolka municipality.
+S178,different,homonym,Disambiguation pages for different strings: Finnish 'Minne tuuli kuljettaa' versus 'When the Wind Blows'.
+S1780,different,class,Disambiguation page versus the demolished Berlin city gate.
+S1781,same,,Both Bato disambiguation pages (sv and others).
+S1782,same,,"Same label: Deputy Mayor of Cimahi office, consistent."
+S1783,same,,Polish philosopher of nature in Lublin (KUL); birth years conflict (1967/1950) but fields and place match.
+S1784,same,,"Armenian category for settlements of Soletsky District, Novgorod Oblast matches."
+S1785,cannot tell,,Thai title 'ยอดขุนโจร' gives no author or content; unclear whether it is this Gu Long novel.
+S1786,same,,"Identical records: same title, author, DOI and CNKI ID."
+S1787,same,,Both are the family name Corth in Latin script; nothing points to two entities.
+S1788,different,homonym,Two distinct kelurahan in South Payakumbuh: Sawah Padang (13.76.05.1009) vs Aur Kuniang (13.76.05.1008).
+S1789,different,homonym,Same-named hamlets in different rural settlements: Slavnovskoye vs Kulitskoye.
+S179,same,,Sparse record Рублевск in Belarus matches the Rublioŭsk hamlet label; nothing points to two places.
+S1790,different,class,Anal creampie is a narrower subtype; record 2 is the general creampie concept (anus or vagina).
+S1791,same,,"Same name, female actor; sparse record 2 is consistent with the Canadian actor/writer."
+S1792,same,,Both are the Trattenbach pocket knife (Taschenfeitel) from Austria.
+S1793,same,,Same NZ Gazetteer place ID 23206; GeoNames duplicate only.
+S1794,different,homonym,"GND 1273496671: Emma Friedrich-Hug, born Basel 1832, wife of Leonhard Friedrich; not writer Emmy von Rhoden (Magdeburg 1829)."
+S1795,same,,Feminist philosopher and professor matches the Finnish researcher Johanna Oksala with fiwiki page.
+S1796,same,,Same IPNI author ID and abbreviation K.F.Norton.
+S1797,different,homonym,Distinct position types: mayor in France vs mayor in the Czech Republic.
+S1798,different,homonym,Disambiguation for balance/scales (Weegschaal) vs disambiguation for weight (Poids); different terms.
+S1799,same,,Same ISNI 0000 0000 5375 4296; academic and researcher Ludvig Beckman consistent.
+S180,different,homonym,"Different paintings: ter Borch 1658 panel Gal.-Nr. 1833 versus anonymous 1688 canvas copy Gal.-Nr. 1829, different sizes."
+S1800,same,,"Desa Sidomukti in East Java at -7.17,112.33 fits Kembangbahu, Lamongan; consistent."
+S1801,same,,Record 2 includes trwiki Lüks; both are the Luxury disambiguation page.
+S1802,same,,Shakhovsky/Shakhovskoy are transliterations of the same surname name-list page.
+S1803,same,,Macedonian Категорија:Улици means Category:Streets.
+S1804,different,class,Canton (administrative division) vs national park of the same name.
+S1805,partial conflation,class,"Record 2 is a disambiguation page (film, cartoon) yet carries enwiki Straw Bull, the folk tale."
+S1806,different,homonym,Different patronymics (Josyfovyč vs Myroslavovych) and birth years 1961 vs 1963.
+S1807,partial conflation,homonym,Record 2 IDs (GND 12852510X) are a jurist on building law; its enwikiquote page is the poet.
+S1808,different,homonym,Uzbek Sufi poet-calligrapher Abdullohxon Toʻra vs Tajik politician Sayid Abdulloh Nuri.
+S1809,different,homonym,"Two Arenson novels: Earth Lost vs Earth Alone, separate ISFDB (2037872 vs 2037871) and FantLab IDs."
+S181,same,,Both the family name Mroue.
+S1810,different,homonym,"Different titles, issues, pages and PubMed IDs; the shared DOI is wrong on one record."
+S1811,partial conflation,class,Manor building ensemble (heritage monument 6913) vs the manor house itself; whole vs part.
+S1812,different,class,Category main topics differ: Aoimori Railway Line (the line) vs Aoimori Railway Company.
+S1813,same,,"Same name, near-identical coordinates on the China-Kazakhstan border; elevation discrepancy only."
+S1814,same,,"Same name and birth date 1955-03-25, Norwegian woman; politician and farmer roles compatible."
+S1815,same,,"Both are the Ukrainian family name Klymenko (Клименко), same Commons category."
+S1816,same,,"Same name Appolo 95, Ivorian, same birth date 1962-03-17; occupation mismatch looks like an error."
+S1817,same,,"Same SIMBAD ID, coordinates and catalog codes for the BL Lac object."
+S1818,same,,Finnish Pieni talo preerialla is Little House on the Prairie; both disambiguation pages.
+S1819,same,,Both the family name McSweeney.
+S182,same,,"Record 2 is only the Korean label 안영배, which matches record 1."
+S1820,same,,"Same British rower, birth date 1930-10-11 and Sports-Reference ID."
+S1821,same,,"Both are the Wikimedia module Module:Fallback, sitelinks on different wikis."
+S1822,same,,Both disambiguation pages for 'Council of Elders'; Finnish label is a direct translation.
+S1823,different,homonym,Different InChIKeys/PubChem CIDs: stereo-unspecified sennosides (5199) vs partially stereo-defined sennoside (656822).
+S1824,partial conflation,homonym,"Record 2 mixes Tom Miller Dam with the earlier Austin Dam (dewiki article, 1900 failure event) on the same site."
+S1825,same,,"Same Marseille street, rue Louis-Astruc, hyphenation variant only."
+S1826,different,homonym,Same title/DOI/page but distinct PMIDs and authors (Abramowicz vs Loefler): separate correspondence items.
+S1827,different,class,Disambiguation page vs Papora ethnic group.
+S1828,same,,Swedish 'direktiv' with matching definition and subclass of command; same concept as directive.
+S1829,same,,"Same name 楊逢時, born 1537, Ming-era figure; consistent records."
+S183,same,,"Same GeoNames ID 4650718, Tennessee stream, nearby coordinates."
+S1830,same,,Kotamulia is an alias of Mulia district (capital of Puncak Jaya); sparse record consistent.
+S1831,different,class,Iliad Book VI as abstract work part vs Wikisource text of a Spanish translation/Greek edition.
+S1832,same,,"Same name, team, school, sport; one record just adds Sports Reference ID."
+S1833,different,homonym,Legal language/terminology vs legal doctrine (scholarly legal writing): distinct concepts.
+S1834,same,,"Identical gene: same GeneDB ID, coordinates, orthologs."
+S1835,same,,"Same hamlet name and district, identical OKTMO ID 19630428161."
+S1836,same,,"Same names, parents, dates, birth and death places."
+S1837,same,,"Same company name, Mumbai HQ, website reincarn.in."
+S1838,same,,"Same village Blang Raja, Babah Rot, Aceh Barat Daya; Acehnese wiki page."
+S1839,same,,Kadılar Türbesi is the other label of Kadılar Tomb; sparse but consistent.
+S184,different,class,A whole 1887 sketchbook owned by Żuławski versus a single drawing in MNK from a different portfolio.
+S1840,partial conflation,homonym,"Record 2 is Hầu Thào but its viwiki sitelink is Mường Hoa, the separate commune that absorbed it."
+S1841,same,,Portuguese category is direct translation of Category:3rd millennium in Venezuela.
+S1842,partial conflation,class,"Convent (DGPC 73501) vs its church (DGPC 73502): distinct heritage entries, part-whole overlap, shared SIPA."
+S1843,same,,Same Dutch ichthyologist Koumans 1905-1977; German citizenship in record 2 is an error.
+S1844,same,,"Sairnait/Sárnait, female Irish saint; spelling variants, nothing conflicting."
+S1845,same,,"Same painting: inventory ABDAG003149, Art UK number 106825, dimensions."
+S1846,same,,FRB 180916.J0158+65 is the old designation of FRB 20180916B.
+S1847,same,,Kazakh page 'Макарон немесе макарун' is about the macaron confection.
+S1848,different,class,"Archaeological site vs dewiki 'Qoratepa (Asaka)', likely the settlement named in site directions."
+S1849,same,,"Same PMID 4845873, journal, volume, pages; title translation variant."
+S185,same,,Bittium bartolomense/bartolomensis spelling variants of one species; alias lists both.
+S1850,same,,Category:1939 French films is the alias of Category:1939 films of France.
+S1851,same,,"Both female Byhel, mother of Ulrich Winzelhäuser; genealogy entries agree."
+S1852,same,,"Identical records, same PMID 11422029."
+S1853,different,homonym,NACE group 82.3 vs NACE class 82.30: distinct classification levels.
+S1854,partial conflation,class,"Protected nature reserve (WDPA) vs the wetland itself; same place, different kinds of entity."
+S1855,same,,SPLM northern wing = SPLM-North; same organisation.
+S1856,different,homonym,"Velshi (2017 start, ms.now/velshi) and Velshi & Ruhle (co-hosted, own site/IMDb) are distinct MSNBC programs."
+S1857,same,,Record 2 is an empty video-game stub; nothing contradicts Just SING! volume 2.
+S1858,same,,Both are categories of taxa named by Alexander Segger (Alex) George.
+S1859,same,,"Same ISNI, same name, born 1890, died 1939, German teacher/pedagogue."
+S186,different,class,Disambiguation page versus a profession item (Ingenieur-Kapitän).
+S1860,different,class,Record 1 is a toponym (Arab term for Israel); record 2 is an article on the occupation itself.
+S1861,different,homonym,"Deutsche Biographie: GND 136300693 is a salt-works inspector/miner (1773-1852), not the naturalist-explorer (b. 1774)."
+S1862,same,,"Same name, birth date 2005-01-07, Spanish basketball player."
+S1863,same,,"American historian Mary P. Ryan born 1945, Baltimore/Johns Hopkins consistent with record 1."
+S1864,different,class,Aesop fable as abstract work vs Vidyasagar's Bengali short-story version of it.
+S1865,different,homonym,Surrealist fiction and absurdist fiction are distinct fiction genres with different parent classes.
+S1866,same,,Rare surname; Francis Adolphus is anglicised Franz Adolph; nothing points to two people.
+S1867,different,homonym,Vietnamese place-names category vs general human-geographic territorial entities category.
+S1868,same,,"Shared VIAF cluster; GND gives Daniel Cáceres González born in David (Panama), explaining the 'David' label."
+S1869,same,,Both are 'Kategori:Fjell i Folldal' categories (nn and no).
+S187,partial conflation,class,Specific 2012 Microsoft Minesweeper release versus the long-running Windows Minesweeper game overall; partial overlap.
+S1870,same,,"Heritage.gov.by gives heritage object 513Е000774 address as Sacyjalistyčnaja Street 54, Babruysk."
+S1871,different,homonym,"Two versions of O'Neil's painting: London Museum vs National Army Museum, different sizes and Art UK IDs."
+S1872,same,,"Slovene article is the same office, Director General of the EU Military Staff."
+S1873,same,,"Identical title, DOI, journal, pages and author."
+S1874,different,class,Steeple (rijksmonument 6881) vs church building (rijksmonument 6880); tower is part of the church.
+S1875,different,class,Disambiguation page vs specific Hungarian State Planning Commission organisation.
+S1876,same,,Official name of PKO BP matches record 2's company name; listed Polish company.
+S1877,same,,Both categories of people from Legnica (Liegnitz is German name).
+S1878,same,,"Identical records, same Untappd ID."
+S1879,different,homonym,Template for canton Foix-Rural communes vs template for arrondissement Foix communes.
+S188,same,,Shared ISNI 0000000078339291 and VIAF 23334541.
+S1880,same,,"Urdu label transliterates 34703 Wozniakiewicz, same asteroid number."
+S1881,partial conflation,homonym,Record 2 mixes author-physician Andrew Norman's library IDs with ODNB athletics administrator Andy Norman (d. 2007).
+S1882,same,,"Unlabelled record has identical description: mahalle in Salihli, Manisa."
+S1883,same,,"Belarusian and Polish names of same former settlement, matching coordinates."
+S1884,partial conflation,homonym,Record 2 mixes Commons 20th-century film directors with itwiki category of American 20th-century directors.
+S1885,same,,"Sparse 'Dr., in Berlin' consistent with Berlin art historian Ulrich Hartung."
+S1886,different,homonym,"WikiProject Rivers vs WikiProject Finnish lakes, different scopes."
+S1887,same,,Ukrainian template title translates 'Proton decay experiments'.
+S1888,partial conflation,class,Park vs hill (Turó de Monterols) at same coordinates; record 2 already mixes mountain and park.
+S1889,same,,"Catalan article on Confederated Canons Regular of St Augustine, same coat of arms and website."
+S189,partial conflation,class,Record 1 is typed as a disambiguation page but links the idwiki article on Cape Canaveral LC-1.
+S1890,partial conflation,class,"Racemic DL-methamphetamine vs methamphetamine; record 2 mixes D-isomer CAS/labels with general compound, sharing PubChem 1206."
+S1891,same,,"Same name, birth/death dates 1811-1887 and shared WikiTree ID Cholmondeley-81."
+S1892,same,,Same river name (Armenian transliteration) and identical State Water Register code.
+S1893,same,,"Same title, author and DOI; book vs monograph is the same publication."
+S1894,different,homonym,"Only shared IAFD UUID links them; IMDb, AFDB, Pornhub, Kinobox IDs all distinct; Micara not among Alissa's listed aliases. IAFD fetch failed."
+S1895,different,class,Category of pirates (people) versus category of piracy (activity).
+S1896,same,,Record 1's Arabic label is Crown script; enwiki article on Crown letters describes the same script.
+S1897,different,class,Polish medical specialty (field) versus German specialist physician title (Facharzt).
+S1898,same,,"Same name, both a Spanish stream; nothing indicates two watercourses."
+S1899,different,homonym,"Different BALaT object IDs; Berlin Bouts panel has its own BALaT ID, record 1 is another version."
+S190,same,,Same botanist R. Quirk; consistent sparse records.
+S1900,different,class,Specific 2026 edition with ISBN versus the abstract written work.
+S1901,same,,"Same companion Sa'd ibn Khawla, Arabic and Urdu spellings."
+S1902,different,homonym,Human titin (Q8WZ42) versus mouse titin (A2ASS6): orthologous proteins in different taxa.
+S1903,different,homonym,Butterflies category is a narrower subset of the Lepidoptera category; distinct categories.
+S1904,same,,"Identical U-DISE and Kerala school codes, postal code and inception."
+S1905,different,homonym,"Different papers: 2024 ASSETS paper by Le versus 2025 preprint by Boyd et al., different DOIs."
+S1906,same,,"Same IMDb and TMDB IDs, broadcaster, start date and website."
+S1907,different,homonym,"Two milestones: different inscriptions, catalog codes, roads (A5 vs B4114) and Heritage Gateway IDs."
+S1908,different,homonym,Tatjana and Tatiana are distinct spelling variants of the given name.
+S1909,same,,Both categories of New Zealand men's national basketball team players.
+S191,same,,"Same InterSportStats ID 3000429197, Peruvian rugby player."
+S1910,partial conflation,homonym,Record 1 describes a project manager but its IdRef ID is Balázs Nagy 1927-2015 alias Michel Varga.
+S1911,same,,Same GeoNames ID and coordinates.
+S1912,different,class,Administrative region versus the regional government body governing it.
+S1913,different,class,Disambiguation page versus mollusc genus Astarte.
+S1914,same,,Uzbek 'Narx shakllanishi' (price formation) is the pricing concept; nothing indicates otherwise.
+S1915,same,,"Same name, male basketball player; sparse but consistent, nothing points to two people."
+S1916,same,,Record 1 label equals record 2's zhwiki page: Jolin Tsai bibliography.
+S1917,different,class,Automobile manufacturer (1901-1903) versus engineer Henry Bauchet (person).
+S1918,same,,"Same DOI and ISBN 978-0-8223-9614-7, same title and year."
+S1919,different,homonym,Subsidiary organization is broader concept than subsidiary company; distinct classes.
+S192,same,,"P. Wagenaar Jr. draftsperson matches Pieter Wagenaar II, Amsterdam draftsman; consistent."
+S1920,different,homonym,Two Teggiano churches with distinct Wiki Loves Monuments IDs (…21 vs …27); church vs sanctuary.
+S1921,same,,"Same church name, village, coordinates and diocese."
+S1922,same,,Both the Russian 'Honorary polar explorer' award/title; badge and award describe one distinction.
+S1923,partial conflation,class,Anime series versus episode list article; record 1 already carries the list article sitelink.
+S1924,different,homonym,Disambiguation pages for different strings: Arabic 'turab' (soil) versus 'Dust'.
+S1925,same,,Finnish category of aids for visually impaired equals Blindness equipment category.
+S1926,different,class,Januar is the month January; record 2 is the organ brain.
+S1927,same,,"Both are Isabel Rodríguez disambiguation pages (eswiki, glwiki), identical name."
+S1928,different,class,"Tonuco Drain is a canal; Tonuco Draw is a natural draw ~5 km away, different GNIS-type feature."
+S1929,same,,"Identical DOI, title, volume, issue, pages and date."
+S193,same,,"Same Saint-Gorgon church in Ville-sur-Yron, identical coordinates."
+S1930,same,,"Guiwanon settlement at 11.2,123.71 matches Guiwanon barangay in Bantayan, Cebu."
+S1931,different,class,Disambiguation page Беркетт versus the family name Birkett item.
+S1932,different,class,Researcher RuiSheng Ke (ORCID) versus the male given name Ruisheng.
+S1933,different,class,Icelandic patronymic item versus Wikimedia disambiguation page; record 2 says different from Þorláksson.
+S1934,same,,"Same DOI, ISBNs, author, publisher and title."
+S1935,same,,"Same OKTMO ID 58620445256 for hamlet Фенёво, Nevel district, Pskov."
+S1936,same,,"Same name 范廷鳳, Qing, ancestral home Yin County; two CBDB IDs likely duplicate entries, nothing contradicts."
+S1937,same,,"Same name, Austrian triathlete, same birth date 1984-02-07."
+S1938,different,homonym,Distinct Rijksmonument IDs 511628 and 511623: separate listed components of the Fort Honswijk complex.
+S1939,same,,"Identical DOI, title, volume, pages and date."
+S194,different,homonym,Two distinct categories: Antwerp fortified belt versus forts in Antwerp.
+S1940,same,,"Kira Fedorovna Kulikova, female, 1921-2009 in both; theatre historian and children's writer compatible."
+S1941,cannot tell,,Record 2 has only unlabelled US trademark serials; unclear if company or a brand/mark item.
+S1942,same,,"Urdu label transliterates 19983 Inagekiyokazu, same asteroid number."
+S1943,same,,"Same Wiktionary category, Japanese terms spelled with 瘋, across languages."
+S1944,cannot tell,,Bare uzwiki label Nashagul; cannot confirm it names Rudbeckia laciniata rather than another plant.
+S1945,same,,Molukų istorija and Sejarah Maluku both mean History of Maluku.
+S1946,same,,"Same ISNI and VIAF, same name and birth year 1957."
+S1947,same,,"Плевако Федор born 1842 matches Fyodor Plevako, Russian lawyer born 1842."
+S1948,same,,"Both categories: animal taxa described by Linnaeus, across languages."
+S1949,same,,Both categories are 1240 BC deaths in different languages.
+S195,same,,"Same garden name in Puerto Real, identical coordinates."
+S1950,different,homonym,Monstrous peoples category differs in scope from legendary tribes in Greco-Roman historiography; only partial overlap.
+S1951,different,homonym,"Plasschaert trompe l'oeil with Gazette van Antwerpen, 1739, Kontich vs almanac piece dated 1750, different image."
+S1952,same,,"Same DOI (case differs), ISBN, author, publisher and date."
+S1953,same,,"Bays on James Bay coast ~2 km apart (52.95,-78.9 vs 52.96,-78.88); English/Cree names of one bay near Paint Hills."
+S1954,same,,"La Seca is the former Mint of Barcelona building; same district, record 2 lists la Seca alias."
+S1955,same,,Estonian Raudteeveerem means rolling stock.
+S1956,same,,Azerbaijani Hind musiqisi means music of India.
+S1957,same,,"Same category 2024 Australian television series endings, enwiki and arwiki."
+S1958,same,,Identical full name; record 2 is empty but consistent.
+S1959,different,homonym,"Summer house (garden structure/house for warm weather) vs vacation home (rental property); distinct GND, WordNet synsets."
+S196,same,,Same ORCID 0000-0003-3205-2393.
+S1960,same,,Turkish template title translates IFFHS World's Best Playmaker.
+S1961,different,homonym,"Michigan library at 501 S Superior St vs Carnegie library at 437 S 3rd St, coordinates 41.69,-98.0 (Nebraska); two Albions."
+S1962,same,,"Same Douban film ID 26602933, director Xu Jinglei, PRC film; 綁架者 is traditional form of 绑架者."
+S197,same,,"Wiktionary categories for Chinese terms containing 板, in Czech and English."
+S198,same,,Breton work 'An ti Satanazet' in Wikisource and Wikipedia; same title.
+S199,different,homonym,Category of iQFoil championship events versus category of iQFoil world champions (people).
+S200,same,,"Both Matthias Lehmann, French comics artist and illustrator born 1978; duplicate authority clusters likely."
+S201,same,,"Same Find a Grave ID; Mary Randolph Bolling, 1774/5-1863."
+S202,different,homonym,Unrelated categories: Iceland articles by quality versus Italian pentathletes by club.
+S203,same,,Same FIBA ID 107969 and birth date 1971-07-20.
+S204,same,,Both LGBT history in Panama.
+S205,same,,Both the historical Roman Catholic diocese seated at Ramsbury.
+S206,same,,"Same DOI (case only differs), title and author."
+S207,same,,Same GeneDB ID and genomic coordinates.
+S208,same,,"Same ADS bibcode, title and authors."
+S209,different,class,Military exercise series versus the Zapad disambiguation page.
+S210,different,homonym,Two tram stops with distinct stop numbers 0854 and 0825 (likely opposite platforms).
+S211,partial conflation,class,Record 1 is the person Astrid Bayiha; record 2 is a 2019 imaging article by other authors carrying her frwiki page.
+S212,different,class,Physics concept (path length) vs a Slovak company EVPÚ a.s.; nothing shared.
+S213,same,,Both gammacoronavirus species of cetaceans; zhwiki 'cetacean coronavirus' plausibly names the beluga SW1 species; no conflicting identifiers.
+S214,different,class,"Record 1 is the class of Swedish baronial families; record 2 is one specific family, Oxenstierna af Eka och Lindö."
+S215,same,,"Shared VIAF 70595399, same name, male, born 1955."
+S216,same,,"Same name, Turkish politician; sparse record consistent with PACE member born 1950."
+S217,same,,German category Bataver and Category:Batavi are the same Wikimedia category on the Batavi.
+S218,different,class,"Australian English-language film vs Anouilh's French play; film likely an adaptation, distinct work."
+S219,same,,"Viktor Pavlovich Dronov, born 1949, scientist/geography teacher; consistent name, patronymic and birth year."
+S220,same,,"Lina Thiersch married Hans Delbrück; record 2 is Lina Delbrück née Thiersch, mother of Delbrück children."
+S221,same,,Same title and author Karl E. Ryavec; the 2015 Chicago monograph with its DOI.
+S222,same,,Czech 'Třída Perdana' and Perdana-class missile boat: same Malaysian ship class.
+S223,same,,"Same name and identical birth and death dates (1915-09-30, 2007-12-18)."
+S224,same,,Both Category:Iran-United States relations; Finnish sitelink matches the same category.
+S225,different,homonym,Two distinct categories: 1911 Russian-language films vs 1965 Hindi-language films.
+S226,partial conflation,class,"Bisexual community (group of humans) vs bi+ orientation umbrella; record 1 already carries the orientation aliases bi+, bispec."
+S227,same,,"Identical title, DOI, author, journal, volume and pages."
+S228,same,,Italian 'Aree di consiglio della Scozia' and enwiki Council area describe the same Scottish subdivision type.
+S229,cannot tell,,Haitian 'Vil nan Djòdji' may mean the US state (English pronunciation) rather than the country; record too sparse.
+S230,same,,"Identical DOI, PMID, PMC, title and author."
+S231,different,homonym,Counties of the US by state vs per-county categories of the US: distinct meta-categories.
+S232,same,,Dianjun Qu (点军区) at near-identical coordinates is Dianjun District; GeoNames duplicate.
+S233,partial conflation,homonym,"Same 2003 Freeden book, but record 2 also mixes in the 2013 edition (second ISBN, date)."
+S234,same,,"Kumun Debai kecamatan in Sungai Penuh, Indonesia, in both records."
+S235,same,,"Island Halkosaari in Päijänne at 61.39, 25.35-25.36; municipality differs only by gazetteer assignment."
+S236,same,,"411 ft height and Upper Whitewater Falls images in record 2 match Upper Whitewater Falls, NC."
+S237,same,,"Yevgeny Petrovich Novikov, diplomat/ambassador, 1826-1903 in both."
+S238,same,,Russian and Kazakh names for the same Ayusokkan stratigraphic stage.
+S239,same,,"SD Negeri 2 Sukamulya in Palas, alias SD N 2 Sukamulya."
+S240,same,,"Identical gene ID, coordinates, chromosome and taxon."
+S241,different,homonym,"Wolferode near Eisleben vs Serbitz in Wiedemar: different names, coordinates and GeoNames IDs."
+S242,same,,"Identical DOI, title, authors and journal details."
+S243,same,,cebwiki Niederlangen (munisipyo) in Germany matches the Emsland municipality.
+S244,same,,"Shared genealogics and WikiTree IDs, same father, spouse Fouché and death date 1901-06-21."
+S245,different,homonym,Digital collecting (subclass of digitization) vs digital curation (subclass of curating): distinct concepts.
+S246,same,,"Neltuma pallida is the recombination of Prosopis pallida (basionym Acacia pallida); one species, same common names."
+S247,same,,"Same church in Erlingshofen/Tapfheim: identical image, coordinates, Commons category and heritage designation."
+S248,same,,Both are minor planet (16578) Essjayess; record 2 lists the same label as alias.
+S249,same,,"Identical title, same authors Vieira and Cyrino, same year and journal context."
+S250,same,,"Sir William Lawrence Young, 3rd Baronet, died 1824, father 2nd Baronet, son 4th Baronet in both."
+S251,different,class,Record 1 is a disambiguation page; record 2 is a Tamil Nadu politician.
+S252,same,,"Else Fraenkel is a listed alias of the sculptor; GND record (active 1930, female) is sparse but consistent."
+S253,same,,Both are the Wikimedia user language category for nan (Min Nan) users.
+S254,different,homonym,Same title and DOI but different PubMed IDs and authors: two separate letters under one heading.
+S255,same,,"Same IMDb ID nm0526694, birth date 1943-01-22 and birthplace Taiwan."
+S256,partial conflation,class,Art gallery institution vs the former Wellington Central Library heritage building that houses it.
+S257,same,,Turkish 'Iyilik' means goodness; Wikiquote page for the concept of good.
+S258,same,,Same SIMBAD and Gaia IDs and position; the radio source is the quasar.
+S259,same,,Identical title and DOI.
+S260,same,,Transliteration variants; both Uzbek rhythmic gymnast born 2007.
+S261,different,class,Class of education boards vs a Wikimedia list article about them.
+S262,same,,"Same article URL, title, publisher and date."
+S263,same,,Same SIMBAD ID V* V338 Her and Gaia ID; X-ray source is the star.
+S264,different,homonym,"Disambiguation pages for different name strings, Haym vs Khaym/Хайм; record 1 marks Haym distinct items."
+S265,same,,Luxembourgish 'Stied a Mali' = Cities in Mali category.
+S266,same,,"Same DOI, ISBNs, authors and date."
+S267,same,,Same native name and EU Transparency Register ID.
+S268,same,,"Same DOI, title, journal, volume and pages."
+S269,same,,Slovenian and Romanian categories for settlements of Nikšić municipality.
+S270,cannot tell,,Record 2 is only an Icelandic page titled Storm; could be the given name or another Storm.
+S271,different,homonym,Two Monet Glycines panels with distinct Marmottan inventory numbers 5123 and 5124.
+S272,same,,Same name and birth date 1843-09-03; Norwegian Who's Who fits the priest.
+S273,same,,Both describe the Project 22870 rescue tugboat class.
+S274,same,,Record 2 lists fiwiki: Lineaarisuus as its Finnish page.
+S275,same,,"Same name, Polish footballer; sparse but consistent."
+S276,partial conflation,homonym,"Record 1 mixes theatre director John Martin (IdRef 092739083, VIAF 161899122) with historian John Jeffries Martin's IDs."
+S277,same,,Identical DOI and metadata.
+S278,same,,"Same IMDb ID tt0034613, director and year."
+S279,different,homonym,"Kampala Central Division vs Makindye Division East constituency, different MPs."
+S280,partial conflation,class,Zhai is one specific purification ritual; record 2 is Taoist ritual in general.
+S281,same,,Both Wikimedia categories for geography of Navarre; Russian label is a translation.
+S282,same,,Hebrew and Commons categories both for books of 1356.
+S283,same,,Both disambiguation pages titled Isakov; itwiki page fits the interlanguage set.
+S284,same,,Chechen settlement Устье-Зеленое in Ukraine matches the village Ustia-Zelene (ruwiki Устье-Зелёное).
+S285,partial conflation,class,"Record 1 is the Old Palace alone; record 2 is the whole palace-park complex (Mostowski palace image, park Commons category)."
+S286,same,,"Shared J9U ID and same death date 1793-12-10; Raphael Solomon Laniado, rabbi of Aleppo."
+S287,different,homonym,"Record 1: née Sosnowska, House of Sosnowski, married Witanowski. Record 2: née Goldspiegel, gynaecologist married to Casimir Sosnowski."
+S288,same,,Both Carnegie Europe in Belgium; the 'Foundation' is likely its legal name; two register entries look like duplicate registrations.
+S289,same,,Swedish category for Bani Suwayf province matches the Beni Suef Governorate category.
+S290,partial conflation,homonym,"Record 2's wiki pages, 2011 date and image describe Directive 2011/16, but its CELEX 32021L0514 is DAC7, the amending directive."
+S291,same,,Czech/Esperanto baseball club infobox matches the baseball team infobox template set.
+S292,same,,"Identical name Wādī Madḩā and identical coordinates 25.26, 56.37."
+S293,same,,"Identical title, author, ISBN and DOI."
+S294,different,class,Russian disambiguation page vs Uzbek unit of measurement.
+S295,different,class,Disambiguation page vs family name item.
+S296,same,,Both categories for astronomical discoveries by Donal O'Ceallaigh.
+S297,same,,"GeoNames 6460669 is Kalenik VID09-34 in Vidin at 44.00, 22.66, matching record 1's EKATTE code and coordinates."
+S298,same,,"Shared ISNI and VIAF, same years 1909-1986; Prebelakēs is a transliteration of Prevelakis."
+S299,different,homonym,"Two impressions of the Fragonard etching: different NGA IDs, inventory numbers and collections (Rosenwald vs Widener)."
+S300,same,,Swedish category for watercourses in Navarra matches Rivers of Navarre.
+S301,same,,"Vietnamese page 'Braesti, Buzău' is the Brăești commune, Buzău County, without diacritics."
+S302,same,,"Supercola (super glue) is covered by the cyanoacrylate item, whose aliases already include super-glue names; nothing points to a distinct entity."
+S303,same,,French category of overseas-France templates matches the Overseas France templates category.
+S304,same,,Armenian Գրանիտացում means granitization.
+S305,same,,Bengali label reads 'Category:Politicians of Bangladesh'.
+S306,same,,"Javanese-style label 'Krian (kutha), Sidaharja' names Krian in Sidoarjo."
+S307,cannot tell,,Record 2 is an unlabelled Gujarati Wikipedia category with no page or topic; its subject cannot be judged.
+S308,same,,Chinese 光芒海扇蛤科 is Propeamussiidae; both are categories.
+S309,same,,"Italian and French disambiguation pages, both titled 'Bla Bla'."
+S310,different,class,Finnish honorary title kunnallisneuvos vs Swedish elected municipal commissioner position.
+S311,different,class,Estonian Wikipedia image category vs the CC BY-SA 3.0 EE license itself.
+S312,partial conflation,class,"Record 1 is the school (founded 1918); record 2 is the heritage-listed building (1911, heritage register ID)."
+S313,different,homonym,"Japanese 切妻造 is the general gable roof; record 2 is the overhanging-gable subtype (懸山), a subclass of gable roof."
+S314,different,homonym,English numerals vs multiplicative adverbs (subclass of adverb): two distinct linguistic concepts.
+S315,same,,Same DOI 10.1520/D1212; record 2 is that ASTM standard.
+S316,same,,"Identical title, DOI, author, volume, issue and pages."
+S317,different,class,Record 1 is the 2022 assassination event; record 2 is the officer himself.
+S318,same,,"Same name and producer role; Filmportal credits record 1 with Hayatboyu, a Turkish film; female sex likely an error."
+S319,same,,"Same PMID, title, author, JAMA vol 227 issue 1 p73; 2003 date is a DOI-registration artefact."
+S320,partial conflation,homonym,Category Tyumensky Uyezd vs category Voevodas of Tyumen; record 2 already carries the Commons Uyezd category sitelink.
+S321,same,,"Same given name, birth date 1951-02-14 and shared GND IDs; Frueh likely married name."
+S322,partial conflation,class,Record 1 mixes family name and disambiguation page; record 2 is only the disambiguation page.
+S323,different,homonym,"Yeniseian family vs proposed Para-Yeniseian group, described as possibly related, i.e. distinct."
+S324,same,,"Same drug store and postcard publisher in Logan, Hocking County; only inception date differs."
+S325,same,,"Same name, department, near-identical coordinates, shared BAHRA ID 54077A10."
+S326,same,,"Kong Ling 江玲 Hong Kong singer; zhwiki 江玲 (1950s) plausibly same person, nothing contradicts."
+S327,same,,"Same kecamatan Tanah Kampung in Sungai Penuh, Indonesia."
+S328,same,,Ukrainian and English labels of the same category: roads in Lviv Oblast.
+S329,different,homonym,Pediatrician 1878-1965 vs general practitioner born 1972; shared BPN ID is a misattribution.
+S330,different,class,Person Guy Cotten (1936-2013) vs company founded by and named after him.
+S331,cannot tell,,Record 1 is only an unlabelled 'organisation in Italy'; Beko Europe is Dutch-registered; no shared evidence.
+S332,partial conflation,class,Heritage school building vs private school institution; building record already carries the school's website.
+S333,same,,"Same Latvian name as official name, same coordinates, both museums in Latvia."
+S334,same,,"Shared GND ID 1280450355, same birth year 1995, Sara is a listed alias."
+S335,partial conflation,class,Generic fantasy race across games vs D&D-specific monster; record 1 includes D&D SRD links.
+S336,different,homonym,Korean jokpyeon from cow trotters vs Chinese pork skin jelly; distinct dishes.
+S337,same,,"Same name, birth and death dates and places, same occupations; duplicate authority IDs."
+S338,same,,"Same stage name 서승아, birth date 1983-12-18, South Korean actress."
+S339,same,,Identical article metadata; DOI differs only in case.
+S340,different,class,Provincial coat of arms vs list article of coats of arms in Groningen province.
+S341,same,,"Identical title, author, volume, pages; DOI differs only in case."
+S342,same,,Same taxonomy template Cephalothecaceae on different wikis.
+S343,same,,Shared ISNI 0000000082999954 and birth year 1953.
+S344,same,,"Flemish writer Emiel Janssen (Kempische Schrijvers, Letterenhuis) matches DBNL author born Vlimmeren 1897."
+S345,same,,Marie Benedict is Heather Terrell's pen name; shared VIAF cluster.
+S346,same,,Sports Reference page lists one Deginald Erskin at North Texas then Texas: a transfer.
+S347,same,,Slovak and Czech categories for Olympic javelin champions.
+S348,same,,Same category name Modèle Géolocalisation on frwikinews and frwiki.
+S349,same,,Polish and Ukrainian categories for Kyiv deputy voivodes.
+S350,same,,Both disambiguation pages for Gott.
+S351,partial conflation,homonym,"Record 2 is The 11th Hour (2016) but carries title Money, Power, and Politics from the separate 2026 program in record 1."
+S352,same,,"Icelandic indie band Unun, formed 1993 in Reykjavik; both records consistent."
+S353,different,homonym,"Record 1 is the inner (feast-day) side of a winged altarpiece; record 2 is recto, front side of a paper leaf."
+S354,different,homonym,Guercino oil-on-canvas allegory dated 1662 vs his 1621 Aurora in Rome; two distinct works.
+S355,different,homonym,"Record 1 is a female, daughter of Hugues VII; record 2 is Hugues VII himself."
+S356,cannot tell,,"Same name, separate CBDB IDs, one Ming one Qing; could be one person across the transition or two people."
+S357,same,,Kazakh category Templates:Location maps:Bulgaria matches Bulgaria location map templates category.
+S358,same,,Shared ISNI and VIAF; John North Crealock alias; birth year differs by one.
+S359,same,,"Same IMDb tt3017234 and Douban ID, same director and cast."
+S360,same,,"Dutch silversmith Kooiman, work period 1875-1899 matches floruit 1878; nothing points to two people."
+S361,same,,Stranger Things S5E2 Chapter Two: The Vanishing of Holly Wheeler in both.
+S362,same,,"Statue Rodina in Kladno, identical coordinates."
+S363,cannot tell,,"Turkish basketball players Ozan Yikilmaz vs Ozan Yilmaz; surnames differ, may be typo or two players."
+S364,same,,"Chinese musician Jiang Fengzhi, 1908-1986, name order swapped."
+S365,same,,"Toy museum in Altes Schloss Sugenheim, same coordinates and website."
+S366,different,class,Wikimedia category Category:Cacatuinae vs the taxon subfamily Cacatuinae.
+S367,same,,Same Japanese survival show Oen-HIGH: The Starting Line of Dreams.
+S368,same,,Finnish category municipalities of metropolitan city of Catania matches.
+S369,same,,"Staatsgalerie in der Neuen Residenz, same address Domplatz 8 Bamberg; duplicate ISIL entries."
+S370,same,,Same name core and identical birth date 1982-07-31.
+S371,same,,Same SIPA ID 6711 and coordinates.
+S372,same,,Swedish Polish cultural personalities category equals Polish cultural figures category.
+S373,same,,Turkish wrestler Arif Kama; sparse record consistent.
+S374,different,homonym,"Agnes Marie vs Aslaug Sofie Antonsen, distinct Vaare falne IDs; likely twins with same dates."
+S375,same,,"Identical records, same Geni profile ID."
+S376,same,,"Identical records, same DOI and PubMed ID."
+S377,same,,Record 2 label is the Chinese name of Carrie Deng in record 1.
+S378,same,,Record 1 is an empty Wikimedia category; nothing contradicts record 2.
+S379,same,,Record 2 sitelink Boy next door (stock character) matches stock character record.
+S380,different,class,Wikimedia list article on diocesan museums vs the class diocesan museum (subclass of museum).
+S381,different,homonym,Two Slevogt portraits of Steinbart: WRM 3829 52x41.5 cm vs WRM 2712 105x84 cm.
+S382,same,,Czechoslovakia at the European Athletics Championships in Finnish/Czech vs Norwegian.
+S383,same,,"Rinat Shafigullin, Tatarstan deputy; Tatar label same name."
+S384,same,,"Jose de Souza Azevedo Pizarro e Araujo, identical birth and death dates."
+S385,different,homonym,Tibet river to Shamuyong (Mekong basin) vs Sichuan river to Jinsha; coordinates far apart.
+S386,same,,Given-name item Keelin and enwiki Keelin page; nothing points to a second entity.
+S387,same,,"Same name, computer scientist/logician; ORCID/DBLP record is consistent with the LMU PhD record."
+S388,different,homonym,Augustan comic writer born c.50 BCE versus quaestor of 101/100 BCE; two Gaius Fundanii.
+S389,same,,"Same Vitebsk heritage building, identical coordinates and heritage designation; urban mansion type in both."
+S390,same,,"Same Haidt/Rausch preprint, identical title; DOIs differ only as _v1/_v2 versions."
+S391,same,,Identical birth/death dates; pseudonym 'von Reichenbrand' matches Hohlfeld's birthplace Reichenbrand.
+S392,same,,Newar label translates 'The Simpsons publications'; same list article.
+S393,same,,"Same title, author and DOI 10.2307/J.CTVC77KRT; monograph versus edition typing only."
+S394,same,,Thai category name translates 'Transport in Gifu Prefecture'.
+S395,different,homonym,"Ling Tai: British actress (Doctor Who), HK-born adoptee per TMDB; Tai Ling: Zhou/Ding Ting born Huangshi, Italian film credits."
+S396,same,,"Russian 'Ошакан, Акоп' is Hagop Oshagan; record 1 already lists Акоп Ошакан."
+S397,same,,"Same birth date, Olympics and Sports-Reference ID."
+S398,partial conflation,class,"General concept social bot versus Arabic term 'electronic flies' (fake accounts, coined 2017); overlapping but distinct; arywiki already mixed in."
+S399,partial conflation,class,Palace building (1789) versus whole manor ensemble monument with several addresses (1701); part versus complex.
+S400,same,,"Same 1953 Swedish edition, same collection, place and language; record 2 sparser."
+S401,same,,Both typed given name Mal; French surname description is a minor inconsistency.
+S402,different,homonym,Lepidoptera described in 2003 is broader than Butterflies described in 2003; distinct categories.
+S403,same,,Rund um den Henninger-Turm is the former name of Eschborn-Frankfurt; same 1984 edition.
+S404,same,,"Firmicutes renamed Bacillota; same phylum, same Commons category and images."
+S405,same,,Russian category translates 'Football competitions in Iran'.
+S406,different,homonym,Two portraits of Anne de Souvré with different inventory numbers (NMDrh 340 vs 348) and artwork IDs.
+S407,different,homonym,Same-named churches in Coristanco versus Cerdedo-Cotobade; coordinates far apart.
+S408,same,,Same Moroccan commune name; cebwiki/svwiki geo stubs consistent.
+S409,same,,"Olof P. Rorsman and Olof Patrik Rorsman; rare name, researcher and Academia Europaea member."
+S410,same,,Finnish 'Rulers of Bulgaria' corresponds to the heads of state/rulers category (es: Gobernantes de Bulgaria).
+S411,different,class,Plant genus versus Hebrew disambiguation page.
+S412,different,homonym,Women painters category is narrower than women artists category; distinct categories.
+S413,same,,"Same heritage reference number 213В000522, hillfort at Old Lyepyel."
+S414,cannot tell,,Both c.1400 mothers of Anna Walburga Meuting but given names differ (Ursula vs Afra); genealogies conflict.
+S415,same,,"Identical name labels; record 1 empty otherwise, nothing suggests another person."
+S416,different,class,Wikimedia category versus list article of Cimahi districts.
+S417,different,homonym,GND 121642240 is a Marburg disputant active before 1719; other Johann Krengel born 1872.
+S418,same,,Identical GeneDB ID and gene; only description differs.
+S419,same,,French/Latin glassblowers category with Commons Category:Glassblowers equals enwiki Category:Glassblowers.
+S420,same,,Shared ISNI and VIAF cluster; female Heidi Roth in both.
+S421,same,,Both are disambiguation pages for the date April 25 in different languages.
+S422,different,homonym,Tagalog category is 'heads of government' generally; other is the narrower 'heads of government by country' category.
+S423,same,,English and Spanish articles on LGBT history in Argentina.
+S424,partial conflation,class,Record 1 is the name Acacia capensis (own IPNI ID) but links the Vachellia karroo article; synonym name vs accepted taxon.
+S425,same,,"Same name, birth year 1903, shared ISNI and VIAF IDs."
+S426,different,class,Record 1 is a family name item; record 2 is a Russian disambiguation page.
+S427,different,homonym,"Record 2 (son of Scellias, strategos) says 'different from: Aristocrates of Athens'; record 1 is the archon of Athens."
+S428,same,,Marathi label means launch vehicle; same concept.
+S429,same,,Gujarati label transliterates Kasturba Gandhi Balika Vidyalaya; nothing suggests a distinct school.
+S430,same,,Same Ottoman periodical Sura-yi Ummet (1902-1910); record 2 covers its 1909 Istanbul run.
+S431,same,,"Shared VIAF 40981781; name variants of Mustafa Murrar, birth ~1929/1930."
+S432,same,,"Same place name Vals Platz, consistent Swiss locality."
+S433,same,,Both describe C. difficile infection disease; spelling Clostridium/Clostridioides is a renaming.
+S434,same,,"Shared WikiTree ID Lockwood-17, same father Robert Lockwood, both of Greenwich."
+S435,same,,Both are the HP navigation template; share nl/tr template labels; HP Inc. is renamed Hewlett-Packard.
+S436,same,,"Same name, both list child Samuel Barber, I; duplicate Geni profiles."
+S437,different,class,Record 1 is the Fortin Lobos station article; record 2 is a Wikimedia Commons category item.
+S438,same,,Sanskrit 'Sant Eknath' matches alias of Marathi saint Eknath.
+S439,same,,Gilaki label matches Persian label of village Gandyab-e Pain.
+S440,same,,Shared GeoNames 2264299 and coordinates for Quarteira city.
+S441,same,,Identical records: same DOI and CNKI ID.
+S442,different,class,Krull topology (a topology on Galois groups) vs profinite group (a class of topological groups).
+S443,same,,"Shared VIAF 302371922, same name variant (Moller/Moeller), born 1776."
+S444,different,class,Cantillation accent concept vs the Unicode character U+0592 item.
+S445,same,,"Same GeneDB ID, coordinates and orthologs for gene TcIL3000_0_14900."
+S446,same,,"Same full name, Turkish male footballer; nothing points to two people."
+S447,different,homonym,Russia-specific legal entity type 'credit organization' vs general concept credit institution.
+S448,same,,"Same Portuguese order grade: same ribbon image, recipient category, ranks."
+S449,partial conflation,homonym,Distinct surname spellings Nishanian vs Nichanian; record 2 already carries enwiki 'Nishanian' sitelink.
+S450,different,homonym,Set inclusion (subset relation) vs general logical concept 'Inclusion (logic)'; distinct articles.
+S451,same,,Identical records with same DOI.
+S452,same,,Same DOI and Scopus EID.
+S453,same,,Same Israeli black metal band Winterhorde.
+S454,same,,"Same DOI 10.2307/972120, title, pages and reviewer."
+S455,different,homonym,2025 PEI federal election vs 2021 PEI federal election.
+S456,same,,"South Mayo River and South Fork Mayo River are name variants; identical coordinates 36.54,-79.99, both US rivers."
+S457,partial conflation,homonym,Record 1 is Icelandic Ingimundur but carries svwiki/frwiki Ingemund pages; record 2 is the distinct Swedish name Ingemund (different Cologne code).
+S458,different,class,Record 1 is an English edition (ISBN) of Florida's book; record 2 is a literary work with a different Ukrainian title.
+S459,same,,"Same name, American football player, identical birth date 1957-03-15."
+S460,different,class,"Record 1 is built structure for worship; record 2 is significant place/religious site class, distinct concept (record 1 'different from' religious building)."
+S461,same,,A Place For Her has alias La Maison des femmes; Letterboxd slug a-place-for-her matches.
+S462,same,,Both Wikimedia categories for Güney (Denizli district); enwiki Category:Güney.
+S463,same,,"Mont/Mount Dayman, Papua New Guinea, identical coordinates."
+S464,same,,Slovene and English categories both mean copyright expires in 2064.
+S465,same,,Russian transliteration of same name; identical birth and death dates 1647/1718.
+S466,same,,"Same name, birth year 1984, shared VIAF cluster 145147724775064591177."
+S467,same,,Same Burmese politician Dr. Win Myat Aye; birth dates differ by one day (1954-05-31/06-01).
+S468,same,,Shared CWGC burial ground ID 46500.
+S469,same,,Julio Alvarado with identical birth and death dates 1886-02-18 / 1970-09-24.
+S470,same,,"Both the position mayor of Audierne, Finistère; sparse record 2 consistent."
+S471,same,,"Shared ISNI and VIAF, same name, born 1982."
+S472,same,,Spanish and Finnish categories both mean rulers of Iceland.
+S473,different,homonym,Nigerian evangelist Joseph Ayo Babalola versus a label naming Josef Ritter von Xylander; unrelated names.
+S474,same,,"Identical InChIKey, PubChem CID 67504 and ChEBI 59952; CAS differs only."
+S475,partial conflation,class,Record 1 is Hasidic clothing generally; record 2 is the kneitsch hat yet carries Commons category Hasidic clothing.
+S476,different,class,Record 1 is a Dictionary of Minor Planet Names entry (article); record 2 is the asteroid itself.
+S477,same,,Korean 구보타 is Kubota; both disambiguation pages.
+S478,same,,Unlabelled Kazakh river record is sparse but consistent with Ajaguz River.
+S479,same,,Catalan and Russian categories both mean symphonies of the 1930s.
+S480,same,,Both categories combine literature and Chechen; ruwiki title means Chechen-language literature.
+S481,different,homonym,GND 1067759190 is a linguist/university lecturer on East Asian higher education; record 2 is a painter born 1972.
+S482,same,,"Same halt/station: same image, line, coordinates, Commons category."
+S483,different,class,Distinct GeoNames/GNS IDs and coordinates ~9 km apart: GeoNames populated place versus county-level city division.
+S484,same,,Both family name Cockburn; record 1 enwiki Cockburn (surname).
+S485,partial conflation,homonym,Piginda is a deme part of Bargasa; record 1 already carries Piginda alias and trwiki Piginda.
+S486,partial conflation,class,"People-from versus births-in categories; record 1 already mixes, carrying frwiki 'Naissance' and ukwiki natives pages."
+S487,different,class,Human settlement (village) versus cadastral municipality of Serbia with its own cadastral ID.
+S488,different,homonym,Category for organism versus category for individual (famous) organisms; different main topics.
+S489,different,class,Coup d'état 6 Nov 1918 versus popular assembly 3 Nov 1918; different event types and dates.
+S490,different,homonym,"Different Ratatouille game versions: PS2/Wii/GC/Xbox/PC versus Xbox 360/PS3, distinct MobyGames IDs."
+S491,same,,Same Persian name هالوخانی; Gilaki article for the same Iranian village.
+S492,different,class,"Broad class 'mythological concrete object' vs narrower 'magic item' motif (D800); distinct concepts, one subclass-like of other."
+S493,same,,"Same author William Voltz, Italian title literally translates German 'Die tote Stadt'; likely same novel. ISFDB fetch refused (403)."
+S494,same,,Same category name in Spanish/French/Portuguese and English: Evangelical Christianity and society.
+S495,partial conflation,homonym,Record 1 mixes enwiki 'politics in education' with id/ko 'political education'; record 2 is political education only.
+S496,partial conflation,class,RISM archive/library institution of the cathedral vs cathedral church building; record 2 already carries the RISM IDs.
+S497,same,,Lojban 'klesi:xumkai' (chemistry property category) matches Category:Chemical properties.
+S498,same,,Identical module name and identical wiktionary pages.
+S499,same,,Both disambiguation pages on Lula da Silva government; frwiki title matches record 1 French label.
+S500,same,,"Same Arabic poet al-Nafis al-Qutrusi, born 1139, Persian transliteration of same name."
+S501,same,,Nicolaus Matias Gjelsvik in Hvem er hvem matches jurist Nikolaus Mathias Gjelsvik's name variants and source.
+S502,same,,Orthoebolavirus taiense is the renamed binomial of Tai Forest ebolavirus; record 1 itwiki uses it.
+S503,same,,"Identical title, ISBNs, DOI, publisher, year."
+S504,same,,"Same PubMed ID 12050893, title, journal, volume, pages."
+S505,same,,"Same Moroccan magician, same Instagram and Facebook usernames, birthplace Rabat."
+S506,same,,Nepali 'scissor-beak' taxon name corresponds to red crossbill; nothing suggests another taxon.
+S507,same,,"Same SSR place name number 26701, coordinates, municipality."
+S508,different,homonym,"Two Tervuren buildings: Africa Palace (heritage 300117, Paleizenlaan) vs museum building (300116, Leuvensesteenweg)."
+S509,different,homonym,Born-1942 author of polychaete ecology paper (GND 1146550901) vs actor/director (different GND); shared VIAF likely conflated.
+S510,different,class,Olkhovka disambiguation page vs Uzbek article 'theory of measurements'; unrelated.
+S511,same,,"Record 2 bare label 'James Hunt' only; sparse, nothing indicates a different person."
+S512,different,homonym,Japanese 'created kanji' (invented characters) vs Chinese 造字 for user-defined characters outside charsets; distinct concepts.
+S513,same,,Persian title is Javadabad (Delfan); same Iranian village.
+S514,same,,"Identical title, author, ISBNs, DOI."
+S515,same,,Female Ángeles Hernández with Filmportal ID matches Spanish film producer/director; consistent.
+S516,different,homonym,German airfield navbox category is a subset of general airport navboxes category; different scopes.
+S517,same,,"Identical PubMed and PMC IDs, title, authors."
+S518,same,,Both W8 disambiguation pages in different language wikis.
+S519,same,,"Identical title, author, ISBNs, DOI."
+S520,different,homonym,Old Believer church (heritage 313Г000060) vs constructivist building Praletarskaja 22 (313Г000056); different structures.
+S521,same,,COM:POTD is listed as alias of Picture of the day project page.
+S522,same,,"Sicilian 'famous physicists' list matches list of physicists (cf. 'Physiciens célèbres', 'Kendte fysikere')."
+S523,same,,Estonian 'pindamine' (surface coating) corresponds to coating process.
+S524,partial conflation,class,"Street record carries heritage code 213Г000032, which belongs to the former Jewish school building; street vs building."
+S525,same,,"Same name, born 1718, died 1795; child Emmanuel Boyer fits spouse Boyer de Fonscolombe."
+S526,partial conflation,homonym,Chinese anime-style gacha game genre is a narrower subclass of the general anime video game theme; overlap only in part.
+S527,same,,Identical template name Fb team Roda JC in Galician and Polish wikis.
+S528,different,class,Russian disambiguation page versus a family-name item.
+S529,same,,"Same name, Panama, near-identical coordinates (8.15,-77.7 vs 8.16,-77.69)."
+S530,same,,Russian article on the female name Tatyana is the same given name as Latin Tatiana; script variant only.
+S531,same,,"Portuguese and English 'Lists of artists' categories, same topic."
+S532,same,,"Both the Aemilii Lepidi family branch, part of gens Aemilia."
+S533,same,,Same organizing committee for 2027 UCI Worlds Haute-Savoie; identical LinkedIn ID.
+S534,same,,GND 1173169776: Alois Brommelhuber is a pseudonym of veterinarian Norbert Promberger (1950-2017); one person.
+S535,different,homonym,Moral agency (ethical judgement ability) and agenticity (belief in agent-driven world) are distinct concepts.
+S536,same,,"Same name, male footballer, same birth date 1969-11-20."
+S537,partial conflation,homonym,Record 2 is the spelling Marciana but carries the Polish Marcjana label and plwiki page; distinct spelling items mixed.
+S538,different,class,German disambiguation page versus family-name item.
+S539,same,,"Both Semyon Ivanovich, prince of Peremyshl; record 1 page title matches record 2 label."
+S540,same,,Both navbox templates for the Turkish women's volleyball league (Sultanlar Ligi) teams.
+S541,same,,"Same name, Italian racing driver in both."
+S542,same,,Czech and English categories for the Baltic Futsal Cup.
+S543,different,homonym,1917 Kazan second congress versus 1906 Saint Petersburg second congress; different events.
+S544,cannot tell,,"Record 2 has no coordinates; Eilean Mór names many Scottish islands, so the match to Crowlin island is unsupported."
+S545,same,,"Same village name, tgwiki page specifies Bryansk district matching record 1."
+S546,same,,"Both white cabbage, same parent taxon Brassica oleracea var. capitata, same alternate scientific name."
+S547,same,,English and Russian 'Persecution of Poles' categories.
+S548,same,,Same Logainm ID 16741; logainm shows one townland spanning Ballyboghil and Kilsallaghan areas.
+S549,same,,Spanish and English categories of Forrest Sherman-class destroyers.
+S550,different,homonym,GND 1187204838 is an educator (PhD Hagen 2019); record 1 is a surgeon and children's writer with a different GND.
+S551,same,,"Smerdomsky, Chagodoshchensky district, Vologda; tgwiki title names the same district."
+S552,same,,Russian and German/French disambiguation pages for the same name Soubre/Субр.
+S553,same,,Same lighthouse name in Denmark near Oddesund.
+S554,same,,"Hindi label is the Ministry of Labour and Employment, Government of India."
+S555,same,,Arabic/Urdu 'ra's' and English 'Head' disambiguation pages cover the same word.
+S556,same,,Both Vasilyevskoye in Pankovo rural settlement; identical disambiguated title.
+S557,same,,Identical Korean name; record 1 bare but consistent.
+S558,partial conflation,class,Bio2RDF Affymetrix dataset (knowledge graph) versus Affymetrix company; record 2 already mixes both.
+S559,different,homonym,Regional elections in Abruzzo is a narrower category than Elections in Abruzzo.
+S560,same,,Bulgarian surname Milanov in Latin and Cyrillic script; same name.
+S561,same,,Identical birth and death dates; married name Schönborn-Wiesentheid matches spouse in record 1.
+S562,same,,Russian 'Armed Forces of Vietnam' article matches Vietnam People's Armed Forces; sparse record consistent.
+S563,same,,Both the position 'ambassador of Ukraine to Mexico'.
+S564,same,,"Both Kecamatan Sarolangun, district in Jambi; record 2 adds regency and admin code."
+S565,same,,Both categories of seasons of the Ancona football club (AC Ancona / SSC Ancona lineage).
+S566,same,,austrotrinidadis listed as alias/spelling variant of A. austrotrinitatis in record 1.
+S567,same,,"Bo Göran Sundholm, logician; aliases include B. G. Sundholm; AE member is the same person."
+S568,different,class,Wiktionary category vs the Awad Bing language itself.
+S569,same,,Tagalog 'Mga pinuno ng estado' category equals Category:Heads of state.
+S570,same,,"Beaver River, Rhode Island, Washington County; coordinates close (mouth vs source)."
+S571,different,homonym,"Different full names (García Castañón vs García Ramírez), heights, clubs and Soccerdonna IDs."
+S572,same,,"Same VIAF cluster, name and birth year 1948."
+S573,same,,Orthoebolavirus is the renamed genus Ebolavirus (listed as alias); same parent Filoviridae.
+S574,different,homonym,Template ATS vs Template ATA (Antarctica): distinct templates.
+S575,same,,"Same shipyard: Aker/Vard Tulcea aliases, 75 hectare area."
+S576,same,,"Identical ISBNs, title and university; same Bergen thesis."
+S577,different,class,Person Charles Symonds vs obituary article about him by Denny-Brown.
+S578,same,,"Both categories of kecamatan in Temanggung Regency, different language wikis."
+S579,different,homonym,1904 French Flammarion edition vs 1912 English translation: two distinct editions.
+S580,different,class,Disambiguation page vs one specific prince (1858-1914).
+S581,different,class,Family name item vs Wikimedia disambiguation page.
+S582,same,,Both hiragana small o U+3049.
+S583,same,,Same name and official website staialhikmahpariangan.ac.id; inception date differs only.
+S584,same,,Records identical including heritage IDs.
+S585,same,,Record 1 is an unlabelled Wikimedia list; sparse but consistent with the list article.
+S586,different,class,Disambiguation page vs the Roman nomen Laelius.
+S587,same,,Western Armenian spelling of Grigori Gyardushyan; duplicate item of the actor.
+S588,different,homonym,Xia dynasty son of Hou Kui vs Western Zhou son of Yin Jifu.
+S589,different,homonym,"Separate GND concepts (4463462-6 vs 4077490-9); gíria is Portuguese slang, narrower concept."
+S590,different,class,Disambiguation page Альфонс vs male given name Alfonso.
+S591,same,,Same PGI product Salame d'oca di Mortara.
+S592,same,,Same 1913 Constable edition illustrated by W. Heath Robinson.
+S593,partial conflation,homonym,Record 1 labelled 'Funding penalty' with DOI 20034 but carries title/PMID of the Australia article (DOI 20036).
+S594,same,,Same GeoNames ID and near-identical coordinates.
+S595,same,,Italian and English articles on the line of succession to the Omani throne.
+S596,same,,Both 1980 American animated Scruffy production (3-episode ABC special); shared Google KG ID /g/12mkywkfs.
+S597,same,,Chinese 盜賊 (thief) matches the thief occupation concept; 窃贼 alias; nothing points to a separate entity.
+S598,same,,Same name canal in Thailand; Thai label คลองดาวคะนอง; khlong is canal.
+S599,same,,English and Portuguese categories for Twenty One Pilots album covers.
+S600,same,,Czech label Evropská akademie vzdělávání matches record 1's Czech name; authority record for the same institution.
+S601,different,class,Commons Wikimedia category vs stamp series article item; category and topic are different kinds.
+S602,same,,"OS64 is the ICAO code for An Nasiriyah airbase, Syria; both aerodromes with same name."
+S603,same,,"중미산 = Jungmisan, mountain in South Korea; same Korean label."
+S604,same,,"Identical gene ID TcCLB.438147.9, coordinates, chromosome and GeneDB ID."
+S605,same,,"Psoralea arborescens is a synonym of Otholobium arborescens (alias given); same South African species, different names."
+S606,same,,Both Russian-language IUCN Not Evaluated status badge templates (NE); consistent.
+S607,partial conflation,class,"Record 2 mixes genus Zapalasaurus (name, wikis) with species rank; record 1 is species Z. bonapartei."
+S608,same,,"Identical label, date 1928-11-06, jurisdiction Florida, office; one election."
+S609,same,,Pessoa (direito) and Sujeto (derecho) both denote the subject of law in civil law; consistent concept.
+S610,same,,"Shared GND 1028340702 = Christophe Joly, French architect and musician b.1965, sourced from BnF; Stygryt likely his pseudonym."
+S611,same,,"Both Okanogan-Wenatchee National Forest, Washington; shared VIAF 305438401."
+S612,same,,Both the Marvel Studios Punisher special presentation; frwiki title matches the untitled special.
+S613,different,homonym,"Magic quadrilateral of policy goals vs Kaldor's trade-cycle model; different economic concepts, different KG IDs."
+S614,same,,Same name and ORCID 0000-0001-9419-3031.
+S615,different,class,Commons Wikimedia category vs the 2017 battle article item.
+S616,same,,Same OKTMO 73614470111 and postal code 433227; Беловодье is the Russian name.
+S617,different,homonym,Father Anton Hierat (1597-1627) vs son Anton Hierat (1599-1634); description names father; distinct GND IDs.
+S618,different,homonym,Danish men's handball league 2008-09 season vs 2009-10 season.
+S619,same,,"Same GeoNames 4559477 and coordinates, Pennsylvania."
+S620,same,,Both rove-beetle genus Pella Stephens; image of Pella glooscapi fits the Staphylinidae genus.
+S621,different,class,Kannada language vs a Wikimedia template Lang-kan.
+S622,same,,Hasantepe in Mardin Province and Hasantepe in Nusaybin district (in Mardin); consistent single settlement.
+S623,cannot tell,,Bare nowiki 'Mitt klima' with only a KG ID; could translate myclimate or be an unrelated Norwegian topic.
+S624,same,,"Identical title, type, language and URL of the Rosstat 2015 bulletin."
+S625,same,,Same minor planet (8577) Choseikomori.
+S626,different,homonym,British sociologist b.1973 vs blogger/memoirist on addiction; different people sharing a name.
+S627,same,,Daniel Batham & Son Ltd vs Daniel Batham and Son Ltd; same company name variant.
+S628,different,class,Uzbek encyclopedia article vs Wikimedia disambiguation page.
+S629,same,,Bas-Congo tibrovirus is the ICTV species of Bas-Congo virus; enwiki Bas-Congo virus in record 1.
+S630,same,,Latin 'Urbes Maliae' category = Cities in Mali category.
+S631,same,,"Same name, male, born 1957; second record is a sparse duplicate GND entry with nothing contradicting the botanist."
+S632,different,homonym,"Two distinct BMJ letters on same page: different titles, authors and PubMed IDs; shared DOI is a page-level DOI."
+S633,same,,Identical DOI 10.1520/F2973; first record is an empty stub.
+S634,same,,German category Geographie (Coahuila) equals Category:Geography of Coahuila.
+S635,different,homonym,Same name but life dates 1804-1838 versus 1771-1842; distinct VIAF clusters.
+S636,same,,"Same Latin literary work, identical FAMA work ID 268545."
+S637,same,,"Hebrew label Bank P.K.O. is Bank Pekao, a bank; nothing points to another entity."
+S638,different,homonym,"Companion Redon paintings: inventory RF 1988 30 vs 31, different Orsay IDs and dimensions."
+S639,same,,Turkish category label is listed as trwiki sitelink of the English category record.
+S640,different,homonym,"Vera Hale Pratt, female art collector b.1889, vs James Davidson Pratt, male chemist b.1891; only a shared stray GND."
+S641,different,class,Swedish island Norra Horta versus Germanic deity Herta.
+S642,different,class,Apostolic Nuncio (office/holder article) versus the nunciature building/diplomatic mission in Kinshasa.
+S643,different,class,Hexane isomer group versus C6H14 Wikimedia disambiguation page.
+S644,same,,"Both the church at Tintern, County Wexford; first record adds graveyard but describes the same ruin."
+S645,same,,Drakvinter is the Swedish title of Weis and Hickman's Dragons of Winter Night.
+S646,same,,"Identical chapter: same DOI, ISBN, pages and authors."
+S647,same,,Same phone model Sony Ericsson W302; second is a jvwiki stub.
+S648,same,,"Identical chapter by Talal Asad: same DOI, ISBN and pages."
+S649,same,,Arabic label is the 1988 African Cup of Champions Clubs Final.
+S650,same,,Both categories of births in Kalgoorlie.
+S651,same,,Kazakh At-Tanzih is the Islamic concept tanzih.
+S652,same,,"Same dates 1821-1880; Jane Rosalind Williams, daughter of the Williamses, married Henry Leigh Hunt, hence Rosalind Hunt."
+S653,different,homonym,Writer born 1925 versus a Ludwig Schwarz born 1849; different GND records.
+S654,same,,Both the Wikimedia list of Mongolian flags (enwiki List of Mongolian flags).
+S655,same,,"Same rare name Jose-Luis Lisani, researcher; genealogy record consistent."
+S656,same,,Chinese category American space shuttles matches Space Shuttle orbiters category.
+S657,same,,Tagalog Submarino is the submarine article.
+S658,same,,"Same book: identical DOI, ISBN, title and author."
+S659,different,class,Disambiguation page versus family name item; record 2 even states different from Zafirov.
+S660,same,,Urdu label is asteroid (23694) 1997 KZ3.
+S661,partial conflation,class,"Same mountain (GeoNames 6050305), but record 2 also links enwiki Last Mountain provincial electoral district."
+S662,same,,Sparse ORCID researcher Jonathan P Shepherd consistent with Cardiff surgeon-researcher; ORCID fetch gave nothing.
+S663,different,class,Fictional duo versus Wikimedia set index page Batman and Robin.
+S664,same,,"Same Polish poet-critic: identical ISNI, VIAF, GND, born 1985."
+S665,same,,Same Dutch male given name Jan-Kees.
+S666,cannot tell,,"ORCID record empty (name only); common name, no field or affiliation linking it to the paleoanthropologist."
+S667,different,homonym,1996 Japanese PlayStation game vs 2024 Windows indie game by Marius Werkmeister.
+S668,same,,Both categories for the 2019 Coupe de France road cycling cup in different languages.
+S669,same,,Turkish 'works of 1994' category matches Category:1994 works.
+S670,same,,Both the sponge subgenus Crella (Crella).
+S671,same,,"Same name, dates 1916-2015, shared ISNI 0000000029567079."
+S672,same,,Both the 2019 IAU 50 km World Championships edition.
+S673,same,,"Shared Geni profile, 1635-1682; married name Mengden matches spouse Gustav von Mengden."
+S674,same,,"Same DOI 10.1126/SCIENCE.AAH4097, same pages and volume."
+S675,different,class,Islet (Terong Island) vs kelurahan administrative subdistrict named Pulau Terung.
+S676,same,,Both Wikinews September 2017 portal pages in different languages.
+S677,same,,Record 2 carries enwiki Category:Songhua River and same arwiki/fawiki labels as record 1.
+S678,same,,Both 'Opossum' disambiguation pages in different language wikis.
+S679,same,,Estonian 'Madalad' and Russian 'Мели' both categories for shoals/shallows.
+S680,same,,"Same physician Blank, birth Starokostiantyniv, same image, birth name Israel Moiseevich, died 1870."
+S681,same,,Shared ISNI 0000000359617059; birth year 1955 vs 1957 minor discrepancy.
+S682,same,,Latin 'Taxa 1879' category equals 'Taxa described in 1879'.
+S683,different,class,Government ministry (organisation) vs cabinet position Minister of Karamoja.
+S684,same,,"Identical birth 1936-02-26 and death 2013-07-28, shared Yale LUX ID; duplicate GND records."
+S685,same,,Portuguese 'Vazio' disambiguation corresponds to 'Void' disambiguation page.
+S686,same,,"Same village name, rural district and coordinates 31.87, 50.26."
+S687,same,,Same PMC ID 4024736 and overlapping cited works.
+S688,same,,Both the Almirante Lynch torpedo gunboat ship class.
+S689,same,,"Same Stolperstein ID 696, address, inscription and image."
+S690,same,,"Same name, 1846-1927, botanist abbreviation Havard."
+S691,same,,Indonesian 'Kampanium' is the Campanian age/stage.
+S692,different,homonym,"Two Verster paintings: Lakenhal S 697 (1907) vs S 1533 (1912), separate artwork IDs."
+S693,same,,English and French lists of archaeological sites in Iran.
+S694,same,,"Shared ISNI and VIAF 168689123, birth 1711; transliteration of Shuvalov."
+S695,different,class,Wikimedia disambiguation page vs family name item.
+S696,same,,"Same NPPC name, website and EU Transparency Register ID."
+S697,different,homonym,Amsterdam cosmologist vs Munich-born German archivist; shared NUKAT/NACSIS/Parsifal IDs look like library conflation.
+S698,same,,English and Arabic Naimiyeh disambiguation pages.
+S699,same,,Wiktionary categories for Chinese terms containing 常 in different languages.
+S700,same,,"Record 2 is bare Armenian label Օձուն, the village Odzun's native name."
+S701,different,homonym,Disambiguation pages for different strings: Latin AGD versus Cyrillic АГД list different abbreviation expansions.
+S702,different,homonym,Disambiguation pages for different spellings: Cyrillic Бурдиссо versus Latin Burdisso.
+S703,different,homonym,"GND record (born 1963) notes a medical-faculty dissertation; the other Klaus Schild is a computer scientist, Dr. rer. nat. Saarland."
+S704,same,,"Brutzeit is aliased 'breeding season'; both describe the reproductive season concept, one with a bird focus."
+S705,same,,"Both are 2021 categories of dissolved states, territories or administrative divisions; the frwiki and jawiki names are equivalent topics."
+S706,different,homonym,Disambiguation pages for different strings: Latin Adamas versus Cyrillic Адамас.
+S707,same,,Spanish description 'French political party founded 2016' matches the Animalist Party (inception 2016).
+S708,different,class,Shooting event versus articles titled 'Sean Bell' about the person.
+S709,same,,Both are disambiguation pages for the same string 中庸 (zhwiki and zhwikisource).
+S710,partial conflation,homonym,Record 1 covers the combined Solferino and San Martino battle; the itwiki record covers only the Solferino part.
+S711,same,,Both are categories of islands of Central Sulawesi (Sulawesi Tengah) in different languages.
+S712,same,,"Same birth date 1985-02-06, Labour Party politician; Kysnes is a middle name."
+S713,same,,Same GeoNames ID 754333 and near-identical coordinates.
+S714,same,,"Same VIAF cluster 23470284, birthplace Odesa, years 1918 to 2008, jurist."
+S715,same,,"The zh category's main topic is the 3rd CCP Central Executive Committee, the same as the en category."
+S716,same,,"Identical birth and death dates (1937-03-16, 2026-06-20); the names transliterate."
+S717,cannot tell,,"Record 2 gives only 'Скартынь, Belarus'; the ruwiki qualifier (Кормянский район) implies other villages share the name."
+S718,same,,Same concept: unaccredited institutions of higher education/learning (野雞大學).
+S719,different,homonym,Europe-specific transidentity category versus the general 'transgender topics by continent' category.
+S720,cannot tell,,"Same name and rounded coordinates, but different municipalities (Sant Esteve versus Santa Maria de Palautordera)."
+S721,same,,"ORCID Lukas Marek lists CZ (and NZ) addresses, consistent with the Czech geoinformatician; no conflicting evidence."
+S722,same,,Identical records: same IAPH code and Guía Digital ID.
+S723,different,class,Poland-specific class of additional road signs versus the generic supplementary-sign concept (Luxembourg).
+S724,partial conflation,homonym,Rizzfluencer (dating-charm influencer) lists Manfluencer as an alias; manfluencer is a broader manosphere influencer type.
+S725,same,,"Identical names, multilingual labels and street address in Tabriquet."
+S726,same,,Both categories cover leaders of Belgian political parties (zh label 比利时政党领袖).
+S727,same,,"Sparse 'Jack Charlton, human' record, consistent with the footballer; nothing indicates a second person."
+S728,different,homonym,"Distinct human genes: RTF2 (Entrez 51507, chr20) versus RTF1 (Entrez 23168, chr15)."
+S729,different,class,Record 1 is the 2110s BC decade category (sl '2110. leta'); record 2 is the year 2110 BC category.
+S730,same,,Same name (transliteration) and same birth year 1946; Ukrainian painter Mykhailo Selivachov.
+S731,same,,"Same dry-stone ribazos of Partida de la Herrada in El Pinós, a Property of Local Relevance."
+S732,same,,"Stolperstein for Margot Bendheim (Skalitzer Str 32), born 1921, matches the survivor née Bendheim living in Kreuzberg."
+S733,same,,Identical title; the full record is the Olivia Rodrigo song of that name.
+S734,different,class,A person (chemist Sahib Yunusov) versus a field of study (petrochemistry).
+S735,same,,"Same 9th Earl Temple of Stowe, born 1955-09-11."
+S736,cannot tell,,"Mapeme vs Apeme, both bare Congo villages; name differs by a letter, could be typo or two villages."
+S737,same,,"Both Gremyachiy settlement; tgwiki title places record 2 in Totemsky District, Vologda, matching record 1."
+S738,same,,Same Armenian Parliamentary ID 1552 and birth date 1995-05-04.
+S739,same,,"Records identical, same Geni ID, dates, child."
+S740,same,,French and English categories for Croatia–Estonia relations.
+S741,same,,Cherëmukhovaya river in Primorsky Krai; record 2 tributary of Dzhigitovka with Primorye coordinates; consistent.
+S742,same,,Record 1 bare label Brody Jones; nothing indicates a second entity.
+S743,same,,"Both Yemeni minister office directing Ministry of Public Health and Population, part of Cabinet of Yemen."
+S744,cannot tell,,Same epithet in two hispine genera; ITIS lists Cephaloleia delectabilis Staines 1996 without Hybosispa synonym.
+S745,same,,"Joseph Dalton Hooker: same parents and spouse Hyacinth, 1817-1911."
+S746,different,homonym,Outbuilding (1900) vs dwelling house (1870) at Kabania 1; distinct WLM and INSPIRE IDs.
+S747,same,,"Colombian geologist/botanist Carlos Alberto Jaramillo; aliases match, nothing contradicts."
+S748,same,,Same organisation SOS/BirdLife Slovakia; enwiki title matches record 1 label; inception dates differ only.
+S749,same,,Chinese label 曲靖师范学院 is Qujing Normal University.
+S750,same,,"Same TMNT 2012 Dracula, same voice actor and turtlepedia Fandom ID."
+S751,partial conflation,homonym,Distinct SIRENs: Entrepose Contracting (2010) vs Entrepose Group (1935); record 2 carries Contracting alias and frwiki.
+S752,same,,"Kutancane is misspelling; wikivoyage Kutacane page, Indonesia."
+S753,same,,"Record 2 idwiki page is Wanggudu Raya, Asera, Konawe Utara; 'Jaya' label is a typo."
+S754,same,,Collybiopsis peronata lists Gymnopus peronatus as synonym; same basionym Agaricus peronatus and image.
+S755,different,class,Disambiguation page vs family name item.
+S756,same,,Corus chess tournament 2004 in the Netherlands; enwiki title matches record 1 label.
+S757,different,homonym,2015 90 m riverboat vs 1976 272 m ship IMO 7390480 both called American Heritage.
+S758,same,,"Cosmic and Lovecraftian horror share alias eldritch horror, subreddit, jawiki Cosmic horror page."
+S759,same,,"Same IMDb nm2419680, TMDB 120903, birth date 1982-05-25."
+S760,same,,Russian Жоливе disambiguation corresponds to Jolivet disambiguation page.
+S761,same,,"Kirsten Schorning, statistics researcher Dortmund born 1987; Bochum PhD 2016 under Dette fits."
+S762,different,homonym,"Different parents, spouses (Zenowicz vs Korecki), death years 1620 vs 1626; Roglo oc=2 vs oc=1."
+S763,same,,"Simon Ho, male, University of Sydney in both; consistent."
+S764,same,,"Honduras at 2026 Summer Youth Olympics, German and English pages."
+S765,different,class,Plasmid DNA concept vs Elsevier journal Plasmid.
+S766,different,class,2009 CISIS scholarly article vs 2026 LCK esports season.
+S767,same,,Category 1995 British films is alias of 1995 films of the United Kingdom.
+S768,same,,"Both template categories for 1952 Olympics; Swedish category sparse, nothing indicating distinct scope."
+S769,same,,"Salarinae/Salariinae spelling variants, both blenny subfamily under Blenniidae; enwiki Salariinae."
+S770,same,,"Krvavé sonety, Slovak poem cycle by Hviezdoslav; wikisource and enwiki same work."
+S771,same,,"Both Adlabad/Adl-abad villages in Garmsar area, Semnan, Iran; coordinates 35.17,52.53 vs 35.18,52.54."
+S772,same,,"Identical birth/death dates and places (Ildehausen 1888-10-23, Göttingen 1966-10-08)."
+S773,same,,"Same Belarus heritage code 213В000763, same village, both burial mounds."
+S774,same,,Both 2026 Rwanda Challenger tennis edition; record 2 carries enwiki '2026 Rwanda Challenger'; nothing indicates the second edition.
+S775,different,homonym,"Father's grandfather (either line) is broader than father's father's father; distinct kinship concepts, record 2 subclass-level narrower."
+S776,same,,Same label Kotegawa; sparse dewiki page consistent with Japanese family name item.
+S777,same,,"St. Jakobi Braunschweig: same image, coordinates and location; church building vs parish church."
+S778,same,,Russian and English categories both for Hungarian-language novels.
+S779,same,,"Chengguan town of Yingshang County is Shencheng Town, the county seat."
+S780,different,class,Legal concept (voluntary jurisdiction) vs German Wikimedia disambiguation page.
+S781,same,,"Same CNKI ID QHDZ200803009, title, authors, journal and issue."
+S782,same,,"Same Statistics Indonesia area code 1203110112, kelurahan in Sipirok."
+S783,same,,Both disambiguation pages for Capitolo/Chapter; record 2 already lists Capitolo labels and itwiki Capitolo.
+S784,same,,"Same GeoNames ID 666235, Ștefănești village in Argeș."
+S785,different,homonym,Swedish Brummer noble families (ennobled 1772/1855) vs Livonian House of Brümmer; different countries and arms.
+S786,same,,"Acacia cineraria is a homotypic synonym of Prosopis cineraria (basionym Mimosa cineraria); same species, separate name records."
+S787,same,,"Filmportal credits are French Straub-Huillet sound work, matching French audio engineer; birth-year mismatch likely error."
+S788,different,homonym,1917 English edition vs Japanese wikisource translation 人間の漂流; distinct editions of the same work.
+S789,same,,"Selščica is an alternative name of the Selška Sora river in Slovenia; both rivers, consistent."
+S790,different,class,Polish family name item vs Russian disambiguation page Мрочковский.
+S791,same,,"Estonian kohvikoor means coffee cream, matching coffee cream/half-and-half item."
+S792,same,,"Same name Yocto Project, open-source project in both."
+S793,same,,"Same PubMed ID 22231880, journal, volume, pages."
+S794,same,,Same VIAF cluster 19630225 and birth year 1788.
+S795,cannot tell,,"Both fortresses at Anık/Anıx village, Qusar, but separate heritage IDs 1425 and 303 may be distinct listings."
+S796,same,,Same VIAF cluster 107591594 and birth year 1949.
+S797,same,,"Both categories for births in Clarksburg, West Virginia."
+S798,same,,Czech authority term školní brašny means school bags.
+S799,same,,Same name 陳則清; politician writing Classical Chinese fits Ming jinshi official; nothing points to two people.
+S800,same,,"Same PubMed ID 17120646, title, authors, pages."
+S801,same,,Romanian and English categories both for Soviet art.
+S802,same,,English and Chinese disambiguation pages for Hongfu Temple/洪福寺.
+S803,same,,Same ORCID 0000-0002-3144-4507.
+S804,partial conflation,class,"General bachelor tax concept vs Berlin Jungfernsteuer, a specific historical tax; record 2 also mixes general fi page."
+S805,same,,Indonesian and English North America stub templates.
+S806,different,class,Record 1 is a class of Wikidata properties; record 2 is the concept of a person identifier itself.
+S807,same,,Fiji Hindi 'Bursa Praant' means Bursa Province; sparse but consistent.
+S808,same,,"Same Mongol official, born 1858, died 1931, courtesy name Jifu, art name Suan, posthumous name Wenzhong."
+S809,same,,Both are Wiktionary categories of Bulgarian inflection/agreement templates.
+S810,different,class,"Angolan watercourse versus ptwiki 'Mendo' labelled 'D. Mendo', a person's name (Dom Mendo)."
+S811,same,,"Same name, born Madrid 1989, male; author and film director/screenwriter are compatible."
+S812,same,,Bashkir/Tatar 'Bikän' carries the Russian label Bitkino and cewiki Bitkino; consistent with the Artinsky District hamlet.
+S813,same,,"Same name 王注, Ming jinshi official versus politician record writing Classical Chinese; nothing indicates two people."
+S814,same,,Both share GeoNames ID 1566754 and near-identical coordinates for Tân Uyên.
+S815,partial conflation,homonym,Record 1 mixes the generic 'Chambers of commerce' label and Commons category with German-IHK sitelinks matching record 2.
+S816,same,,Russian 'Комики по векам' translates 'Comedians by century'.
+S817,same,,"Same subspecies name, with the subgenus Xestia added in record 2."
+S818,same,,Leiwuqi Xian (类乌齐县) is the Chinese name of Riwoche County; nearby coordinates.
+S819,same,,Same Google KG ID; kowiki '이영훈 (목회자)' means pastor Lee Young-hoon; 'civil servant' looks erroneous.
+S820,same,,Antanetibe Anativolo is in Anjozorobe; record 2 is Antanetibe (Anjozorobe).
+S821,same,,Galician Wikisource Categoría:1963 is the year-1963 category.
+S822,same,,Kategorie:Flügelhornist is already the dewiki sitelink of the flugelhorn players category.
+S823,same,,"Hebrew דין is the transliteration of Dean; both are disambiguation pages, nothing decisive against."
+S824,same,,Minor Austrian summit named 'First; Tenn'; record 2 is the GeoNames mountain Tenn in Austria.
+S825,different,homonym,"Two distinct Xanthosoma species with different IPNI, Tropicos and GBIF IDs."
+S826,same,,"Same name, archbishop, identical birth and death dates 1871-06-24 / 1952-11-18."
+S827,same,,Both are 'Isa' disambiguation pages.
+S828,same,,"Identical topic, series, predecessor and contest: Georgia at Eurovision 2025."
+S829,same,,"Identical DOI, title, authors and pages."
+S830,same,,"ruwiki 'Шамбрен, Жак де' matches Jacques (Pineton) de Chambrun; sparse but consistent."
+S831,same,,Same official website healthtech.dtu.dk; DTU Health Tech is the Department of Health Technology.
+S832,same,,Deutsche Biographie gives only birth 1947; Vatican/BnF/LoC records suit a historian; nothing proves two people.
+S833,same,,"Identical DOI, ISBNs, author and title."
+S834,same,,Same Tang poem title in traditional versus simplified characters; Bai Juyi qijue in Quan Tangshi.
+S835,partial conflation,class,"Railway station versus heritage monument 'former Airīte railway station' building, though both share heritage ID 8889."
+S836,same,,Both are disambiguation pages for the name Li Hua / 李華.
+S837,different,class,A plant species versus an unlabelled record described as a researcher.
+S838,same,,Same CAS number 34339-80-5; fluorodeoxysorbitol is 2-deoxy-2-fluoro-D-glucitol.
+S839,same,,Same LEI and OpenCorporates ID; both describe the Škoda Auto company.
+S840,same,,Same name and identical coordinates; the commune differs only at the Meximieux/Pérouges border.
+S841,same,,"Swedish male Bengt Bergman, archaeologist with Literature Bank author ID; sparse 'author' record consistent, nothing indicates a second person."
+S842,different,homonym,Sara Jacoba Clifford married Jean Deutz van Assendelft; Sara Deutz van Assendelft is his daughter by another mother. Distinct Peerage IDs.
+S843,same,,Crimean Tatar category for Saq rayonı is the Saky Raion category.
+S844,different,class,Spider species Raveniola chengbuensis vs Japanese translator Risako Uchida.
+S845,same,,Identical coordinates in Queensland; Lambs Head is an alternate name for Kahlpahlim Rock peak.
+S846,same,,Female given name Armilla; huwiki article on Armilla consistent with Hungarian given-name articles.
+S847,same,,"Both male given name Kandido, Latin script."
+S848,same,,Finnish category Türi matches Türi parish category (dewiki also titled simply Türi).
+S849,same,,"Yue Hesheng aliases include 樂和聲/乐和声; both Ming, ancestral home Jiaxing County."
+S850,different,homonym,"Two wayside crosses near Kramolín: one 'among trees', separate photos and Commons category; nearby but distinct objects."
+S851,same,,"Falesi/Faless Moyo, female Malawian MP; middle-name variance but same rare name and role."
+S852,same,,Finnish Groteski disambiguation corresponds to Grotesque disambiguation pages.
+S853,same,,Identical category Bhutan–Kuwait relations; urwiki label appears in both.
+S854,same,,"Same commune Tân Thạnh Tây, identical coordinates, Củ Chi, Ho Chi Minh City."
+S855,different,homonym,Category of military campaigns involving China vs category of Chinese army history: different category topics.
+S856,same,,"Same birth date 1918-07-14, Lady Hardinge, obstetrics; Sita Acharya listed as alias."
+S857,same,,"Both '5th century in architecture', frwiki label Ve siècle en architecture in both."
+S858,same,,Same catalogue designation TYC 3541-945-1 (KIC 9696936); vandal label aside.
+S859,same,,"Same Logainm ID 28856; Graigue near Carlow town, historic county Carlow vs modern Laois."
+S860,same,,"Identical CAS, InChI, PubChem, ChEBI identifiers for rutherfordium; element vs chemical-entity typing only."
+S861,different,homonym,Norwegian ferry-capacity unit (personbilenhet) vs traffic-engineering passenger car equivalent: distinct measures.
+S862,partial conflation,class,Natura 2000 protected site vs volcanic landform record that also carries WDPA protected-area data.
+S863,same,,"Identical birth and death dates 1759-05-23/1821-06-01, banker; duplicate authority entries."
+S864,different,class,"Railway station vs locality/port of Regatta Point, Tasmania."
+S865,same,,"Both two-wheel tractor, same Commons category Two-wheel tractors."
+S866,same,,Bengali/Italian wikisource categories of books published in 1833 match Category:1833 books.
+S867,different,class,"Rohini lunar mansion vs Khorakha, Thai Songkran goddess."
+S868,different,class,School building vs fence at Parkowa 18; shared register number A-1995 but distinct INSPIRE IDs and objects.
+S869,different,homonym,"Communist party committee organ (PRC, USSR, Vietnam) vs US-style campaign-finance political party committee."
+S870,same,,"Distrito de Boquerón, Chiriquí, Panama; alias matches, coordinates close."
+S871,same,,"Same village, postal code, coordinates and population 4554."
+S872,different,homonym,"Jan De Pauw 1850-1891, copyright expired, vs Belgian visual artist with active DACS copyright representation."
+S873,same,,"Same SIMBAD LEDA 116436 and Gaia ID, near-identical coordinates."
+S874,same,,"Same building Rittergasse 21 Basel, PCP 1726/01726."
+S875,same,,"Swedish male artist born 1985, painter; consistent."
+S876,same,,German and English labels of the same Winter Olympics by year category.
+S877,different,class,Record 1 is the recurring Kinoshita Group Cup competition; record 2 is its 2025 edition.
+S878,different,class,"Psyllium seed husks crude drug (ATC, MeSH) vs Psyllium plant genus taxon (IPNI, Tropicos)."
+S879,same,,"Identical records, same DOI 10.1051/0004-6361/202449385."
+S880,same,,"Record 1 lists cswiki Kategorie:Trenéři SC Beira-Mar, which is record 2's label."
+S881,same,,"Same GeneDB ID, coordinates and chromosome for pseudogene TcCLB.511391.10."
+S882,different,class,Disambiguation page (plwiki Petros) vs male given name Petros.
+S883,different,class,Wikimedia category Maire de Grasse vs the position Mayor of Grasse.
+S884,same,,"Same chapel in Slonim, same heritage code 413Г000506, coordinates and 1745 date."
+S885,same,,Shared VIAF 72322352 and Yale LUX ID; same name and 1940 birth.
+S886,same,,"Same name, male, born 1948; sparse authority record consistent with the British historian."
+S887,different,class,Wikimedia list article of Detective Conan games vs the video game series item.
+S888,same,,"Shared Filmportal ID fd98992f...; same name, male director."
+S889,same,,"Same school name, labels, locality and address."
+S890,different,class,"Fortsberg fort (NRHP) vs Fortsberg mountain (GNIS, LoJ peak) on Saint John."
+S891,different,class,Þorri figure of Norse mythology vs Icelandic male given name Þorri.
+S892,same,,English and Arabic versions of the 2012 events in Egypt by month category.
+S893,same,,"Same star: identical catalog codes, coordinates and SIMBAD ID."
+S894,same,,"Shared Geni profile ID; same John Atholl Bannatyne MacGregor, 3rd Baronet, born 1810."
+S895,same,,"Same Polish geological society journal, same website asgp.pl."
+S896,same,,Shared ISNI and VIAF 2900026; same name and 1531 birth; GND IDs differ (duplicate).
+S897,same,,"Record 2 has alias Category:People from Navarre, record 1's label; same category."
+S898,same,,"Same observatory, MPC code Z80, same coordinates."
+S899,same,,Disambiguation pages for the same phrase (storm in a water glass) in English/Russian and German.
+S900,same,,"Shared GND 139523707; same name, male, born 1981."
+S901,same,,Lojban 'lalxu daplu' means lake island; same category.
+S902,same,,Same 2023 European Championships women's road race.
+S903,same,,Both the cemetery of Aire-sur-la-Lys at identical coordinates.
+S904,same,,"Bürgi and its Russian transliteration Бюрги, both disambiguation pages."
+S905,same,,Same GNIS Feature ID 897355 and coordinates; one river crossing Texas and New Mexico.
+S906,same,,"Same DOI, title, date and journal."
+S907,same,,"Same GeneDB ID, coordinates and chromosome."
+S908,same,,"Both the Apostolic Nunciature to Rwanda, instance of apostolic nunciature, operator Vatican."
+S909,same,,Same Congolese female politician Wivine Moleka (Nsolo/Nsola variants).
+S910,same,,"Same name, military officer, born 1876, died 1969."
+S911,same,,Both categories of women film directors from Poland; Russian label translates the same topic.
+S912,same,,"Both 'Exile', English literary work in Guardians of Ga'Hoole series; Lasky authored it."
+S913,different,class,"Record 1 is Wiktionary lemma category of verbs; record 2 is an Extremaduran Wikipedia category, distinct category kind."
+S914,partial conflation,homonym,Wüstenrot Slovensko brand/group article vs specific insurer Wüstenrot poisťovňa; record 2 already mixes bank and insurer.
+S915,same,,"Identical name, labels, town Tarmigt and street address."
+S916,different,homonym,"Different spellings Ronia vs Ronya; given-name items are spelling-specific, lawiki Ronia unspecified."
+S917,different,class,Hydroelectric dam (structure type) vs hydropower (energy form).
+S918,same,,"Same name, male, Mayor of Saint-Just in both."
+S919,same,,Javanese template 'Southeast Asia' matches the Southeast Asia countries template topic.
+S920,same,,Both categories of islands in Central Sulawesi (Indonesian/Swedish).
+S921,same,,Record 2 carries Arabic label عمر زعيتر identical to record 1; Zaiter/Azaitar transliterations.
+S922,same,,Identical label 'Deaths in June 2019'; record 1 sparse but consistent.
+S923,different,class,Ukrainian 2026 comedy film vs a village in China; nothing shared.
+S924,same,,Both categories of 1991 Philippine films (pl/fr/it vs en/ur).
+S925,same,,Same World Spider Catalog LSID and original combination Aranea latens; Dictyna/Brigittea are generic recombinations.
+S926,same,,Identical ORCID 0000-0003-2550-4048 in both records.
+S927,partial conflation,class,Heritage building at Vyatskaya 47 vs the Svoboda cosmetics company housed there; building vs organisation.
+S928,different,homonym,Helen Hammond vs Comfort (Hammond) Worthington: different given names and different children.
+S929,same,,Armenian Մարմնամարզություն means gymnastics; sparse but consistent.
+S930,same,,"Identical DOI, volume, issue, date and journal."
+S931,same,,"Identical title, authors, pages, volume and Internet Archive ID."
+S932,same,,Record 1 label 쥔 matches native label of Korean given-name element Jwin.
+S933,different,homonym,Butterflies vs Lepidoptera described in 21st century: distinct category scopes with separate preceding categories.
+S934,different,homonym,"Women's firsts (any domain) vs first women in a profession: distinct, narrower category scope."
+S935,same,,"Both the family name Iravani, Latin script; variant İrəvani listed in both."
+S936,same,,"Nimitz Hill, US hill; sparse records consistent, nothing indicates two features."
+S937,same,,"Vietnamese 'Zakrzyce, West Pomeranian' matches the West Pomeranian village Zakrzyce."
+S938,same,,"Both kecamatan Masamba, Indonesia; differing GeoNames entries likely duplicates of the same North Luwu district."
+S939,different,class,"Mouse Itchy protein (UniProt Q8C863) vs human ITCH gene; protein vs gene, different species."
+S940,different,homonym,SIPRI political scientist (GND 1154498824) vs person born 1938 (GND 171968077); record 1 says different from.
+S941,same,,"Edgar Tinel museum in Sinaai, Sint-Niklaas in both; near-identical coordinates."
+S942,partial conflation,homonym,Inn and house at Twardowskiego 25 share register A-761 but distinct INSPIRE IDs; parts of one inn complex.
+S943,same,,"German 'Intrazonal' article and intrazonality concept; same geographic notion, sparse but consistent."
+S944,same,,"Same company: Lehi headquarters, same official website zijainternational.com."
+S945,same,,Dutch identiteitsbewijs means identity document; sparse but consistent.
+S946,same,,"Bryoplaca sinapisperma is the recombination of Caloplaca sinapisperma; same epithet, shared Finnish common name, same lichen species."
+S947,different,homonym,Estonian military leaders (broad) vs commanders of the Estonian armed forces (narrower office-holder category); different category scopes.
+S948,partial conflation,class,Record 1 is the Tashkent Realschule institution (1894); record 2 is the heritage building; record 1 already links the building category.
+S949,different,homonym,Different Unicode characters: U+30DF KATAKANA LETTER MI vs U+FF90 HALFWIDTH KATAKANA LETTER MI.
+S950,different,class,Hebrew disambiguation page vs the male given name Armin.
+S951,different,homonym,"Two distinct Rijksmonument entries (511623 at Lekdijk bij 58, 511624 at Lekdijk 58), both parts of the Fort Honswijk complex."
+S952,different,homonym,Eleusis in Boeotia near Lake Copais vs the Attic deme Eleusis; different ToposText IDs and locations.
+S953,same,,"Both are Marie of Brittany, abbess of Fontevraud; record 2 is sparse but consistent."
+S954,different,class,"Jáhly is hulled proso millet groats, a processed product; record 2 is millet grain in general."
+S955,same,,"Zhu Zi 朱梓, Ming imperial prince (Prince of Tan, eighth son); record 2 is Hongwu Emperor's son. Consistent."
+S956,different,class,Record 1 is a kurgan burial ground (subclass of burial mound and grave field); record 2 is the single burial mound.
+S957,same,,Identical name and birth/death dates 1790-02-01 / 1850-09-25; the SC politician.
+S958,same,,Czech and multilingual Wikimedia categories for Koper.
+S959,same,,"Same rare full name, Turkish footballer; consistent records."
+S960,same,,Identical pseudogene records with the same GeneDB ID and coordinates.
+S961,same,,Same company: OpenCorporates HRB172614 matches German record number 172614 for Lowa Sportschuhe GmbH.
+S962,different,class,Record 1 is the minister position; record 2 is the Yemeni ministry it directs.
+S963,different,class,"Generic sausage vs ian-chhiân, the specific Taiwanese sausage type."
+S964,cannot tell,,"Cross 88201 vs untyped monument by house 67 (88202), ~14 m apart; could be a duplicate or two monuments."
+S965,same,,English and Bengali categories for the thanas of Barisal (District).
+S966,same,,Same Pro Football Reference ID EvanJo20 and birth date 1964-06-13.
+S967,same,,Turkish 'Bi'ri Maune' matches Bir Maona (TDV ID birimaune); the same well.
+S968,same,,Same WoRMS ID 455436; one record gives the name with subgenus.
+S969,different,class,Structural class of triazolopyrimidines vs one specific compound (PubChem 5327131) labelled TRIAZOLOPYRIMIDINE.
+S970,same,,Both are the CC-BY-SA-3.0 files category; same Commons category.
+S971,different,class,General notion of European nationality (subclass of nationality) vs the legal status of EU citizenship.
+S972,same,,"Same dolmen in Toques: same image, Commons category and coordinates."
+S973,same,,"Fiera di Senigallia (Senigallia) is the Fiera della Maddalena, also known as Fiera di Senigallia, held in Senigallia."
+S974,same,,Tamil and English labels of the same 1981 film; same composer and cast.
+S975,same,,"Record 1 already lists frwiki Catégorie:Court métrage de Bugs Bunny, which is record 2's label."
+S976,same,,Nynorsk -itt is the Norwegian form of the inflammation suffix -itis; both are described by the Great Norwegian Encyclopedia.
+S977,same,,Spanish title of Mariátegui's Seven Interpretive Essays; Wikisource text of the same book.
+S978,same,,Same GNIS ID 113883 and coordinates.
+S979,same,,Both are the Parrots in art category.
+S980,same,,"Emily Margaret Nett is an alias in record 1; researcher at Manitoba, consistent with sociologist."
+S981,same,,Both are categories for Asian championships in 1995 (fr/ko vs ru labels).
+S982,same,,"Identical ISBN-13 and DOI, same title, author and publisher."
+S983,different,class,General skiing stadium (subclass of stadium) vs narrower cross-country ski stadium type; broader vs narrower concept.
+S984,same,,Both the cybersecurity incident concept; record 2 carries record 1's Czech label as alias.
+S985,different,homonym,"Maple League (Canadian universities) vs Vaahteraliiga, Finnish American-football league; literal translation homonym."
+S986,different,class,Human (Georgian physician) vs Russian Biographical Dictionary encyclopedia article about him.
+S987,different,homonym,"Adrian House, singer-songwriter from St. John's vs Alexis Normand, Saskatoon film director; unrelated people."
+S988,same,,Both Wiktionary categories for Japanese terms spelled 志 read こころざし.
+S989,same,,Both categories of 18th-century French women artists.
+S990,same,,Both Low German theatre as intangible heritage; dewiki Niederdeutsches Theater matches record 1's label.
+S991,same,,"Same KERIS school ID B100001173, same name and district."
+S992,different,class,Human (1856-1914) vs Iranian national heritage site (his grave site in Dargaz cemetery).
+S993,same,,"Same name, Qing jinshi, Han; separate CBDB IDs likely duplicates, nothing contradicts. CBDB fetch failed."
+S994,partial conflation,homonym,Region Surselva category vs category for predecessor Surselva District; record 2 already carries Region label.
+S995,same,,"Donald Allan McQuarrie, chemist; names, aliases match; Oregon PhD 1962 fits born 1937."
+S996,same,,BPS-500 missile boat class and ruwiki PS-500 patrol ship project are the same design.
+S997,same,,"Urdu label is transliteration of 27217 Mattieharrington, same asteroid number."
+S998,same,,"Same CiTO property cito:includesQuotationFrom, same label."
+S999,same,,Both categories of war/honour cemeteries in the Netherlands.

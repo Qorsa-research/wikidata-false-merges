@@ -1,0 +1,35 @@
+{"sheet_id": "S456", "label": "same", "error_type": "", "notes": "South Mayo River and South Fork Mayo River are name variants; identical coordinates 36.54,-79.99, both US rivers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S457", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 is Icelandic Ingimundur but carries svwiki/frwiki Ingemund pages; record 2 is the distinct Swedish name Ingemund (different Cologne code).", "fetches": 0, "exposure": false}
+{"sheet_id": "S458", "label": "different", "error_type": "class", "notes": "Record 1 is an English edition (ISBN) of Florida's book; record 2 is a literary work with a different Ukrainian title.", "fetches": 0, "exposure": false}
+{"sheet_id": "S459", "label": "same", "error_type": "", "notes": "Same name, American football player, identical birth date 1957-03-15.", "fetches": 0, "exposure": false}
+{"sheet_id": "S460", "label": "different", "error_type": "class", "notes": "Record 1 is built structure for worship; record 2 is significant place/religious site class, distinct concept (record 1 'different from' religious building).", "fetches": 0, "exposure": false}
+{"sheet_id": "S461", "label": "same", "error_type": "", "notes": "A Place For Her has alias La Maison des femmes; Letterboxd slug a-place-for-her matches.", "fetches": 0, "exposure": false}
+{"sheet_id": "S462", "label": "same", "error_type": "", "notes": "Both Wikimedia categories for Güney (Denizli district); enwiki Category:Güney.", "fetches": 0, "exposure": false}
+{"sheet_id": "S463", "label": "same", "error_type": "", "notes": "Mont/Mount Dayman, Papua New Guinea, identical coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S464", "label": "same", "error_type": "", "notes": "Slovene and English categories both mean copyright expires in 2064.", "fetches": 0, "exposure": false}
+{"sheet_id": "S465", "label": "same", "error_type": "", "notes": "Russian transliteration of same name; identical birth and death dates 1647/1718.", "fetches": 0, "exposure": false}
+{"sheet_id": "S466", "label": "same", "error_type": "", "notes": "Same name, birth year 1984, shared VIAF cluster 145147724775064591177.", "fetches": 0, "exposure": false}
+{"sheet_id": "S467", "label": "same", "error_type": "", "notes": "Same Burmese politician Dr. Win Myat Aye; birth dates differ by one day (1954-05-31/06-01).", "fetches": 0, "exposure": false}
+{"sheet_id": "S468", "label": "same", "error_type": "", "notes": "Shared CWGC burial ground ID 46500.", "fetches": 0, "exposure": false}
+{"sheet_id": "S469", "label": "same", "error_type": "", "notes": "Julio Alvarado with identical birth and death dates 1886-02-18 / 1970-09-24.", "fetches": 0, "exposure": false}
+{"sheet_id": "S470", "label": "same", "error_type": "", "notes": "Both the position mayor of Audierne, Finistère; sparse record 2 consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S471", "label": "same", "error_type": "", "notes": "Shared ISNI and VIAF, same name, born 1982.", "fetches": 0, "exposure": false}
+{"sheet_id": "S472", "label": "same", "error_type": "", "notes": "Spanish and Finnish categories both mean rulers of Iceland.", "fetches": 0, "exposure": false}
+{"sheet_id": "S473", "label": "different", "error_type": "homonym", "notes": "Nigerian evangelist Joseph Ayo Babalola versus a label naming Josef Ritter von Xylander; unrelated names.", "fetches": 0, "exposure": false}
+{"sheet_id": "S474", "label": "same", "error_type": "", "notes": "Identical InChIKey, PubChem CID 67504 and ChEBI 59952; CAS differs only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S475", "label": "partial conflation", "error_type": "class", "notes": "Record 1 is Hasidic clothing generally; record 2 is the kneitsch hat yet carries Commons category Hasidic clothing.", "fetches": 0, "exposure": false}
+{"sheet_id": "S476", "label": "different", "error_type": "class", "notes": "Record 1 is a Dictionary of Minor Planet Names entry (article); record 2 is the asteroid itself.", "fetches": 0, "exposure": false}
+{"sheet_id": "S477", "label": "same", "error_type": "", "notes": "Korean 구보타 is Kubota; both disambiguation pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S478", "label": "same", "error_type": "", "notes": "Unlabelled Kazakh river record is sparse but consistent with Ajaguz River.", "fetches": 0, "exposure": false}
+{"sheet_id": "S479", "label": "same", "error_type": "", "notes": "Catalan and Russian categories both mean symphonies of the 1930s.", "fetches": 0, "exposure": false}
+{"sheet_id": "S480", "label": "same", "error_type": "", "notes": "Both categories combine literature and Chechen; ruwiki title means Chechen-language literature.", "fetches": 0, "exposure": false}
+{"sheet_id": "S481", "label": "different", "error_type": "homonym", "notes": "GND 1067759190 is a linguist/university lecturer on East Asian higher education; record 2 is a painter born 1972.", "fetches": 1, "exposure": true}
+{"sheet_id": "S482", "label": "same", "error_type": "", "notes": "Same halt/station: same image, line, coordinates, Commons category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S483", "label": "different", "error_type": "class", "notes": "Distinct GeoNames/GNS IDs and coordinates ~9 km apart: GeoNames populated place versus county-level city division.", "fetches": 0, "exposure": false}
+{"sheet_id": "S484", "label": "same", "error_type": "", "notes": "Both family name Cockburn; record 1 enwiki Cockburn (surname).", "fetches": 0, "exposure": false}
+{"sheet_id": "S485", "label": "partial conflation", "error_type": "homonym", "notes": "Piginda is a deme part of Bargasa; record 1 already carries Piginda alias and trwiki Piginda.", "fetches": 0, "exposure": false}
+{"sheet_id": "S486", "label": "partial conflation", "error_type": "class", "notes": "People-from versus births-in categories; record 1 already mixes, carrying frwiki 'Naissance' and ukwiki natives pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S487", "label": "different", "error_type": "class", "notes": "Human settlement (village) versus cadastral municipality of Serbia with its own cadastral ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S488", "label": "different", "error_type": "homonym", "notes": "Category for organism versus category for individual (famous) organisms; different main topics.", "fetches": 0, "exposure": false}
+{"sheet_id": "S489", "label": "different", "error_type": "class", "notes": "Coup d'état 6 Nov 1918 versus popular assembly 3 Nov 1918; different event types and dates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S490", "label": "different", "error_type": "homonym", "notes": "Different Ratatouille game versions: PS2/Wii/GC/Xbox/PC versus Xbox 360/PS3, distinct MobyGames IDs.", "fetches": 0, "exposure": false}

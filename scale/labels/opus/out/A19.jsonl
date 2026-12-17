@@ -1,0 +1,35 @@
+{"sheet_id": "S631", "label": "same", "error_type": "", "notes": "Same name, male, born 1957; second record is a sparse duplicate GND entry with nothing contradicting the botanist.", "fetches": 0, "exposure": false}
+{"sheet_id": "S632", "label": "different", "error_type": "homonym", "notes": "Two distinct BMJ letters on same page: different titles, authors and PubMed IDs; shared DOI is a page-level DOI.", "fetches": 0, "exposure": false}
+{"sheet_id": "S633", "label": "same", "error_type": "", "notes": "Identical DOI 10.1520/F2973; first record is an empty stub.", "fetches": 0, "exposure": false}
+{"sheet_id": "S634", "label": "same", "error_type": "", "notes": "German category Geographie (Coahuila) equals Category:Geography of Coahuila.", "fetches": 0, "exposure": false}
+{"sheet_id": "S635", "label": "different", "error_type": "homonym", "notes": "Same name but life dates 1804-1838 versus 1771-1842; distinct VIAF clusters.", "fetches": 0, "exposure": false}
+{"sheet_id": "S636", "label": "same", "error_type": "", "notes": "Same Latin literary work, identical FAMA work ID 268545.", "fetches": 0, "exposure": false}
+{"sheet_id": "S637", "label": "same", "error_type": "", "notes": "Hebrew label Bank P.K.O. is Bank Pekao, a bank; nothing points to another entity.", "fetches": 0, "exposure": false}
+{"sheet_id": "S638", "label": "different", "error_type": "homonym", "notes": "Companion Redon paintings: inventory RF 1988 30 vs 31, different Orsay IDs and dimensions.", "fetches": 0, "exposure": false}
+{"sheet_id": "S639", "label": "same", "error_type": "", "notes": "Turkish category label is listed as trwiki sitelink of the English category record.", "fetches": 0, "exposure": false}
+{"sheet_id": "S640", "label": "different", "error_type": "homonym", "notes": "Vera Hale Pratt, female art collector b.1889, vs James Davidson Pratt, male chemist b.1891; only a shared stray GND.", "fetches": 0, "exposure": false}
+{"sheet_id": "S641", "label": "different", "error_type": "class", "notes": "Swedish island Norra Horta versus Germanic deity Herta.", "fetches": 0, "exposure": false}
+{"sheet_id": "S642", "label": "different", "error_type": "class", "notes": "Apostolic Nuncio (office/holder article) versus the nunciature building/diplomatic mission in Kinshasa.", "fetches": 0, "exposure": false}
+{"sheet_id": "S643", "label": "different", "error_type": "class", "notes": "Hexane isomer group versus C6H14 Wikimedia disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S644", "label": "same", "error_type": "", "notes": "Both the church at Tintern, County Wexford; first record adds graveyard but describes the same ruin.", "fetches": 0, "exposure": false}
+{"sheet_id": "S645", "label": "same", "error_type": "", "notes": "Drakvinter is the Swedish title of Weis and Hickman's Dragons of Winter Night.", "fetches": 0, "exposure": false}
+{"sheet_id": "S646", "label": "same", "error_type": "", "notes": "Identical chapter: same DOI, ISBN, pages and authors.", "fetches": 0, "exposure": false}
+{"sheet_id": "S647", "label": "same", "error_type": "", "notes": "Same phone model Sony Ericsson W302; second is a jvwiki stub.", "fetches": 0, "exposure": false}
+{"sheet_id": "S648", "label": "same", "error_type": "", "notes": "Identical chapter by Talal Asad: same DOI, ISBN and pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S649", "label": "same", "error_type": "", "notes": "Arabic label is the 1988 African Cup of Champions Clubs Final.", "fetches": 0, "exposure": false}
+{"sheet_id": "S650", "label": "same", "error_type": "", "notes": "Both categories of births in Kalgoorlie.", "fetches": 0, "exposure": false}
+{"sheet_id": "S651", "label": "same", "error_type": "", "notes": "Kazakh At-Tanzih is the Islamic concept tanzih.", "fetches": 0, "exposure": false}
+{"sheet_id": "S652", "label": "same", "error_type": "", "notes": "Same dates 1821-1880; Jane Rosalind Williams, daughter of the Williamses, married Henry Leigh Hunt, hence Rosalind Hunt.", "fetches": 0, "exposure": false}
+{"sheet_id": "S653", "label": "different", "error_type": "homonym", "notes": "Writer born 1925 versus a Ludwig Schwarz born 1849; different GND records.", "fetches": 0, "exposure": false}
+{"sheet_id": "S654", "label": "same", "error_type": "", "notes": "Both the Wikimedia list of Mongolian flags (enwiki List of Mongolian flags).", "fetches": 0, "exposure": false}
+{"sheet_id": "S655", "label": "same", "error_type": "", "notes": "Same rare name Jose-Luis Lisani, researcher; genealogy record consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S656", "label": "same", "error_type": "", "notes": "Chinese category American space shuttles matches Space Shuttle orbiters category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S657", "label": "same", "error_type": "", "notes": "Tagalog Submarino is the submarine article.", "fetches": 0, "exposure": false}
+{"sheet_id": "S658", "label": "same", "error_type": "", "notes": "Same book: identical DOI, ISBN, title and author.", "fetches": 0, "exposure": false}
+{"sheet_id": "S659", "label": "different", "error_type": "class", "notes": "Disambiguation page versus family name item; record 2 even states different from Zafirov.", "fetches": 0, "exposure": false}
+{"sheet_id": "S660", "label": "same", "error_type": "", "notes": "Urdu label is asteroid (23694) 1997 KZ3.", "fetches": 0, "exposure": false}
+{"sheet_id": "S661", "label": "partial conflation", "error_type": "class", "notes": "Same mountain (GeoNames 6050305), but record 2 also links enwiki Last Mountain provincial electoral district.", "fetches": 0, "exposure": false}
+{"sheet_id": "S662", "label": "same", "error_type": "", "notes": "Sparse ORCID researcher Jonathan P Shepherd consistent with Cardiff surgeon-researcher; ORCID fetch gave nothing.", "fetches": 1, "exposure": false}
+{"sheet_id": "S663", "label": "different", "error_type": "class", "notes": "Fictional duo versus Wikimedia set index page Batman and Robin.", "fetches": 0, "exposure": false}
+{"sheet_id": "S664", "label": "same", "error_type": "", "notes": "Same Polish poet-critic: identical ISNI, VIAF, GND, born 1985.", "fetches": 0, "exposure": false}
+{"sheet_id": "S665", "label": "same", "error_type": "", "notes": "Same Dutch male given name Jan-Kees.", "fetches": 0, "exposure": false}

@@ -1,0 +1,261 @@
+{
+ "kappa": 0.877,
+ "pairs_scored": 1962,
+ "missing_share": 0.019,
+ "exposure_share": 0.007,
+ "cases_decided": 958,
+ "share": 0.606,
+ "share_ci": [
+  0.575,
+  0.637
+ ],
+ "strict_share": 0.476,
+ "strict_ci": [
+  0.445,
+  0.508
+ ],
+ "arms": {
+  "a": {
+   "threshold": 0.5,
+   "recall": 0.373,
+   "recall_ci": [
+    0.335,
+    0.414
+   ],
+   "flag_rate": 0.154,
+   "flag_ci": [
+    0.132,
+    0.179
+   ],
+   "n_false": 581,
+   "n_same": 928
+  },
+  "a2": {
+   "threshold": 0.5,
+   "recall": 0.265,
+   "recall_ci": [
+    0.231,
+    0.302
+   ],
+   "flag_rate": 0.034,
+   "flag_ci": [
+    0.025,
+    0.048
+   ],
+   "n_false": 581,
+   "n_same": 928
+  },
+  "b": {
+   "threshold": 0.688860913161171,
+   "recall": 0.108,
+   "recall_ci": [
+    0.086,
+    0.136
+   ],
+   "flag_rate": 0.05,
+   "flag_ci": [
+    0.037,
+    0.065
+   ],
+   "n_false": 581,
+   "n_same": 928
+  },
+  "c1": {
+   "threshold": 100.0,
+   "recall": 0.229,
+   "recall_ci": [
+    0.197,
+    0.265
+   ],
+   "flag_rate": 0.026,
+   "flag_ci": [
+    0.017,
+    0.038
+   ],
+   "n_false": 581,
+   "n_same": 928
+  },
+  "cf": {
+   "threshold": 92.309,
+   "recall": 0.652,
+   "recall_ci": [
+    0.613,
+    0.69
+   ],
+   "flag_rate": 0.05,
+   "flag_ci": [
+    0.037,
+    0.065
+   ],
+   "n_false": 581,
+   "n_same": 928
+  }
+ },
+ "curves": {
+  "b": {
+   "0.01": {
+    "threshold": 0.8629372582585881,
+    "recall": 0.043,
+    "flag_rate": 0.01
+   },
+   "0.02": {
+    "threshold": 0.7873553001456325,
+    "recall": 0.077,
+    "flag_rate": 0.019
+   },
+   "0.05": {
+    "threshold": 0.688860913161171,
+    "recall": 0.108,
+    "flag_rate": 0.05
+   },
+   "0.1": {
+    "threshold": 0.6173829066947182,
+    "recall": 0.141,
+    "flag_rate": 0.099
+   },
+   "0.15": {
+    "threshold": 0.5560151366864281,
+    "recall": 0.194,
+    "flag_rate": 0.15
+   },
+   "0.2": {
+    "threshold": 0.5151681780535337,
+    "recall": 0.251,
+    "flag_rate": 0.199
+   }
+  },
+  "c1": {
+   "0.01": {
+    "threshold": Infinity,
+    "recall": 0.0,
+    "flag_rate": 0.0
+   },
+   "0.02": {
+    "threshold": Infinity,
+    "recall": 0.0,
+    "flag_rate": 0.0
+   },
+   "0.05": {
+    "threshold": 100.0,
+    "recall": 0.229,
+    "flag_rate": 0.026
+   },
+   "0.1": {
+    "threshold": 100.0,
+    "recall": 0.229,
+    "flag_rate": 0.026
+   },
+   "0.15": {
+    "threshold": 10.0,
+    "recall": 0.83,
+    "flag_rate": 0.13
+   },
+   "0.2": {
+    "threshold": 10.0,
+    "recall": 0.83,
+    "flag_rate": 0.13
+   }
+  },
+  "cf": {
+   "0.01": {
+    "threshold": 99.6012,
+    "recall": 0.448,
+    "flag_rate": 0.01
+   },
+   "0.02": {
+    "threshold": 98.6561,
+    "recall": 0.523,
+    "flag_rate": 0.019
+   },
+   "0.05": {
+    "threshold": 92.309,
+    "recall": 0.652,
+    "flag_rate": 0.05
+   },
+   "0.1": {
+    "threshold": 62.2271,
+    "recall": 0.787,
+    "flag_rate": 0.099
+   },
+   "0.15": {
+    "threshold": 32.4052,
+    "recall": 0.85,
+    "flag_rate": 0.15
+   },
+   "0.2": {
+    "threshold": 18.3252,
+    "recall": 0.883,
+    "flag_rate": 0.199
+   }
+  }
+ },
+ "strict_by_quarter": {
+  "Q1": {
+   "n": 243,
+   "strict_share": 0.473,
+   "ci": [
+    0.411,
+    0.536
+   ]
+  },
+  "Q2": {
+   "n": 252,
+   "strict_share": 0.492,
+   "ci": [
+    0.431,
+    0.553
+   ]
+  },
+  "Q3": {
+   "n": 242,
+   "strict_share": 0.446,
+   "ci": [
+    0.385,
+    0.509
+   ]
+  },
+  "Q4": {
+   "n": 221,
+   "strict_share": 0.493,
+   "ci": [
+    0.428,
+    0.559
+   ]
+  }
+ },
+ "quarter_spread": 0.047,
+ "c1_recall_post_pre": {
+  "post": [
+   0.194,
+   31
+  ],
+  "pre": [
+   0.216,
+   162
+  ]
+ },
+ "contamination_flag": false,
+ "rule_arm_hit": [],
+ "bars": {
+  "1_strict_share_lower_ci_ge_0.30": true,
+  "2_no_llm_arm_at_0.80_recall_le_0.05_flags": true,
+  "3_quarter_spread_le_0.15": true
+ },
+ "arms_not_run": [],
+ "decision": "PROMISE",
+ "double_annotated": 1962,
+ "labels": {
+  "case": {
+   "same": 377,
+   "different": 456,
+   "partial conflation": 125,
+   "cannot tell": 16
+  },
+  "control": {
+   "same": 928,
+   "different": 34,
+   "partial conflation": 16,
+   "cannot tell": 10
+  }
+ }
+}

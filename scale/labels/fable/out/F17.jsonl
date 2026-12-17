@@ -1,0 +1,35 @@
+{"sheet_id": "S561", "label": "same", "error_type": "", "notes": "Identical birth and death dates; married name Schönborn-Wiesentheid matches spouse in record 1.", "fetches": 0, "exposure": false}
+{"sheet_id": "S562", "label": "same", "error_type": "", "notes": "Russian label means Armed Forces of Vietnam; matches the combined armed forces topic of record 1.", "fetches": 0, "exposure": false}
+{"sheet_id": "S563", "label": "same", "error_type": "", "notes": "Both are the position of Ukraine's ambassador to Mexico; nothing distinguishes them.", "fetches": 0, "exposure": false}
+{"sheet_id": "S564", "label": "same", "error_type": "", "notes": "Both the kecamatan Sarolangun in Jambi; shared alias Kecamatan Sarolangun, consistent location.", "fetches": 0, "exposure": false}
+{"sheet_id": "S565", "label": "same", "error_type": "", "notes": "Season categories for the Ancona football club under successive club names; itwiki page is S.S.C. Ancona seasons.", "fetches": 0, "exposure": false}
+{"sheet_id": "S566", "label": "same", "error_type": "", "notes": "Record 1 lists austrotrinidadis as alias and specieswiki page; orthographic variant of one species name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S567", "label": "same", "error_type": "", "notes": "Record 2 aliases Bo Göran Sundholm and B. G. Sundholm match Bo G. Sundholm; logician plausibly Academia Europaea member.", "fetches": 0, "exposure": false}
+{"sheet_id": "S568", "label": "different", "error_type": "class", "notes": "Record 1 is a Wiktionary category for Awad Bing; record 2 is the language itself.", "fetches": 0, "exposure": false}
+{"sheet_id": "S569", "label": "same", "error_type": "", "notes": "Tagalog category title means heads of state; same category topic as record 2.", "fetches": 0, "exposure": false}
+{"sheet_id": "S570", "label": "same", "error_type": "", "notes": "Both Beaver River in Rhode Island; coordinates 0.1 degree apart fit mouth versus source of one river.", "fetches": 0, "exposure": false}
+{"sheet_id": "S571", "label": "partial conflation", "error_type": "homonym", "notes": "Soccerdonna shows two players: García Castañón born 2003 Gustavo A. Madero; García Ramírez born 2004 Guadalajara. Record 1 mixes both.", "fetches": 2, "exposure": false}
+{"sheet_id": "S572", "label": "same", "error_type": "", "notes": "Same VIAF cluster ID, same name, both born 1948.", "fetches": 0, "exposure": false}
+{"sheet_id": "S573", "label": "same", "error_type": "", "notes": "Orthoebolavirus is the renamed genus Ebolavirus; record 1 lists Orthoebolavirus as label and dewiki page, same parent Filoviridae.", "fetches": 0, "exposure": false}
+{"sheet_id": "S574", "label": "cannot tell", "error_type": "", "notes": "Template ATS versus ATA (Antarctica); codes differ and record 1 gives no content to show what ATS denotes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S575", "label": "same", "error_type": "", "notes": "Same shipyard in Tulcea: shared aliases Aker Tulcea and Vard Tulcea, same 75 hectare area.", "fetches": 0, "exposure": false}
+{"sheet_id": "S576", "label": "same", "error_type": "", "notes": "Same ISBN, same university, same year; record 2 only adds the subtitle and a second repository handle.", "fetches": 0, "exposure": false}
+{"sheet_id": "S577", "label": "different", "error_type": "class", "notes": "Record 1 is the neurologist Charles Symonds; record 2 is an obituary article about him.", "fetches": 0, "exposure": false}
+{"sheet_id": "S578", "label": "same", "error_type": "", "notes": "All three titles mean districts in Temanggung Regency; same category in Indonesian, Banyumasan and Javanese.", "fetches": 0, "exposure": false}
+{"sheet_id": "S579", "label": "different", "error_type": "homonym", "notes": "Two editions of one work: 1904 French Flammarion edition versus 1912 English translation by Jepson, Boston.", "fetches": 0, "exposure": false}
+{"sheet_id": "S580", "label": "different", "error_type": "class", "notes": "Record 1 is a disambiguation page; record 2 is one person, Prince Friedrich Wilhelm of Lippe-Biesterfeld (1858-1914).", "fetches": 0, "exposure": false}
+{"sheet_id": "S581", "label": "different", "error_type": "class", "notes": "Record 1 is the family name Ghorbani; record 2 is a disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S582", "label": "same", "error_type": "", "notes": "Both the small hiragana o, code point U+3049 stated in both records.", "fetches": 0, "exposure": false}
+{"sheet_id": "S583", "label": "same", "error_type": "", "notes": "Same official website and name, STAI Al-Hikmah Pariangan Batusangkar; inception years differ only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S584", "label": "same", "error_type": "", "notes": "Records identical in every statement and identifier, including heritage register IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S585", "label": "same", "error_type": "", "notes": "Record 1 is an unlabelled Wikimedia list with no content; nothing conflicts with the Pokémon list, but evidence is minimal.", "fetches": 0, "exposure": false}
+{"sheet_id": "S586", "label": "different", "error_type": "class", "notes": "Record 1 is a disambiguation page; record 2 is the Roman nomen Laelius.", "fetches": 0, "exposure": false}
+{"sheet_id": "S587", "label": "same", "error_type": "", "notes": "Record 1 is the Western Armenian duplicate page for the same name, Grigori Gyardushyan; flagged as duplicated item.", "fetches": 0, "exposure": false}
+{"sheet_id": "S588", "label": "different", "error_type": "homonym", "notes": "Different fathers and eras: son of Hou Kui in Xia dynasty versus son of Yin Jifu in Western Zhou.", "fetches": 0, "exposure": false}
+{"sheet_id": "S589", "label": "different", "error_type": "homonym", "notes": "GND record for Giria is Brazilian Portuguese argot, narrower term under Portuguese; record 2 is slang in general, separate GND ID.", "fetches": 1, "exposure": false}
+{"sheet_id": "S590", "label": "different", "error_type": "class", "notes": "Record 1 is a disambiguation page for Alfons; record 2 is the male given name Alfonso.", "fetches": 0, "exposure": false}
+{"sheet_id": "S591", "label": "same", "error_type": "", "notes": "Both the PGI goose salami of Mortara, Italy; same certification and name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S592", "label": "same", "error_type": "", "notes": "Same title, illustrator W. Heath Robinson, publisher Constable, 1913; Wikisource and Commons pages share the name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S593", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 has another article's label and DOI 10.1038/20034 but record 2's title and PubMed ID; mixes two Nature items.", "fetches": 0, "exposure": false}
+{"sheet_id": "S594", "label": "same", "error_type": "", "notes": "Same GeoNames ID 758996, same name, coordinates agree within 0.01 degree.", "fetches": 0, "exposure": false}
+{"sheet_id": "S595", "label": "same", "error_type": "", "notes": "Both the line of succession to the throne of Oman; Italian title is a direct translation.", "fetches": 0, "exposure": false}

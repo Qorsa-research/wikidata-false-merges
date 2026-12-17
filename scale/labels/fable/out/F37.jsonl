@@ -1,0 +1,35 @@
+{"sheet_id": "S1261", "label": "same", "error_type": "", "notes": "Record 2 is the preprint title of the same Jina Embeddings v3 paper; nothing indicates a distinct work.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1262", "label": "different", "error_type": "class", "notes": "Heritage-listed building versus the college as an institution founded 1921; same coordinates but building vs organisation.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1263", "label": "same", "error_type": "", "notes": "Same Irish name, gawiki page disambiguated by Iorras (Erris), where the townland lies; mountain typing looks like an error.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1264", "label": "same", "error_type": "", "notes": "Identical PubMed ID, journal, volume, issue, pages and authors; two DOIs for one article.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1265", "label": "different", "error_type": "homonym", "notes": "Physics professor born 1939 versus climate economist Jae Edmonds at PNNL; distinct VIAF, LoC and J9U identifiers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1266", "label": "same", "error_type": "", "notes": "Forlaget DAT is the Sami publisher DAT AS; sparse record consistent with the publishing house.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1267", "label": "same", "error_type": "", "notes": "Alberto Borges Peixoto matches Alberto B Peixoto, researcher; sparse record consistent, no conflicting evidence.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1268", "label": "same", "error_type": "", "notes": "Same name, birth year 1943 and identical VIAF cluster 39926779.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1269", "label": "partial conflation", "error_type": "class", "notes": "Record 1 is the company (KRS, REGON); record 2 is the commuter line but also carries operator aliases and operated lines.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1270", "label": "different", "error_type": "homonym", "notes": "Javawafel/vanilla wafer is a different biscuit from the Manner Neapolitan hazelnut wafer; separate identifiers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1271", "label": "same", "error_type": "", "notes": "Korean label is the Korean name of the Pokemon Copperajah; kowiki page for the same species.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1272", "label": "different", "error_type": "class", "notes": "Concept of majlis (council term) versus a Wikimedia disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1273", "label": "same", "error_type": "", "notes": "Both are brine source no. 11 fountain called Grzybek in Ciechocinek, same coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1274", "label": "same", "error_type": "", "notes": "Same author, near-identical title and identical Australian Faunal Directory publication ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1275", "label": "same", "error_type": "", "notes": "Tibetan label transliterates as Bonaire; bowiki page for the island, nothing contradicts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1276", "label": "same", "error_type": "", "notes": "Same Simeulue bird population, treated as subspecies P. cyanurus abbotti or as species P. abbotti.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1277", "label": "different", "error_type": "homonym", "notes": "Nursery school versus elementary school: different UAI codes, SIRET numbers, street numbers and inception dates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1278", "label": "same", "error_type": "", "notes": "Cuniculariae insulae is the Latin name of the Maddalena archipelago; both are its category pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1279", "label": "same", "error_type": "", "notes": "Same church of San Bartolomeo di Musiano in Pianoro, identical Tourer.it ID 6387.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1280", "label": "same", "error_type": "", "notes": "Both the 2019 studio album Hacia adentro by Camila.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1281", "label": "same", "error_type": "", "notes": "Same name, birth year 1656 and identical VIAF cluster.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1282", "label": "different", "error_type": "class", "notes": "Heritage-listed fortification (monument) versus the frazione as an inhabited settlement, though co-located.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1283", "label": "same", "error_type": "", "notes": "Both are disambiguation pages for Karamanlar; cewiki title marked as meanings page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1284", "label": "same", "error_type": "", "notes": "Colonia Insurgentes in San Juan del Rio, Mexico; srwiki title names the same municipality.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1285", "label": "different", "error_type": "homonym", "notes": "German history teacher born 1950 versus mathematician with 1998 Louvain PhD; different fields and identifiers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1286", "label": "different", "error_type": "homonym", "notes": "Current university (2022-, which replaces an earlier one) versus the historical university dissolved in 1969; separate IdRef records.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1287", "label": "same", "error_type": "", "notes": "Fahala in Spain consistent with Rio Fahala in Malaga; sparse record, nothing points to two entities.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1288", "label": "same", "error_type": "", "notes": "Same Freeden monograph: shared ISBN 978-0-19-280281-1, DOI, publisher and date.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1289", "label": "different", "error_type": "homonym", "notes": "Kanji-specific surname 田所 declared part of Tadokoro, versus the Latin-script surname; distinct name items.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1290", "label": "different", "error_type": "class", "notes": "Tennis tournament in Andorra la Vella versus a mountain; different coordinates and identifiers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1291", "label": "different", "error_type": "class", "notes": "Kana letter (sutegana used in Ainu) versus its Unicode code point U+31F0 as an encoded character.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1292", "label": "same", "error_type": "", "notes": "Identical PMC ID 3691557 and identical cited works; record 2 is an unlabelled stub.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1293", "label": "same", "error_type": "", "notes": "Both Golcuk district of Kocaeli Province, near-identical coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1294", "label": "same", "error_type": "", "notes": "All three pages cover the 1982 French Open men's doubles event.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1295", "label": "same", "error_type": "", "notes": "Both writer Amber Smith born 1982; consistent occupation, no conflicting evidence.", "fetches": 0, "exposure": false}

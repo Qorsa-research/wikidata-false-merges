@@ -1,0 +1,35 @@
+{"sheet_id": "S1681", "label": "same", "error_type": "", "notes": "Same name, birth year 1970 and shared GND 128902728.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1682", "label": "different", "error_type": "homonym", "notes": "Distinct stop codes 1395 vs 1396: two platforms of the same named tram stop.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1683", "label": "same", "error_type": "", "notes": "Same Template:R49 across language wikis; Portuguese version of the same template.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1684", "label": "different", "error_type": "homonym", "notes": "Latin-script German family name vs Arabic-script name; script-specific name items, distinct name entities.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1685", "label": "same", "error_type": "", "notes": "Iowa Stars 1969-70 was the CHL team; dewiki CHL article matches enwiki 1969-70 page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1686", "label": "same", "error_type": "", "notes": "Same name Kailakhur; svwiki and cebwiki bot articles for the same GeoNames mountain.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1687", "label": "same", "error_type": "", "notes": "Jakob Heinrich is the German form of Jacob Hendrik; Latin poet Hoeufft fits Teuchos philology register.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1688", "label": "same", "error_type": "", "notes": "Same aircraft L-39ZA 2418 displayed at Namest airport.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1689", "label": "same", "error_type": "", "notes": "Aleksander Antoni (Jan) Ciechanowiecki, male, born 1833 in both; consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1690", "label": "same", "error_type": "", "notes": "Nl and en pages for the 2018 KNSB women's 1000 m event; subclass is a modelling slip.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1691", "label": "different", "error_type": "class", "notes": "Record 1 is the E stereoisomer (InChIKey NSCUHMNN); record 2 the unspecified-stereo compound (UHFFFAOY).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1692", "label": "different", "error_type": "homonym", "notes": "Female politician Tencho Gyatso vs actor Gyurme Tethong; different IMDb IDs; shared LoC ID is an error.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1693", "label": "same", "error_type": "", "notes": "English and Italian categories for 2012 Coleman Vision Tennis Championships.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1694", "label": "cannot tell", "error_type": "", "notes": "Record 1 is empty except an unlabelled P107 (GND main type), which hints at a real entity, not disambiguation.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1695", "label": "different", "error_type": "class", "notes": "Swedish metal band vs Silver Mountain disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1696", "label": "partial conflation", "error_type": "homonym", "notes": "Two different editorials (issue 4 vs 3, different titles); record 2 already carries record 1's PMID and author.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1697", "label": "same", "error_type": "", "notes": "Same genus name Oligoneuron; viwiki article on the goldenrod genus.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1698", "label": "different", "error_type": "homonym", "notes": "Swedish parent company vs Latvian subsidiary Bonava Latvija; different registration numbers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1699", "label": "partial conflation", "error_type": "homonym", "notes": "Prisoner IDs differ: Vardo worker b.13-02-1912 vs Oslo merchant b.24-03-1912 at Grini 1945; record 2 mixes partisan data.", "fetches": 2, "exposure": false}
+{"sheet_id": "S1700", "label": "same", "error_type": "", "notes": "Record 1 is a bare Wikimedia category with no conflicting data; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1701", "label": "same", "error_type": "", "notes": "Same name; sparse researcher record consistent with Romanian immunologist.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1702", "label": "same", "error_type": "", "notes": "Euclosia obtusifrons and Euclosiana obtusifrons are the same species under old and new genus.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1703", "label": "same", "error_type": "", "notes": "He Yong disambiguation pages in en/fr and zh (何勇).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1704", "label": "same", "error_type": "", "notes": "Identical DOI, title, authors, pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1705", "label": "same", "error_type": "", "notes": "Greek and other language versions of Template:Accessdate.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1706", "label": "same", "error_type": "", "notes": "Leptorhynchos elegans recombined as Citipes elegans; record 1 already links Citipes elegans articles.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1707", "label": "different", "error_type": "homonym", "notes": "Philias (philia) category vs Russian category for branches (Филиалы); different topics.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1708", "label": "different", "error_type": "class", "notes": "Category of Timurid viziers vs an individual vizier (human).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1709", "label": "same", "error_type": "", "notes": "Label-only Dokufest record matches the Prizren festival.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1710", "label": "same", "error_type": "", "notes": "Same Infobox geopolitical organisation/organization template in several wikis.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1711", "label": "same", "error_type": "", "notes": "Same GeoNames 2738108 and coordinates, Luso in Mealhada.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1712", "label": "same", "error_type": "", "notes": "Russian Парраль disambiguation corresponds to Parral disambiguation.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1713", "label": "same", "error_type": "", "notes": "Same name, male, born 1849 in both; nothing conflicting.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1714", "label": "same", "error_type": "", "notes": "Same IMDb tt14726670, 2021 Japanese film Ushiku.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1715", "label": "different", "error_type": "homonym", "notes": "Same-named houses at Bolshaya Sovetskaya 16 vs 14, different heritage IDs.", "fetches": 0, "exposure": false}

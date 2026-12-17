@@ -1,0 +1,35 @@
+{"sheet_id": "S1891", "label": "same", "error_type": "", "notes": "Same name, birth/death dates 1811-1887 and shared WikiTree ID Cholmondeley-81.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1892", "label": "same", "error_type": "", "notes": "Same river name (Armenian transliteration) and identical State Water Register code.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1893", "label": "same", "error_type": "", "notes": "Same title, author and DOI; book vs monograph is the same publication.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1894", "label": "different", "error_type": "homonym", "notes": "Only shared IAFD UUID links them; IMDb, AFDB, Pornhub, Kinobox IDs all distinct; Micara not among Alissa's listed aliases. IAFD fetch failed.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1895", "label": "different", "error_type": "class", "notes": "Category of pirates (people) versus category of piracy (activity).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1896", "label": "same", "error_type": "", "notes": "Record 1's Arabic label is Crown script; enwiki article on Crown letters describes the same script.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1897", "label": "different", "error_type": "class", "notes": "Polish medical specialty (field) versus German specialist physician title (Facharzt).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1898", "label": "same", "error_type": "", "notes": "Same name, both a Spanish stream; nothing indicates two watercourses.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1899", "label": "different", "error_type": "homonym", "notes": "Different BALaT object IDs; Berlin Bouts panel has its own BALaT ID, record 1 is another version.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1900", "label": "different", "error_type": "class", "notes": "Specific 2026 edition with ISBN versus the abstract written work.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1901", "label": "same", "error_type": "", "notes": "Same companion Sa'd ibn Khawla, Arabic and Urdu spellings.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1902", "label": "different", "error_type": "homonym", "notes": "Human titin (Q8WZ42) versus mouse titin (A2ASS6): orthologous proteins in different taxa.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1903", "label": "different", "error_type": "homonym", "notes": "Butterflies category is a narrower subset of the Lepidoptera category; distinct categories.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1904", "label": "same", "error_type": "", "notes": "Identical U-DISE and Kerala school codes, postal code and inception.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1905", "label": "different", "error_type": "homonym", "notes": "Different papers: 2024 ASSETS paper by Le versus 2025 preprint by Boyd et al., different DOIs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1906", "label": "same", "error_type": "", "notes": "Same IMDb and TMDB IDs, broadcaster, start date and website.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1907", "label": "different", "error_type": "homonym", "notes": "Two milestones: different inscriptions, catalog codes, roads (A5 vs B4114) and Heritage Gateway IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1908", "label": "different", "error_type": "homonym", "notes": "Tatjana and Tatiana are distinct spelling variants of the given name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1909", "label": "same", "error_type": "", "notes": "Both categories of New Zealand men's national basketball team players.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1910", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 describes a project manager but its IdRef ID is Balázs Nagy 1927-2015 alias Michel Varga.", "fetches": 2, "exposure": false}
+{"sheet_id": "S1911", "label": "same", "error_type": "", "notes": "Same GeoNames ID and coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1912", "label": "different", "error_type": "class", "notes": "Administrative region versus the regional government body governing it.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1913", "label": "different", "error_type": "class", "notes": "Disambiguation page versus mollusc genus Astarte.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1914", "label": "same", "error_type": "", "notes": "Uzbek 'Narx shakllanishi' (price formation) is the pricing concept; nothing indicates otherwise.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1915", "label": "same", "error_type": "", "notes": "Same name, male basketball player; sparse but consistent, nothing points to two people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1916", "label": "same", "error_type": "", "notes": "Record 1 label equals record 2's zhwiki page: Jolin Tsai bibliography.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1917", "label": "different", "error_type": "class", "notes": "Automobile manufacturer (1901-1903) versus engineer Henry Bauchet (person).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1918", "label": "same", "error_type": "", "notes": "Same DOI and ISBN 978-0-8223-9614-7, same title and year.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1919", "label": "different", "error_type": "homonym", "notes": "Subsidiary organization is broader concept than subsidiary company; distinct classes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1920", "label": "different", "error_type": "homonym", "notes": "Two Teggiano churches with distinct Wiki Loves Monuments IDs (…21 vs …27); church vs sanctuary.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1921", "label": "same", "error_type": "", "notes": "Same church name, village, coordinates and diocese.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1922", "label": "same", "error_type": "", "notes": "Both the Russian 'Honorary polar explorer' award/title; badge and award describe one distinction.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1923", "label": "partial conflation", "error_type": "class", "notes": "Anime series versus episode list article; record 1 already carries the list article sitelink.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1924", "label": "different", "error_type": "homonym", "notes": "Disambiguation pages for different strings: Arabic 'turab' (soil) versus 'Dust'.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1925", "label": "same", "error_type": "", "notes": "Finnish category of aids for visually impaired equals Blindness equipment category.", "fetches": 0, "exposure": false}

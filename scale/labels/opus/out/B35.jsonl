@@ -1,0 +1,35 @@
+{"sheet_id": "S848", "label": "same", "error_type": "", "notes": "Both Wikimedia categories for Türi; dewiki 'Kategorie:Türi' on record 2 shows short name used for the parish category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S289", "label": "same", "error_type": "", "notes": "Both categories for Beni Suef (Bani Suwayf) Governorate; svwiki name is a transliteration variant.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1355", "label": "different", "error_type": "class", "notes": "Duplicate item of the country Spain versus an Indonesian disambiguation page 'Spania'.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1821", "label": "same", "error_type": "", "notes": "Same Wikimedia module name Module:Fallback on different wikis; both instance of Wikimedia module.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1257", "label": "different", "error_type": "class", "notes": "Disambiguation page for Ivan Melnychenko versus a specific Ukrainian footballer born 2003.", "fetches": 0, "exposure": false}
+{"sheet_id": "S458", "label": "different", "error_type": "class", "notes": "Ukrainian-translated literary work versus the 2017 English edition (ISBN) of Florida's book: work vs edition.", "fetches": 0, "exposure": false}
+{"sheet_id": "S395", "label": "same", "error_type": "", "notes": "Tai Ling / Ling Tai: Chinese actress, name order inverted; no conflicting facts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S844", "label": "different", "error_type": "class", "notes": "Japanese translator Risako Uchida versus spider species Raveniola chengbuensis.", "fetches": 0, "exposure": false}
+{"sheet_id": "S479", "label": "same", "error_type": "", "notes": "Russian and Catalan categories both for symphonies of the 1930s.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1432", "label": "same", "error_type": "", "notes": "Kanachikkanahalli in Malur taluk, Karnataka; vi label 'Kanachikkanahalli, Malur' matches.", "fetches": 0, "exposure": false}
+{"sheet_id": "S725", "label": "same", "error_type": "", "notes": "Identical labels, aliases and street address in Tabriquet, Salé.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1590", "label": "same", "error_type": "", "notes": "Smerinthulus olivacea and Degmaptera olivacea share the same specimen image; combination synonyms of one moth species.", "fetches": 0, "exposure": false}
+{"sheet_id": "S027", "label": "different", "error_type": "class", "notes": "EU Monitoring Mission in Georgia (organisation) versus enwiki disambiguation page of same name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S343", "label": "same", "error_type": "", "notes": "Same ISNI 0000000082999954 and birth year 1953.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1728", "label": "partial conflation", "error_type": "homonym", "notes": "Civil engineer Christopher K.Y. Leung (b.1962) mixed with ophthalmologist Christopher K.S. Leung; shared ORCID and Kai-Shun aliases cross-contaminate.", "fetches": 0, "exposure": false}
+{"sheet_id": "S454", "label": "same", "error_type": "", "notes": "Same DOI 10.2307/972120, title, pages and author.", "fetches": 0, "exposure": false}
+{"sheet_id": "S321", "label": "same", "error_type": "", "notes": "Same birth date 1951-02-14 and shared GND IDs 1053186428, 1136041745; Frueh likely married name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S053", "label": "same", "error_type": "", "notes": "Same GTAA ID 99516; Tonny is a recorded alias of Tonnie Foletta.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1314", "label": "same", "error_type": "", "notes": "Same doctoral advisor Henry de Lumley; Anna Échassoux listed as alias of Annie Échassoux.", "fetches": 0, "exposure": false}
+{"sheet_id": "S835", "label": "same", "error_type": "", "notes": "Same Latvian cultural heritage register ID 8889 for Airīte station.", "fetches": 0, "exposure": false}
+{"sheet_id": "S957", "label": "same", "error_type": "", "notes": "Identical birth and death dates 1790-02-01 / 1850-09-25.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1560", "label": "different", "error_type": "homonym", "notes": "Renaissance Ferrara Concerto delle donne versus modern Baroque group Concerto delle Dame di Ferrara; distinct ISNI, LoC, GND.", "fetches": 0, "exposure": false}
+{"sheet_id": "S317", "label": "different", "error_type": "class", "notes": "Yemeni officer Thabit Jawas (person) versus the 2022 assassination event.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1164", "label": "same", "error_type": "", "notes": "Same name, identical birth and death dates, screenwriter.", "fetches": 0, "exposure": false}
+{"sheet_id": "S384", "label": "same", "error_type": "", "notes": "José de Sousa Azevedo Pizarro e Araújo, identical dates 1753-10-12 / 1830-05-14.", "fetches": 0, "exposure": false}
+{"sheet_id": "S209", "label": "different", "error_type": "class", "notes": "Disambiguation page Zapad versus the Zapad military exercise series.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1150", "label": "same", "error_type": "", "notes": "Same ISNI 0000000139162419 and name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S736", "label": "cannot tell", "error_type": "", "notes": "Apeme vs Mapeme, both Congolese villages with no location detail; could be variant spelling or two villages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S360", "label": "same", "error_type": "", "notes": "Dutch silversmith Kooiman; floruit 1878 falls within Jacob Kooiman's 1875-1899 work period.", "fetches": 0, "exposure": false}
+{"sheet_id": "S659", "label": "different", "error_type": "class", "notes": "Family name item Zafirov versus a Wikimedia disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S955", "label": "same", "error_type": "", "notes": "Zhu Zi 朱梓, Ming imperial prince (Prince of Tan, eighth son of Hongwu); consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S648", "label": "same", "error_type": "", "notes": "Same DOI 10.1525/9780520946286-009, title, pages, author.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1143", "label": "same", "error_type": "", "notes": "Same DOI (case only differs), title, journal, pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S799", "label": "same", "error_type": "", "notes": "Same name 陳則清, Ming-era official; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S399", "label": "partial conflation", "error_type": "class", "notes": "Heritage manor ensemble (inception 1701, several addresses) versus the palace building (1789); overlapping but not identical.", "fetches": 0, "exposure": false}

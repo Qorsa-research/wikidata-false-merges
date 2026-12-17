@@ -1,0 +1,35 @@
+{"sheet_id": "S1416", "label": "same", "error_type": "", "notes": "Slovak title is a direct translation of the Czechoslovak TV sports show Branky, body, vteřiny; nothing suggests a separate programme.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1910", "label": "different", "error_type": "homonym", "notes": "Trotskyist revolutionary (1927-2015) vs a living project manager and global-education lecturer; they share only the name Balázs Nagy.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1006", "label": "partial conflation", "error_type": "homonym", "notes": "Russian given name Иннокентий vs English Innocent (name); record_2 itself mixes the English and Ukrainian forms of the name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1404", "label": "cannot tell", "error_type": "", "notes": "GND for Gertrud Low gives a US translator for the Emergency Rescue Committee in 1941; no tie to the Viennese collector Löw-Felsöványi.", "fetches": 1, "exposure": false}
+{"sheet_id": "S742", "label": "same", "error_type": "", "notes": "Same name; record_2 is a bare label with nothing that conflicts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S242", "label": "same", "error_type": "", "notes": "Identical records with the same DOI.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1076", "label": "different", "error_type": "class", "notes": "Bight in Lake Wakatipu vs a Queenstown suburb; distinct NZ Gazetteer IDs (5647 vs 56154).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1685", "label": "same", "error_type": "", "notes": "The 1969-70 Iowa Stars played in the Central Hockey League, matching the dewiki title Iowa Stars (CHL).", "fetches": 0, "exposure": false}
+{"sheet_id": "S447", "label": "different", "error_type": "homonym", "notes": "Generic EU/German credit institution concept vs a Russia-specific legal entity type defined by the Central Bank of Russia.", "fetches": 0, "exposure": false}
+{"sheet_id": "S924", "label": "same", "error_type": "", "notes": "Both are the Wikimedia category for 1991 Philippine films, in different language wikis.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1667", "label": "partial conflation", "error_type": "homonym", "notes": "Record_1 Renew Europe replaces ALDE; record_2 has the ALDE label but the Renew Europe enwiki page, mixing predecessor and successor groups.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1206", "label": "same", "error_type": "", "notes": "Same 1892-1955 dates, and record_1 already lists GND 1053094442; Gotthelf Ekkehardt is likely a pseudonym of K. A. Gross.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1457", "label": "same", "error_type": "", "notes": "Russian record Ба gives 巴 as an alias; both are the Chinese surname Ba (巴), and both are marked different from Ba.", "fetches": 0, "exposure": false}
+{"sheet_id": "S673", "label": "same", "error_type": "", "notes": "Same Geni profile ID and the same 1635-1682 dates; married to Gustav von Mengden.", "fetches": 0, "exposure": false}
+{"sheet_id": "S724", "label": "partial conflation", "error_type": "homonym", "notes": "Manosphere influencer profession vs rizzfluencer (dating-charisma influencer) with Manfluencer as an alias; the concepts overlap only partly.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1733", "label": "same", "error_type": "", "notes": "Same journal title, country and subject; the records complement each other's identifiers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1099", "label": "same", "error_type": "", "notes": "Same village Bawan, Ampek Nagari, Agam, with identical wiki titles across languages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S713", "label": "same", "error_type": "", "notes": "Same GeoNames ID 754333 and the same coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S959", "label": "same", "error_type": "", "notes": "Same full name, nationality and occupation; IDs from different football databases.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1823", "label": "different", "error_type": "homonym", "notes": "Different InChIKeys and PubChem CIDs: stereo-defined sennoside (JLDSCGAUSA, 656822) vs unspecified-stereo sennosides (UHFFFAOYSA, 5199).", "fetches": 0, "exposure": false}
+{"sheet_id": "S800", "label": "same", "error_type": "", "notes": "Same title, PubMed ID 17120646, volume, issue and pages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1280", "label": "same", "error_type": "", "notes": "Same 2019 studio album Hacia adentro by Camila.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1597", "label": "different", "error_type": "homonym", "notes": "Memorie and Atti are distinct serials of the same academy; the shared IPNI ID looks mis-assigned.", "fetches": 0, "exposure": false}
+{"sheet_id": "S711", "label": "same", "error_type": "", "notes": "Same category, Islands of Central Sulawesi (Sulawesi Tengah), in different languages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S235", "label": "same", "error_type": "", "notes": "Same island name in Päijänne, coordinates 61.39/25.35 vs 25.36; Padasjoki lies in Päijät-Häme.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1837", "label": "same", "error_type": "", "notes": "Same company name, Mumbai headquarters and website reincarn.in.", "fetches": 0, "exposure": false}
+{"sheet_id": "S889", "label": "same", "error_type": "", "notes": "Identical names, labels and address for one Moroccan middle school.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1680", "label": "different", "error_type": "class", "notes": "Chinese residential community vs a 2026 badminton competition in Panama; unrelated.", "fetches": 0, "exposure": false}
+{"sheet_id": "S307", "label": "same", "error_type": "", "notes": "Record_1 is only a Gujarati 'Wikipedia category' description; consistent with record_2's category, nothing conflicts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1231", "label": "same", "error_type": "", "notes": "Same IMO 9755153, builder Vard Vung Tau and yard number 806: one hull under different names and flags.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1255", "label": "same", "error_type": "", "notes": "Identical coordinates 1.42, 97.23 in North Sumatra/North Nias; the name variants refer to one island.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1009", "label": "same", "error_type": "", "notes": "Alan N. Schechter, biochemistry researcher, in both; the 1925 death date is evidently erroneous.", "fetches": 0, "exposure": false}
+{"sheet_id": "S432", "label": "same", "error_type": "", "notes": "Same place name Vals Platz; sv and ceb geostub pages for one location.", "fetches": 0, "exposure": false}
+{"sheet_id": "S338", "label": "same", "error_type": "", "notes": "Same South Korean actress Seo Seung-ah (서승아), born 1983-12-18.", "fetches": 0, "exposure": false}
+{"sheet_id": "S230", "label": "same", "error_type": "", "notes": "Identical records with the same DOI and PubMed ID.", "fetches": 0, "exposure": false}

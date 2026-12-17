@@ -1,0 +1,122 @@
+{
+ "R101": {
+  "sheet_id": "S1348",
+  "pair": "k0373",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R102": {
+  "sheet_id": "S138",
+  "pair": "c0996",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R103": {
+  "sheet_id": "S1026",
+  "pair": "k0227",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R104": {
+  "sheet_id": "S1299",
+  "pair": "c0742",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R105": {
+  "sheet_id": "S290",
+  "pair": "c0590",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R106": {
+  "sheet_id": "S1950",
+  "pair": "c0494",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R107": {
+  "sheet_id": "S399",
+  "pair": "c0345",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R108": {
+  "sheet_id": "S1884",
+  "pair": "c0587",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R109": {
+  "sheet_id": "S1611",
+  "pair": "c0877",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R110": {
+  "sheet_id": "S891",
+  "pair": "c0977",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R111": {
+  "sheet_id": "S1200",
+  "pair": "c0183",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R112": {
+  "sheet_id": "S1011",
+  "pair": "k0812",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R113": {
+  "sheet_id": "S496",
+  "pair": "k0536",
+  "kind": "control",
+  "silver": "partial conflation"
+ },
+ "R114": {
+  "sheet_id": "S091",
+  "pair": "k0249",
+  "kind": "control",
+  "silver": "same"
+ },
+ "R115": {
+  "sheet_id": "S073",
+  "pair": "c0910",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R116": {
+  "sheet_id": "S1889",
+  "pair": "c0690",
+  "kind": "case",
+  "silver": "same"
+ },
+ "R117": {
+  "sheet_id": "S1192",
+  "pair": "c0386",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R118": {
+  "sheet_id": "S1905",
+  "pair": "c0321",
+  "kind": "case",
+  "silver": "different"
+ },
+ "R119": {
+  "sheet_id": "S1807",
+  "pair": "c0384",
+  "kind": "case",
+  "silver": "partial conflation"
+ },
+ "R120": {
+  "sheet_id": "S1560",
+  "pair": "c0003",
+  "kind": "case",
+  "silver": "different"
+ }
+}

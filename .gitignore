@@ -1,0 +1,9 @@
+__pycache__/
+/private/
+/out/scale/snapshots.json
+/out/scale/cache/
+/out/scale/history/
+*.aux
+*.log
+*.out
+*.synctex.gz

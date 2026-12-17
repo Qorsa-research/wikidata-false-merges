@@ -1,0 +1,35 @@
+{"sheet_id": "S781", "label": "same", "error_type": "", "notes": "Identical title, authors, journal, issue and CNKI article ID QHDZ200803009.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1034", "label": "partial conflation", "error_type": "class", "notes": "Record 1 is the Rijksmonument building (BAG pand) but aliases Marineterrein; record 2 is the Marineterrein neighbourhood.", "fetches": 0, "exposure": false}
+{"sheet_id": "S256", "label": "partial conflation", "error_type": "class", "notes": "Heritage-listed former Central Library building vs City Gallery organisation housed in it; record 2 mixes museum and built structure.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1919", "label": "different", "error_type": "class", "notes": "Subsidiary company (legal concept, subclass of company) vs broader subsidiary organization role; distinct concepts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1851", "label": "same", "error_type": "", "notes": "Both female Byhel, mother of Ulrich Winzelhäuser; genealogical records of one woman.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1182", "label": "partial conflation", "error_type": "homonym", "notes": "Prisoner register 16609 is Gustava Bjordal, female worker; record 1 carries Sverre's alias, histreg ID and death date.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1672", "label": "same", "error_type": "", "notes": "Same donghua: shared TMDB ID 79481, based on Fights Break Spheres, 2017.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1650", "label": "same", "error_type": "", "notes": "Record 2 is GeoNames prefecture entry for Wuzhong Shi (吴忠市); same prefecture-level city.", "fetches": 0, "exposure": false}
+{"sheet_id": "S567", "label": "same", "error_type": "", "notes": "Bo Göran Sundholm, Leiden logician; Bo G. Sundholm Academia Europaea member, consistent name.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1602", "label": "same", "error_type": "", "notes": "Identical records: same DOI and ADS bibcode.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1485", "label": "same", "error_type": "", "notes": "Painter Artur Fischer born Lomnice nad Popelkou, died 1943; birth date differs slightly, likely source variance.", "fetches": 0, "exposure": false}
+{"sheet_id": "S691", "label": "same", "error_type": "", "notes": "Kampanium is the Indonesian name for the Campanian stage.", "fetches": 0, "exposure": false}
+{"sheet_id": "S109", "label": "same", "error_type": "", "notes": "Thai category for trams in Morocco matches tram vehicles in Morocco category; nothing indicates two scopes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S697", "label": "different", "error_type": "homonym", "notes": "German archivist born Munich vs cosmologist at University of Amsterdam; distinct ISNI, VIAF, LoC IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S614", "label": "same", "error_type": "", "notes": "Same ORCID 0000-0001-9419-3031.", "fetches": 0, "exposure": false}
+{"sheet_id": "S462", "label": "same", "error_type": "", "notes": "Both categories for Güney, Denizli (the district/town); enwiki and trwiki equivalents.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1395", "label": "different", "error_type": "homonym", "notes": "Species Plagiotremus laudandus vs nominate subspecies; distinct ranks and taxonomy IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1516", "label": "same", "error_type": "", "notes": "Russian category for 21st-century French women artists matches English category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1339", "label": "same", "error_type": "", "notes": "Both lists of awards and nominations received by NewJeans, different languages.", "fetches": 0, "exposure": false}
+{"sheet_id": "S819", "label": "same", "error_type": "", "notes": "kowiki 이영훈 (목회자) = Lee Young-hoon (pastor); shared Google KG ID; occupation in record 1 erroneous.", "fetches": 0, "exposure": false}
+{"sheet_id": "S663", "label": "different", "error_type": "class", "notes": "Set index/disambiguation page vs the fictional duo; record 2 even states different from.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1125", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 mixes Hebrew name Yosef (native label יוסף) with Armenian Hovsep labels; record 1 is Hovsep.", "fetches": 0, "exposure": false}
+{"sheet_id": "S897", "label": "same", "error_type": "", "notes": "Category:Navarrese people has alias Category:People from Navarre; same category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1596", "label": "different", "error_type": "homonym", "notes": "Thaulow painting in Musée d'Orsay (98x159 cm, 1886) vs Nasjonalmuseet painting (60x97 cm, 1887).", "fetches": 0, "exposure": false}
+{"sheet_id": "S080", "label": "different", "error_type": "class", "notes": "Scholarly article on fluidic photography vs rabbi Leon Harrison (person).", "fetches": 0, "exposure": false}
+{"sheet_id": "S262", "label": "same", "error_type": "", "notes": "Same title, date, publisher and identical chinanews URL.", "fetches": 0, "exposure": false}
+{"sheet_id": "S231", "label": "different", "error_type": "homonym", "notes": "Meta category of per-county US categories vs Counties of the United States by state; different scopes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1810", "label": "different", "error_type": "homonym", "notes": "Two McEvoy/Hegre papers: different titles, issues, pages, PubMed IDs; DOI shared erroneously.", "fetches": 0, "exposure": false}
+{"sheet_id": "S074", "label": "different", "error_type": "class", "notes": "Wikimedia category vs topic item homophobia in Brazil.", "fetches": 0, "exposure": false}
+{"sheet_id": "S588", "label": "different", "error_type": "homonym", "notes": "Bofeng son of Yin Jifu (Western Zhou) vs Bo Feng son of Hou Kui (Xia dynasty).", "fetches": 0, "exposure": false}
+{"sheet_id": "S738", "label": "same", "error_type": "", "notes": "Same Armenian Parliamentary ID 1552 and birth date 1995-05-04.", "fetches": 0, "exposure": false}
+{"sheet_id": "S162", "label": "same", "error_type": "", "notes": "Anderson Packers seasons category in Spanish/Italian and English.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1848", "label": "different", "error_type": "class", "notes": "dewiki Qoratepa (Asaka) is the settlement; record 2 is an archaeological site located in Qoratepa settlement.", "fetches": 0, "exposure": false}
+{"sheet_id": "S815", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 labelled general Chambers of commerce but links Commons and dewiki German chamber categories.", "fetches": 0, "exposure": false}
+{"sheet_id": "S455", "label": "different", "error_type": "homonym", "notes": "2021 vs 2025 Canadian federal election in Prince Edward Island; record 2 follows the 2021 one.", "fetches": 0, "exposure": false}

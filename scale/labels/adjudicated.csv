@@ -1,0 +1,164 @@
+sheet_id,label,error_type,notes
+S008,partial conflation,homonym,Record 1 already carries dewiki Schnellzeichner and two GND IDs; quick-sketch artist is a narrower distinct occupation from caricaturist.
+S012,same,,Record 2's 'Category:' label is just its Commons sitelink; skwiki article is the same Adéla tour; no category instance.
+S028,partial conflation,class,Library institution (1965) versus heritage-listed building at Yahyo G'ulomov 47 with WLM ID; organisation and building.
+S032,different,homonym,"Two distinctly named category pages: establishments in the United States versus in the Thirteen Colonies, each with its own sitelinks."
+S054,different,class,nnwiki topic article on vehicle decoration versus a Wikimedia category item; Commons sitelink on article is normal.
+S056,same,,"Identical birth 1899-08-17 and death 1963-10-31; neighbouring birthplaces; 1924 likely Bauhaus-era date, not another person."
+S078,partial conflation,class,GeoNames populated place versus municipality; record 2 already carries settlement's 3469984 as OpenWeatherMap ID; overlap only in part.
+S085,partial conflation,class,Record 1 is flagged 'needs to be split' and mixes philosophical concept with PATO quality and FBS facet.
+S094,partial conflation,homonym,"Record 1 mixes Cyrillic Фалин pages with dewiki Falin; disambiguation items are per spelling, record 2 Latin Falin."
+S1019,partial conflation,class,Tram stop versus track loop; record 2 itself mixes stop complex description with tramway-track instance.
+S1045,different,homonym,"Toby Maduot died 2012; 'Bol Toby Maduot' follows Dinka patronymic naming (Bol son of Toby), a sitting legislator listed by OpenSanctions."
+S1051,partial conflation,class,Heritage arsenal building versus Arsenal neighbourhood on the same site; building and district overlap in part.
+S1066,partial conflation,class,Record 2 'Wars of Vendée' (plural) carries a disambiguation-page description plus war statements; mixes disambiguation with the 1793-96 war.
+S107,partial conflation,class,"Topology versus topological space; record 2 already holds Sorgenfrey-line sitelinks (hewiki, ukwiki) and aliases."
+S1097,same,,Record 2 is typed 'Wikimedia permanent duplicate item' for half-title leaf; adjacent TDKIV terms describe the same book component.
+S1119,partial conflation,class,"Season 1 (12 episodes, 2011) versus whole three-season anime series (36 episodes); part and whole overlap only in part."
+S1135,partial conflation,homonym,Fiction set in 1916 vs broader Works set in 1916; record 1 already holds kowiki 'works set in 1916' category.
+S115,partial conflation,class,Nature reserve (Naturvårdsregistret) versus island (GeoNames) at same coordinates; protected area and landform overlap in part.
+S1156,different,homonym,"ruwiki category is Kirov Plant military products, a narrower distinct category than Kirov Plant products."
+S1157,partial conflation,homonym,"Different Mérimée IDs, addresses, coordinates; record 2 describes Avrainville memorial yet shares Ollainville label and MémorialGenWeb ID."
+S1173,partial conflation,class,Embassy of Madagascar organisation versus Mazurin mansion heritage building housing it at Kursovoy 5.
+S1177,partial conflation,class,Record 1 describes jialiang device type yet aliases 新莽嘉量; record 2 is the specific NPM Xin-dynasty bronze object.
+S1181,same,,"Same Logainm ID 22786, name and coordinates for townland Fahan; archaeological typing is a facet of the townland article."
+S1192,different,homonym,"Wards-only category versus viwiki category of all administrative units (communes, wards, townships) of HCMC; different scope."
+S1199,same,,Same epithet across sister genera Weingartia/Rebutia/Sulcorebutia; enwiki Weingartia cardenasiana sits on record 2; recombinations of one cactus.
+S120,different,homonym,医療事務 is Japanese medical office clerical work; medical assistant (ISCO 3221) is a clinical support profession.
+S1203,partial conflation,class,"Record 1 mixes Sejersted committee (SNL ID, alias Sejersted-utvalget) with report NOU 2012:2; record 2 is the report."
+S1214,different,class,"C header file signal.h versus Wikibooks textbook chapter about it; a work about the subject, not the subject."
+S123,partial conflation,class,Paper mill article versus heritage monument covering the mill plus its historic residential buildings; overlap only in part.
+S1233,cannot tell,,'Entre les Ports' (between the passes) and 'd'o Puerto' (of the pass) are not equivalent names; record 2 has no coordinates.
+S1248,same,,"Identical title, DOI, DBLP ID and volume; differing ISBNs are print and ebook of one proceedings volume."
+S1254,cannot tell,,"Gazebos of former Eduard and Kristián springs, entries ~6 m apart added 2022/2025; registry gives no history to settle one or two."
+S1262,partial conflation,class,Heritage-listed building versus Polatsk college organisation at same coordinates; building and institution housed in it.
+S1276,same,,"Psittinus cyanurus abbotti and Psittinus abbotti name the same Simeulue bird, ranked as subspecies versus species."
+S1282,partial conflation,class,Heritage fortified borgo versus the Castrovalva frazione at same coordinates; monument and settlement overlap in part.
+S1289,different,homonym,Kanji 田所 name item is 'part of' the Latin-script Tadokoro item; separate script-specific family name entries.
+S1291,different,class,"Small katakana letter ku (sutegana, Ainu use) vs the Unicode character U+31F0 that encodes it."
+S1298,partial conflation,homonym,dewiki VBL-Supercup covers the league supercup generally; record 2 is men-only DVV supercup; scopes overlap only partly.
+S1301,partial conflation,homonym,"Record 2 is Polish Medyka checkpoint (country Poland, adjacent Shehyni) yet carries Shehyni labels; record 1 is Ukrainian checkpoint."
+S1302,partial conflation,homonym,"Record 1 combines IMF IT staffer data with bswiki article on the Republika Srpska minister (b. 1980, Bihać)."
+S1305,partial conflation,class,Record 1 is disputed Engishiki seat Itateno ('said to be same as' Date Shrine) but carries Date Shrine's address and Kokugakuin ID.
+S1310,same,,"Commons category with same main topic Forest Finns; Commons counterpart of the Wikipedia category, no conflicting topic."
+S1326,same,,Second GeoNames entry for NZ Whangaehu River; nothing indicates another river; duplicate gazetteer point on main course.
+S136,partial conflation,class,"Wikivoyage Harbour suburbs travel region overlaps only part of the Eastern Suburbs precinct, which already aliases Harbour Suburbs."
+S1370,partial conflation,class,District council body vs district territory; record 2 carries council label and cywiki Cyngor Dosbarth Ceredigion page.
+S1402,same,,"Endike/Indeke plausible transliteration variants, both Congo villages, sparse and nothing points to two places."
+S1424,partial conflation,homonym,"Record 2 mixes Davud Jafar oglu Davudov (director, scientist) with Davud Rasim oglu (b.1987 jurist) matching record 1."
+S143,different,homonym,Two distinct NLW authority records: generic Ramsay family vs Andrew Crombie Ramsay's family group.
+S1444,different,homonym,"Frances Atkinson, mother of George L'Estrange, vs unnamed Peisley daughter, mother of Henry L'Estrange; different surnames and children."
+S1455,different,homonym,"Separate GND/VIAF person records; GND deduplicates persons, so the bare second Thomas Poller is likely another individual."
+S1515,same,,"城池/城郭 means walled city; matches fortified/walled town concept, jawiki 城郭都市 aligns."
+S1518,partial conflation,class,Monastery (organisation) vs prison church building of Theotokos of Vladimir; record 1's image shows that church.
+S1525,partial conflation,class,Country's Eurovision 2019 participation vs national selection Eurovision Song CZ 2019; record 1 holds the selection's dewiki page.
+S1527,different,class,Collective pseudonym for a group of authors vs a human born 1961 with own GND; shared VIAF/ISNI.
+S1538,partial conflation,class,Pokrova Orthodox parish (congregation) vs its church building in Helsinki; organisation and building housed across records.
+S1546,partial conflation,homonym,Macedonian thrash band record already holds Slovak band's Discogs ID and SANATORIUMbrutal Facebook.
+S1548,partial conflation,homonym,"Portuguese and English versions, distinct PMIDs and dates; English record already carries Portuguese bjan DOI."
+S1549,partial conflation,homonym,"Full Gen V list (494-649) vs sub-range list 599-649 that itself mixes 601-620, 614-633 ranges."
+S1554,different,homonym,"Commercial alchemia-nova GmbH (.net, EU register) vs nonprofit gemeinnützige GmbH (.eu, ROR); distinct legal entities sharing brand."
+S1559,same,,"Both 'Births in Taitung' interwiki categories; city vs county topic is a loose modelling discrepancy, not two categories."
+S1565,cannot tell,,"Generic 'Bian Shi'; stepmother of Li Jichun vs mother of Li Maochun, possibly brothers; distinct CBDB IDs don't settle it."
+S1579,different,homonym,Russian ghetto infobox vs Holocaust event infobox; different template scopes.
+S1587,partial conflation,class,Karatepe bilingual artefact vs Memory of the World collection of Karatepe-Aslantaş inscriptions (plural); overlap only in part.
+S1589,partial conflation,homonym,Record 1 has 1872 Canadian candidate statements but a wikiquote sitelink for historian J.R. Hamilton.
+S1660,different,class,FSCS library system (network) that has the library as part vs the NRHP-listed public library itself.
+S1665,different,homonym,"Russian and Ukrainian national bibliographic serials with parallel titles, published by separate book chambers."
+S1667,same,,"Record 1 (alde-cor) links enwiki Renew Europe in the CoR; ALDE CoR group renamed Renew Europe, one continuing group."
+S1668,same,,"Record 1 is an empty Wikimedia category; sparse, nothing contradicts the 14th-century people category."
+S1691,different,class,"Record 1 is E-stereoisomer (InChIKey NSCUHMNN, CID 5356732); record 2 unspecified stereo (UHFFFAOY, CID 15263)."
+S1696,partial conflation,homonym,"Two different editorials (issues 4 vs 3, titles differ); record 2 already carries record 1's PMID and author."
+S1728,partial conflation,homonym,"Record 2 is civil engineer Kin Ying Leung (b.1962, zbMATH) but carries ophthalmologist's Kai-Shun aliases and shared ORCID; already mixed."
+S1743,same,,"Same Coorte composition, both dated 1703, sizes within 1 cm; RKD private-collection record plausibly predates NG6664 acquisition. Fetches failed."
+S1758,partial conflation,class,"Topic 'healthcare in Italy' vs SSN organisation (ROR, ISNI); record 2 already carries 'Healtcare in Italy' and Arabic topic labels."
+S176,same,,"Same Korean name 조은정 (趙恩貞), both South Korean writers; 작가 covers screenwriter; nothing indicates two people."
+S1762,same,,"Interlanguage counterpart categories for Swedish mine vessels; minelayer vs mine warfare vessel is a scope detail, not two topics."
+S1769,same,,PubChem 88641 labelled 'Silver oxide (Ag2O)'; hydrated SMILES is a depositor representation variant of the same compound.
+S1775,same,,"Versions 1 and 2 of one article: same title, authors, volume, pages and PMID 32724865."
+S1776,partial conflation,homonym,Record 1 names Vielle-Calzada but carries Herrera-Estrella's ORCID and employers (Texas Tech); two scientists mixed.
+S178,different,homonym,Disambiguation pages for different strings: Finnish 'Minne tuuli kuljettaa' vs English 'When the Wind Blows'.
+S1783,same,,"Both Lublin philosophers of nature (teleology, ethology; KUL); birth-year conflict 1950/1967 likely data error given identical niche and place."
+S1805,partial conflation,class,"Record 2 is a disambiguation page (film, cartoon) yet holds enwiki 'Straw Bull', the folk tale article."
+S1806,partial conflation,homonym,"Yosyfovych (b.1961, historian) vs Myroslavovych (b.1963); record 2 carries the historian's ISNI/VIAF/NUKAT identifiers."
+S1811,partial conflation,class,"Heritage monument 6913 is the manor building ensemble ('muižas apbūve'); record 2 is the manor house; whole vs part, shared Commons category."
+S1824,partial conflation,homonym,"Record 2 (dewiki Austin-Talsperre, aliases Austin/McDonald Dam, Austin Dam failure) mixes the earlier dam with Tom Miller Dam (NID TX01086)."
+S1831,different,class,Abstract Iliad Book VI (authority IDs) vs Wikisource texts of Canto VI in Segalá's Spanish translation and Greek edition.
+S1840,partial conflation,homonym,"Same commune Hầu Thào, same coordinates, but record 2's only sitelink is viwiki Mường Hoa, a different commune."
+S1854,partial conflation,class,"Nature reserve (WDPA 195845, protected area) vs the wetland itself (Spanish wetland inventory); same site, different kinds overlapping."
+S187,partial conflation,class,"2012 Microsoft Minesweeper release vs the Windows Minesweeper game overall, whose enwiki 'Microsoft Minesweeper' article covers both."
+S1874,partial conflation,class,"Tower (Rijksmonument 6881) vs church building (6880/531070), same Commons category and image; part vs whole."
+S1894,different,homonym,"Only a shared IAFD UUID links them; IMDb, AFDB, Pornhub, Kinobox IDs all distinct, Micara not a listed alias. Fetches failed."
+S1896,partial conflation,class,Record 1 is an educational document about Crown letters yet carries the script's Arabic label خط التاج; work vs script.
+S1910,partial conflation,homonym,"IdRef 129814474 in record 1 is Balázs Nagy 1927-2015 alias Michel Varga, but record 1 describes a project manager."
+S1915,same,,"Same name, male basketball player; record 2 sparse but consistent, nothing points to a second person."
+S1918,same,,"Same DOI 10.2307/j.ctv1168d0t, ISBN 978-0-8223-9614-7, title and year 2000; one book."
+S1936,same,,"Same name 范廷鳳, Qing, ancestral home Yin County; two CBDB IDs look like duplicate entries, no conflicting detail."
+S1944,same,,"Bare uzwiki stub 'Nashagul' with no statements; nothing contradicts Rudbeckia laciniata, sparse but consistent."
+S221,different,class,Record 1 is the written work and lists a separate edition 'A Historical Atlas of Tibet'; record 2 is that DOI-bearing edition.
+S226,partial conflation,class,"Bisexual community (group of humans) vs bi+ orientation umbrella; record 1 already carries orientation aliases bi+, bispec, m-spec."
+S229,cannot tell,,"Haitian 'Vil nan Djòdji' follows English pronunciation, possibly the US state rather than the country; record has no statements."
+S233,same,,"Same Freeden VSI book: shared ISBN 978-0-19-280281-1, DOI and 2003-12-18 date; extra 2013 ISBN is a format."
+S236,same,,Record 2's 411 ft height and Upper Whitewater Falls images match; NC Whitewater Falls is the upper falls.
+S276,partial conflation,homonym,IdRef 092739083/ISNI 0000000118281232 in record 1 is theatre director John Martin (Pan Centre); record 1 also holds historian JJ Martin's IDs.
+S280,different,class,Zhai is one specific Taoist purification ritual; record 2 is Taoist ritual in general (type vs subtype).
+S285,partial conflation,class,"Old Palace building vs the whole palace-park complex (Mostowski palace image, park Commons category); part vs whole."
+S288,same,,Carnegie Europe in Belgium; 'Foundation' reads as its legal form; two register IDs likely re-registration. Register fetch blocked.
+S306,different,class,Record 1 explicitly the town (kutha) Krian; record 2 the kecamatan (district) with its own jvwiki page.
+S307,cannot tell,,"Record 2 has no label, page or topic, only a Gujarati 'Wikipedia category' description; subject unidentifiable."
+S325,partial conflation,class,Record 1 is BAHRA locality 54077A10; record 2 municipality carrying both locality and municipality BAHRA IDs.
+S329,partial conflation,homonym,GP born 1972 (GND) vs pediatrician 1878-1965; record 2 wrongly carries the pediatrician's BPN ID.
+S330,different,class,Person Guy Cotten (1936-2013) vs company founded by and named after him.
+S335,different,homonym,Generic multi-franchise fantasy race vs the D&D-specific gnoll monster; record 1 marks 'different from: Gnoll'.
+S369,partial conflation,homonym,"Distinct ISILs; record 1 mixes Staatsgalerie with Residenzmuseum (aliases, image, residenz website); record 2 is Staatsgalerie only."
+S390,same,,Same Haidt/Rausch preprint with identical title; DOIs differ only as _v1/_v2 versions of one work.
+S395,different,homonym,"TMDB: Ling Tai is British actress b.1961, Doctor Who; record 2 is Ding/Zhou Ting born Huangshi, Italian films."
+S414,cannot tell,,"Both Hörnlin women c.1400 mother of Anna Walburga Meuting, but given names Ursula vs Afra conflict."
+S420,different,homonym,"GND 104725249X: historian born 1944, Leipzig/Dresden; record 1 a mathematician with other GND; shared VIAF/ISNI conflated."
+S444,different,class,Segol/segolta cantillation accent concept vs the Unicode character U+0592 item.
+S449,partial conflation,homonym,Distinct surname spellings Nishanian vs Nichanian with separate IDs; record 2 carries enwiki 'Nishanian' sitelink.
+S450,different,homonym,Set-theoretic subset relation vs broader logical concept 'Inclusion (logic)'; separate articles and IDs.
+S460,different,class,Built structure for worship vs significant place/religious site class; distinct concepts.
+S475,partial conflation,class,Record 1 Hasidic clothing generally; record 2 kneitsch hat but carries Commons category Hasidic clothing.
+S483,different,class,"Distinct GeoNames/GNS IDs, coordinates ~9 km apart: populated place Gao'an Shi vs county-level city division."
+S509,different,homonym,"GND 1146550901: born 1942, author of Pomatoceros/polychaete studies; record 2 actor/director; shared VIAF conflated."
+S511,same,,Record 2 is a bare 'James Hunt' label; sparse and nothing points to a different person.
+S521,same,,COM:POTD is an alias of the Picture of the day project page; pamwiki page fits that item.
+S524,partial conflation,class,Street record carries heritage code 213Г000032 belonging to former Jewish school building; street vs building.
+S526,different,homonym,Chinese anime-style gacha genre (subclass of gacha game) vs generic anime video game theme; overlapping but distinct.
+S537,partial conflation,homonym,Record 2 is spelling Marciana but carries Polish Marcjana label and plwiki page; distinct name items.
+S539,same,,"Both Semyon Ivanovich, prince of Peremyshl; ruwiki title matches; Roman aliases reflect identification in sources."
+S555,different,homonym,Disambiguation pages for different strings: English 'Head' vs Arabic/Urdu 'رأس'.
+S560,different,homonym,Latin-script vs Cyrillic-script family-name items; record 1 marks 'different from: Milanov'.
+S605,same,,Psoralea arborescens C.H.Stirt. lists Otholobium arborescens as alias; same South African species under two names.
+S606,same,,"Both Russian-language IUCN Not Evaluated (NE) badge templates; consistent, nothing distinguishes."
+S610,cannot tell,,"BnF: Stygryt is pseudonym of children's illustrator b.1965, real name unstated; GND Joly architect/musician; no linking evidence."
+S666,same,,ORCID record holds only name variants matching Tim D. White; nothing points to another person.
+S685,different,homonym,Disambiguation pages for different terms: Portuguese 'Vazio' vs 'Void'.
+S702,different,homonym,Disambiguation pages for different strings: Cyrillic Бурдиссо vs Latin Burdisso.
+S705,different,homonym,Admin divisions abolished 2021 vs states and territories disestablished 2021; jawiki has separate categories for each.
+S706,different,homonym,Disambiguation pages for different strings: Latin Adamas vs Cyrillic Адамас.
+S708,different,class,Shooting event vs unlabelled item holding person articles titled 'Sean Bell'.
+S710,partial conflation,homonym,"Record 1 is the combined Solferino and San Martino battle (alias, Commons category); itwiki record 2 covers only the Solferino engagement."
+S717,cannot tell,,"Record 2 is only 'Скартынь, Belarus'; the ruwiki disambiguator (Кормянский район) implies other Belarusian villages share the name."
+S732,partial conflation,homonym,"Record 1: victim née Schwarz, Friedrichshain, Stolperstein bio 2352, yet carries survivor's Margot Bendheim plaque image (survivor's bio is 2122)."
+S744,different,homonym,Same epithet in two different hispine genera; no synonymy shown; CoL fetch refused (403).
+S751,different,homonym,"Distinct legal entities: SIREN 529170888 (2010, Nanterre) vs 410430706 (1935, Colombes); Contracting alias is the group's former name."
+S775,different,homonym,Father's grandfather includes father's maternal grandfather; father's father's father is narrower. Distinct kinship concepts.
+S804,partial conflation,class,Record 2 is Berlin's specific Jungfernsteuer but includes the fi/la pages on general bachelor/spinster tax; record 1 is the general concept.
+S812,same,,"Bashkir/Tatar Бикән carries Russian label and cewiki Биткино; consistent with the Artinsky District hamlet, nothing points to another."
+S823,different,homonym,Hebrew דין disambiguation (also 'law/judgment') differs in string and scope from the Latin-script Dean disambiguation page.
+S835,partial conflation,class,Operating railway station vs heritage monument 'former Airīte station' building (1935); record 1 already carries heritage ID 8889.
+S841,same,,Yle topic only says 'Bengt Bergman (kirjailija)'; archaeologist has Literature Bank author ID; nothing indicates a second person.
+S846,same,,huwiki has articles for given names; bare 'Armilla' huwiki page consistent with the female given name.
+S851,same,,"Rare name Falesi/Faless Moyo, female Malawian MP; differing middle names plausibly both hers; nothing points to two people."
+S860,same,,"Identical CAS, InChI, PubChem, ChEBI, ChemSpider, DSSTox IDs; element vs chemical-entity typing is an import artefact."
+S868,partial conflation,class,Register A-1995 ensemble: record 1 school building including fence fragment; record 2 the fence itself; distinct INSPIRE IDs.
+S921,same,,Record 2 carries the identical Arabic label عمر زعيتر; Zaiter/Azaitar are transliterations; nothing points to another person.
+S934,different,homonym,Women's firsts (any domain) vs first women in a profession: distinct category scopes.
+S948,partial conflation,class,Realschule institution (1894) vs heritage building; record 1 already links the building's Commons category.
+S964,different,homonym,"Two separate Drobné památky entries: a cross vs unknown-type monument by house 67, coordinates about 14 m apart."
+S977,same,,"Same Spanish title of Mariátegui's book; Wikisource record has no edition properties, nothing marks a separate edition."
+S983,different,homonym,General skiing stadium (subclass of stadium) vs narrower cross-country ski stadium type.
+S985,different,homonym,"Maple League (Canadian universities, contains university) vs Vaahteraliiga, Finnish American-football league; literal-translation homonym."
+S994,partial conflation,homonym,Region Surselva category vs predecessor Surselva District category; record 2 already carries the Region label.

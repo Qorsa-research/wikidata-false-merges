@@ -1,0 +1,35 @@
+{"sheet_id": "S631", "label": "different", "error_type": "homonym", "notes": "GND 1026259037 is an author active in Obernkirchen/Wilhelmshaven with site krebsgegner.de, not the Berlin botanist; only name and birth year coincide.", "fetches": 1, "exposure": false}
+{"sheet_id": "S632", "label": "different", "error_type": "homonym", "notes": "Two separate BMJ letters sharing page and DOI: different titles, authors and PubMed IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S633", "label": "same", "error_type": "", "notes": "Identical DOI 10.1520/F2973; record 1 is an empty stub of the same ASTM standard.", "fetches": 0, "exposure": false}
+{"sheet_id": "S634", "label": "same", "error_type": "", "notes": "Both are the Wikimedia category for geography of Coahuila; German category is the missing language version.", "fetches": 0, "exposure": false}
+{"sheet_id": "S635", "label": "different", "error_type": "homonym", "notes": "Life dates conflict (1804-1838 vs 1771-1842) and VIAF clusters differ; two men named Richard Treffry, likely father and son.", "fetches": 0, "exposure": false}
+{"sheet_id": "S636", "label": "same", "error_type": "", "notes": "Same Latin literary work with identical FAMA work ID 268545.", "fetches": 0, "exposure": false}
+{"sheet_id": "S637", "label": "same", "error_type": "", "notes": "Hebrew label reads Bank P.K.O., a bank; consistent with Bank Polska Kasa Opieki, though it may cover its Israeli branch.", "fetches": 0, "exposure": false}
+{"sheet_id": "S638", "label": "different", "error_type": "homonym", "notes": "Two Redon panels: inventory RF 1988 30 vs 31, different dimensions, Joconde and Orsay IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S639", "label": "same", "error_type": "", "notes": "Record 1's Turkish label equals record 2's trwiki page title for the same category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S640", "label": "different", "error_type": "homonym", "notes": "Female art collector Vera Hale Pratt (1889-1978) vs male British chemist James Davidson Pratt (1891-1978); shared GND is a stray.", "fetches": 0, "exposure": false}
+{"sheet_id": "S641", "label": "different", "error_type": "class", "notes": "A Swedish island (Norra Horta) versus a deity of Germanic mythology (Herta).", "fetches": 0, "exposure": false}
+{"sheet_id": "S642", "label": "different", "error_type": "class", "notes": "Record 1 is the office of apostolic nuncio; record 2 is the nunciature, a diplomatic mission/building in Kinshasa.", "fetches": 0, "exposure": false}
+{"sheet_id": "S643", "label": "different", "error_type": "class", "notes": "Chemical compound family hexane versus a Wikimedia disambiguation page for the formula C6H14.", "fetches": 0, "exposure": false}
+{"sheet_id": "S644", "label": "same", "error_type": "", "notes": "Both are the ruined Tintern church in County Wexford, Ireland; record 1 merely adds its graveyard.", "fetches": 0, "exposure": false}
+{"sheet_id": "S645", "label": "same", "error_type": "", "notes": "Drakvinter is the Swedish title of a Weis/Hickman book matching Dragons of Winter Night; possibly a split volume, unconfirmed.", "fetches": 0, "exposure": false}
+{"sheet_id": "S646", "label": "same", "error_type": "", "notes": "Identical chapter: same DOI, ISBN, pages, authors and title.", "fetches": 0, "exposure": false}
+{"sheet_id": "S647", "label": "same", "error_type": "", "notes": "Same phone model Sony Ericsson W302; record 2 is a Javanese-wiki stub.", "fetches": 0, "exposure": false}
+{"sheet_id": "S648", "label": "same", "error_type": "", "notes": "Identical chapter: same DOI, ISBN, pages, author Talal Asad and date.", "fetches": 0, "exposure": false}
+{"sheet_id": "S649", "label": "same", "error_type": "", "notes": "Arabic label translates to 1988 African Cup of Champions Clubs Final; same event.", "fetches": 0, "exposure": false}
+{"sheet_id": "S650", "label": "same", "error_type": "", "notes": "Both categories combine place of birth and Kalgoorlie; language versions of one category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S651", "label": "same", "error_type": "", "notes": "Kazakh title At-Tanzih is the Islamic concept tanzih; matches record 2's Russian/Bashkir labels.", "fetches": 0, "exposure": false}
+{"sheet_id": "S652", "label": "same", "error_type": "", "notes": "Same dates 1821-1880; Jane Rosalind Williams, daughter of Edward and Jane Williams, married a Hunt, hence Rosalind Hunt.", "fetches": 0, "exposure": false}
+{"sheet_id": "S653", "label": "different", "error_type": "homonym", "notes": "Writer born 1925 versus a Ludwig Schwarz born 1849 with a different GND; shared VIAF cluster is a stray.", "fetches": 0, "exposure": false}
+{"sheet_id": "S654", "label": "same", "error_type": "", "notes": "Record 2's label equals record 1's enwiki page List of Mongolian flags; both list articles.", "fetches": 0, "exposure": false}
+{"sheet_id": "S655", "label": "same", "error_type": "", "notes": "Same uncommon name Jose-Luis Lisani; researcher with DBLP profile and mathematics doctoral adviser are consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S656", "label": "cannot tell", "error_type": "", "notes": "Orbiter category vs 'American space shuttles' category; record 1 carries a distinct Chinese orbiter label, so scope may differ or coincide.", "fetches": 0, "exposure": false}
+{"sheet_id": "S657", "label": "same", "error_type": "", "notes": "Tagalog page Submarino is the submarine article; same concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S658", "label": "same", "error_type": "", "notes": "Identical edition: same DOI, ISBN-13, title and author Mona Atia.", "fetches": 0, "exposure": false}
+{"sheet_id": "S659", "label": "different", "error_type": "class", "notes": "Wikimedia disambiguation page versus the family name Zafirov; record 2 even states 'different from: Zafirov'.", "fetches": 0, "exposure": false}
+{"sheet_id": "S660", "label": "same", "error_type": "", "notes": "Urdu label is the same designation (23694) 1997 KZ3; same asteroid.", "fetches": 0, "exposure": false}
+{"sheet_id": "S661", "label": "partial conflation", "error_type": "class", "notes": "Same mountain by GeoNames 6050305, but record 2 also carries the enwiki page for the provincial electoral district.", "fetches": 0, "exposure": false}
+{"sheet_id": "S662", "label": "different", "error_type": "homonym", "notes": "ORCID record shows a urogynecologist at University of Connecticut Health Center; record 2 is the Cardiff surgeon born 1949.", "fetches": 2, "exposure": false}
+{"sheet_id": "S663", "label": "different", "error_type": "class", "notes": "Fictional duo of characters versus a Wikimedia set index/disambiguation of things titled Batman and Robin.", "fetches": 0, "exposure": false}
+{"sheet_id": "S664", "label": "same", "error_type": "", "notes": "Identical ISNI, VIAF, GND and NL CR IDs; same Polish poet and critic born 1985.", "fetches": 0, "exposure": false}
+{"sheet_id": "S665", "label": "same", "error_type": "", "notes": "Both are the male given name Jan-Kees in Latin script; nothing distinguishes them.", "fetches": 0, "exposure": false}

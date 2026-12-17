@@ -1,0 +1,35 @@
+{"sheet_id": "S1821", "label": "same", "error_type": "", "notes": "Both are the Wikimedia module Module:Fallback, sitelinks on different wikis.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1822", "label": "same", "error_type": "", "notes": "Both disambiguation pages for 'Council of Elders'; Finnish label is a direct translation.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1823", "label": "different", "error_type": "homonym", "notes": "Different InChIKeys/PubChem CIDs: stereo-unspecified sennosides (5199) vs partially stereo-defined sennoside (656822).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1824", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 mixes Tom Miller Dam with the earlier Austin Dam (dewiki article, 1900 failure event) on the same site.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1825", "label": "same", "error_type": "", "notes": "Same Marseille street, rue Louis-Astruc, hyphenation variant only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1826", "label": "different", "error_type": "homonym", "notes": "Same title/DOI/page but distinct PMIDs and authors (Abramowicz vs Loefler): separate correspondence items.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1827", "label": "different", "error_type": "class", "notes": "Disambiguation page vs Papora ethnic group.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1828", "label": "same", "error_type": "", "notes": "Swedish 'direktiv' with matching definition and subclass of command; same concept as directive.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1829", "label": "same", "error_type": "", "notes": "Same name 楊逢時, born 1537, Ming-era figure; consistent records.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1830", "label": "same", "error_type": "", "notes": "Kotamulia is an alias of Mulia district (capital of Puncak Jaya); sparse record consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1831", "label": "different", "error_type": "class", "notes": "Iliad Book VI as abstract work part vs Wikisource text of a Spanish translation/Greek edition.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1832", "label": "same", "error_type": "", "notes": "Same name, team, school, sport; one record just adds Sports Reference ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1833", "label": "different", "error_type": "homonym", "notes": "Legal language/terminology vs legal doctrine (scholarly legal writing): distinct concepts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1834", "label": "same", "error_type": "", "notes": "Identical gene: same GeneDB ID, coordinates, orthologs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1835", "label": "same", "error_type": "", "notes": "Same hamlet name and district, identical OKTMO ID 19630428161.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1836", "label": "same", "error_type": "", "notes": "Same names, parents, dates, birth and death places.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1837", "label": "same", "error_type": "", "notes": "Same company name, Mumbai HQ, website reincarn.in.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1838", "label": "same", "error_type": "", "notes": "Same village Blang Raja, Babah Rot, Aceh Barat Daya; Acehnese wiki page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1839", "label": "same", "error_type": "", "notes": "Kadılar Türbesi is the other label of Kadılar Tomb; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1840", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 is Hầu Thào but its viwiki sitelink is Mường Hoa, the separate commune that absorbed it.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1841", "label": "same", "error_type": "", "notes": "Portuguese category is direct translation of Category:3rd millennium in Venezuela.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1842", "label": "partial conflation", "error_type": "class", "notes": "Convent (DGPC 73501) vs its church (DGPC 73502): distinct heritage entries, part-whole overlap, shared SIPA.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1843", "label": "same", "error_type": "", "notes": "Same Dutch ichthyologist Koumans 1905-1977; German citizenship in record 2 is an error.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1844", "label": "same", "error_type": "", "notes": "Sairnait/Sárnait, female Irish saint; spelling variants, nothing conflicting.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1845", "label": "same", "error_type": "", "notes": "Same painting: inventory ABDAG003149, Art UK number 106825, dimensions.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1846", "label": "same", "error_type": "", "notes": "FRB 180916.J0158+65 is the old designation of FRB 20180916B.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1847", "label": "same", "error_type": "", "notes": "Kazakh page 'Макарон немесе макарун' is about the macaron confection.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1848", "label": "different", "error_type": "class", "notes": "Archaeological site vs dewiki 'Qoratepa (Asaka)', likely the settlement named in site directions.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1849", "label": "same", "error_type": "", "notes": "Same PMID 4845873, journal, volume, pages; title translation variant.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1850", "label": "same", "error_type": "", "notes": "Category:1939 French films is the alias of Category:1939 films of France.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1851", "label": "same", "error_type": "", "notes": "Both female Byhel, mother of Ulrich Winzelhäuser; genealogy entries agree.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1852", "label": "same", "error_type": "", "notes": "Identical records, same PMID 11422029.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1853", "label": "different", "error_type": "homonym", "notes": "NACE group 82.3 vs NACE class 82.30: distinct classification levels.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1854", "label": "partial conflation", "error_type": "class", "notes": "Protected nature reserve (WDPA) vs the wetland itself; same place, different kinds of entity.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1855", "label": "same", "error_type": "", "notes": "SPLM northern wing = SPLM-North; same organisation.", "fetches": 0, "exposure": false}

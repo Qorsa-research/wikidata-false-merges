@@ -1,0 +1,35 @@
+{"sheet_id": "S071", "label": "same", "error_type": "", "notes": "Same name, painter, birth and death years 1910-1986 match.", "fetches": 0, "exposure": false}
+{"sheet_id": "S072", "label": "different", "error_type": "homonym", "notes": "Two Villafalletto churches: distinct BeWeb (24462 vs 24461) and WLM IDs, different names; only coordinates shared.", "fetches": 0, "exposure": false}
+{"sheet_id": "S073", "label": "same", "error_type": "", "notes": "Catalan 'Defensors de la pseudociència' category matches 'Advocates of pseudoscience' category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S074", "label": "different", "error_type": "class", "notes": "Topic item (homophobia in Brazil) versus a Wikimedia category page on the same topic.", "fetches": 0, "exposure": false}
+{"sheet_id": "S075", "label": "different", "error_type": "class", "notes": "Church building (Rijksmonument 10018) versus its separately listed steeple (Rijksmonument 10019), different addresses.", "fetches": 0, "exposure": false}
+{"sheet_id": "S076", "label": "cannot tell", "error_type": "", "notes": "Record 2 only labels; record 1 says 'different from' an identically named item, so record 2 may be that other item.", "fetches": 0, "exposure": false}
+{"sheet_id": "S077", "label": "same", "error_type": "", "notes": "Identical ISBN-13, DOI, publisher, date and author: one 2009 Princeton publication.", "fetches": 0, "exposure": false}
+{"sheet_id": "S078", "label": "partial conflation", "error_type": "class", "notes": "Settlement (GeoNames 3469984) versus municipality; record 2 already carries the settlement's 3469984 as OpenWeatherMap ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S079", "label": "same", "error_type": "", "notes": "Marathi label transliterates Hilary Fernandes; nothing points to a different person.", "fetches": 0, "exposure": false}
+{"sheet_id": "S080", "label": "different", "error_type": "class", "notes": "A rabbi (1886-1928) versus a 2016 scholarly article on fluidic photography.", "fetches": 0, "exposure": false}
+{"sheet_id": "S081", "label": "same", "error_type": "", "notes": "Fasano del Garda locality and Fasano settlement, both in Gardone Riviera.", "fetches": 0, "exposure": false}
+{"sheet_id": "S082", "label": "same", "error_type": "", "notes": "Portuguese and English categories for buildings and structures in Évora District.", "fetches": 0, "exposure": false}
+{"sheet_id": "S083", "label": "same", "error_type": "", "notes": "German and Italian disambiguation pages for the same name Tassoni.", "fetches": 0, "exposure": false}
+{"sheet_id": "S084", "label": "same", "error_type": "", "notes": "Polish 'Pałac w Jabłonnie' is Jabłonna Palace.", "fetches": 0, "exposure": false}
+{"sheet_id": "S085", "label": "partial conflation", "error_type": "class", "notes": "Record 1 is flagged 'Wikidata item that needs to be split' and mixes philosophical concept with PATO quality; record 2 bare label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S086", "label": "same", "error_type": "", "notes": "Savannah River Plant is the former name of Savannah River Site; same description.", "fetches": 0, "exposure": false}
+{"sheet_id": "S087", "label": "same", "error_type": "", "notes": "Record 1 labels include 'O Porto Interior' and Inner Harbour; same latitude, Macau.", "fetches": 0, "exposure": false}
+{"sheet_id": "S088", "label": "same", "error_type": "", "notes": "Same Latin-script family name Siara; language attribution differs but name items are per spelling.", "fetches": 0, "exposure": false}
+{"sheet_id": "S089", "label": "same", "error_type": "", "notes": "Shared ISNI and VIAF, same birth year 1977.", "fetches": 0, "exposure": false}
+{"sheet_id": "S090", "label": "same", "error_type": "", "notes": "Uzbek 'Manzarali/Dekorativ oʻsimliklar' means ornamental plants.", "fetches": 0, "exposure": false}
+{"sheet_id": "S091", "label": "same", "error_type": "", "notes": "Polish navigation template for Broye district matches the Broye municipalities template.", "fetches": 0, "exposure": false}
+{"sheet_id": "S092", "label": "same", "error_type": "", "notes": "Loop profile: director, L V Prasad Eye Institute; sparse enwiki person record consistent, nothing indicates a second person.", "fetches": 1, "exposure": false}
+{"sheet_id": "S093", "label": "same", "error_type": "", "notes": "Full name matches record 1 alias; same birth date 1938-02-22, economist.", "fetches": 0, "exposure": false}
+{"sheet_id": "S094", "label": "same", "error_type": "", "notes": "Both disambiguation pages for surname Falin; record 1 already holds dewiki Falin.", "fetches": 0, "exposure": false}
+{"sheet_id": "S095", "label": "same", "error_type": "", "notes": "Same round cairn, Rhiw Arw, identical coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S096", "label": "same", "error_type": "", "notes": "Same name, composer, born 1794, died 1870; Serbian name variants.", "fetches": 0, "exposure": false}
+{"sheet_id": "S097", "label": "partial conflation", "error_type": "class", "notes": "Record 1 labelled as minister/list of persons but linked to ministry article; record 2 is the Greek ministry.", "fetches": 0, "exposure": false}
+{"sheet_id": "S098", "label": "different", "error_type": "homonym", "notes": "Born c.1562 died by 1597 versus 1646-1690, different children; two women.", "fetches": 0, "exposure": false}
+{"sheet_id": "S099", "label": "same", "error_type": "", "notes": "Swedish category Gera matches the multilingual category Gera.", "fetches": 0, "exposure": false}
+{"sheet_id": "S100", "label": "same", "error_type": "", "notes": "Russian 'Книга Кемит' is the Book of Kemit/Kemyt, Egyptian text.", "fetches": 0, "exposure": false}
+{"sheet_id": "S101", "label": "different", "error_type": "class", "notes": "Slovene disambiguation page Franc Novak versus SS officer Franz Novak (person).", "fetches": 0, "exposure": false}
+{"sheet_id": "S102", "label": "different", "error_type": "homonym", "notes": "Paganelli family of Fabriano versus Paganelli family of Ostra; different civic nobilities.", "fetches": 0, "exposure": false}
+{"sheet_id": "S103", "label": "same", "error_type": "", "notes": "Russian 'Гренки' corresponds to crouton; record 1 already includes fried-bread variants.", "fetches": 0, "exposure": false}
+{"sheet_id": "S104", "label": "same", "error_type": "", "notes": "Lyn is short for Lynette; both female literary academics named Innes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S105", "label": "same", "error_type": "", "notes": "Estonian 'UK and South Korea trade agreement' matches the UK-South Korea FTA.", "fetches": 0, "exposure": false}

@@ -1,0 +1,35 @@
+{"sheet_id": "S1185", "label": "same", "error_type": "", "notes": "Both categories for bishops of Turku (svwiki 'Biskopar i Åbo stift'); archdiocese vs see naming only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1600", "label": "different", "error_type": "homonym", "notes": "Disambiguation pages for different strings, 'Macron' vs 'Makron'; record 1 already lists svwiki Makron, but the spellings differ.", "fetches": 0, "exposure": false}
+{"sheet_id": "S798", "label": "same", "error_type": "", "notes": "Czech authority term 'školní brašny' means school bags; matches school bag concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S041", "label": "same", "error_type": "", "notes": "Same name, Cameroon village; Bogo commune lies in Diamaré department, consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S460", "label": "partial conflation", "error_type": "class", "notes": "Significant location where deity worshipped vs built structure for worship; record 2 also carries enwiki 'Place of worship'.", "fetches": 0, "exposure": false}
+{"sheet_id": "S032", "label": "different", "error_type": "homonym", "notes": "Distinct category scopes: 1728 establishments in Thirteen Colonies vs in United States; overlapping but separate categories.", "fetches": 0, "exposure": false}
+{"sheet_id": "S166", "label": "same", "error_type": "", "notes": "Merimasku parish, Archdiocese of Turku, Finland in both; sv and fi names.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1612", "label": "same", "error_type": "", "notes": "Both Wikimedia categories named Eriocnema; vi version consistent with sv/ceb/war ones.", "fetches": 0, "exposure": false}
+{"sheet_id": "S331", "label": "cannot tell", "error_type": "", "notes": "Record 2 is unlabeled 'organisation in Italy'; Beko Europe is Dutch BV; no evidence either way.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1425", "label": "same", "error_type": "", "notes": "Spanish 'procedimiento administrativo' and administrative procedure share topic's main category Category:Administrative procedure.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1942", "label": "same", "error_type": "", "notes": "Urdu label is transliteration of 19983 Inagekiyokazu.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1648", "label": "partial conflation", "error_type": "class", "notes": "District of Turkey vs city record that is also 'second-level administrative division' (Çınar İlçesi); district vs town mixed.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1203", "label": "same", "error_type": "", "notes": "nowiki page 'NOU 2012: 2, Europautredningen' is the same report; Sejersted-utvalget alias refers to its committee.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1217", "label": "same", "error_type": "", "notes": "Kremny El, Russian microelectronics company, in both.", "fetches": 0, "exposure": false}
+{"sheet_id": "S015", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 labelled Sandbanks Hotel, coordinates ~1.7 km off, but Commons category is Haven Hotel, Sandbanks; two hotels mixed.", "fetches": 0, "exposure": false}
+{"sheet_id": "S036", "label": "same", "error_type": "", "notes": "Same catalog codes, SIMBAD ID, coordinates for RR Lyrae star.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1286", "label": "different", "error_type": "homonym", "notes": "University 1289-1969 (dissolved) vs current University of Montpellier (2022-) which 'replaces' it; distinct organisations.", "fetches": 0, "exposure": false}
+{"sheet_id": "S047", "label": "same", "error_type": "", "notes": "Same IGDB ID fragments-note-plus; 2024 Steam release is a Windows edition of the same game.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1207", "label": "different", "error_type": "class", "notes": "Sprachbund (linguistic area) vs Arawak language family Paraná-Mamoré.", "fetches": 0, "exposure": false}
+{"sheet_id": "S767", "label": "same", "error_type": "", "notes": "Record 1 aliased 'Category:1995 British films', which is record 2.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1234", "label": "same", "error_type": "", "notes": "Sparse kuwiki Büyükçekmece record consistent with the Istanbul district.", "fetches": 0, "exposure": false}
+{"sheet_id": "S024", "label": "same", "error_type": "", "notes": "Identical DOI and bibliographic data.", "fetches": 0, "exposure": false}
+{"sheet_id": "S845", "label": "same", "error_type": "", "notes": "Identical coordinates -17.02, 145.63 in Queensland; Lambs Head is Kahlpahlim Rock peak.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1303", "label": "different", "error_type": "homonym", "notes": "Grand Egyptian Museum colossus found 1882 vs Memphis/Mit Rahina limestone colossus found 1820 by Caviglia.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1159", "label": "different", "error_type": "class", "notes": "Lamination paper (material) vs lamination of printed products (process).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1419", "label": "same", "error_type": "", "notes": "Identical DOI (case differs) and bibliographic data.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1142", "label": "same", "error_type": "", "notes": "IPNI A.Horák is Aleš Horák, algae author fl. 2009 (Roombia, Keeling lab); fits the protist molecular biologist.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1318", "label": "same", "error_type": "", "notes": "Sparse eswiki Smögen consistent with Swedish urban area.", "fetches": 0, "exposure": false}
+{"sheet_id": "S910", "label": "same", "error_type": "", "notes": "Same name, male officer, 1876-1969.", "fetches": 0, "exposure": false}
+{"sheet_id": "S201", "label": "same", "error_type": "", "notes": "Same Find a Grave ID 22265909; Mary Randolph (1774/5-1863) married William Bolling.", "fetches": 0, "exposure": false}
+{"sheet_id": "S466", "label": "same", "error_type": "", "notes": "Shared VIAF cluster 145147724775064591177, born 1984.", "fetches": 0, "exposure": false}
+{"sheet_id": "S028", "label": "same", "error_type": "", "notes": "Same name and address Yahyo G'ulomov 47 in Tashkent; heritage listing of the library.", "fetches": 0, "exposure": false}
+{"sheet_id": "S791", "label": "same", "error_type": "", "notes": "Estonian 'kohvikoor' means coffee cream; record 2 is coffee cream/Kaffeesahne.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1540", "label": "different", "error_type": "homonym", "notes": "Different catalogue numbers (062 vs 082), media (charcoal vs wax crayon) and dimensions; two Wyspiański drawings.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1103", "label": "different", "error_type": "homonym", "notes": "Different ORCID iDs (0000-0003-0390-1501 vs 0000-0003-1797-2888); two researchers named David C Coleman.", "fetches": 0, "exposure": false}

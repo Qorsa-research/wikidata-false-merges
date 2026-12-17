@@ -1,0 +1,14 @@
+{
+ "pairs": 2000,
+ "snap_ok": 1962,
+ "missing": 38,
+ "emptied_records": 32,
+ "refetched_singly": 0,
+ "missing_by_kind": {
+  "case": 26,
+  "control": 12
+ },
+ "calls": {
+  "wikidata": 344
+ }
+}

@@ -1,0 +1,35 @@
+{"sheet_id": "S1401", "label": "same", "error_type": "", "notes": "Identical title, publisher, date, both ISBNs and DOI.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1402", "label": "same", "error_type": "", "notes": "Endike/Indeke are spelling variants; both villages in Republic of the Congo, nothing contradicts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1403", "label": "different", "error_type": "homonym", "notes": "Same child, but one female and one male with distinct Geni profiles: mother and father.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1404", "label": "cannot tell", "error_type": "", "notes": "Distinct GND IDs; Low's record only shows Emergency Rescue Committee letters, which may or may not be the Klimt sitter Löw.", "fetches": 1, "exposure": true}
+{"sheet_id": "S1405", "label": "partial conflation", "error_type": "class", "notes": "Record 1 mixes the general wild-vegetable list (de/zh) with Japanese sansai (jawiki 山菜), which overlaps record 2.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1406", "label": "different", "error_type": "class", "notes": "Mountainous area (terrain region) vs group of mountains (set of peaks): distinct concepts.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1407", "label": "same", "error_type": "", "notes": "Same genus name in Chiridotidae; differing author citation looks like an error, not two genera.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1408", "label": "same", "error_type": "", "notes": "Both disambiguation pages for the same name, accent variants only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1409", "label": "same", "error_type": "", "notes": "Sorani/Persian labels transliterate Ibrahim Pasha Baban, matching record 1.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1410", "label": "same", "error_type": "", "notes": "Same football cup season 1995–96 Estonian Cup; record 2 a sparse duplicate.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1411", "label": "different", "error_type": "homonym", "notes": "Danish Høg/Høeg disambiguation vs English Hog/HOG disambiguation: different terms listed.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1412", "label": "same", "error_type": "", "notes": "Same name and birth year 1964; sparse record consistent with French artist.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1413", "label": "different", "error_type": "class", "notes": "Family name item vs disambiguation page (also covering a Tibetan township).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1414", "label": "same", "error_type": "", "notes": "Both are Sarah disambiguation pages; dewiki Begriffsklärung matches.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1415", "label": "partial conflation", "error_type": "class", "notes": "Record 1 mixes the genus Dracomonticola (enwiki) with species Neobolusia virginea; record 2 is the genus.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1416", "label": "same", "error_type": "", "notes": "Slovak title of the Czechoslovak sports TV programme; alias 'Branky, body, sekundy' matches.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1417", "label": "different", "error_type": "class", "notes": "Family name item vs disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1418", "label": "same", "error_type": "", "notes": "Both are Babel categories for users who know Serbian (User sr).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1419", "label": "same", "error_type": "", "notes": "Same article; DOI differs only in case.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1420", "label": "same", "error_type": "", "notes": "Heritage record for the Tbilisi Opera House building: same coordinates and Commons category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1421", "label": "same", "error_type": "", "notes": "Hebrew 'east wind' disambiguation matches the East wind disambiguation page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1422", "label": "same", "error_type": "", "notes": "Same DOI, title and authors; dates are online vs issue publication.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1423", "label": "different", "error_type": "class", "notes": "Ukrainian disambiguation page vs family name/noble family item.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1424", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 mixes Davud Jafar oglu Davudov (scientist, director) with Davud Rasim oglu (born 1987 jurist).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1425", "label": "same", "error_type": "", "notes": "Same legal concept in different languages; shared topic category Administrative procedure.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1426", "label": "same", "error_type": "", "notes": "Both are sortkey Wikimedia templates; nothing indicates distinct templates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1427", "label": "same", "error_type": "", "notes": "Same township, Union County, Iowa.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1428", "label": "same", "error_type": "", "notes": "French 'gestion de la sécurité' is a label of security management.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1429", "label": "same", "error_type": "", "notes": "Same GeoNames ID 2264456 and coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1430", "label": "same", "error_type": "", "notes": "Same Danish name and lif.dk website.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1431", "label": "partial conflation", "error_type": "class", "notes": "Gungthang kingdom vs zhwiki 贡塘王系 (Gungthang royal lineage): state vs dynasty overlap.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1432", "label": "same", "error_type": "", "notes": "Same village name in Malur taluk, Karnataka.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1433", "label": "same", "error_type": "", "notes": "Hungarian navigation template for Intercontinental Rally Challenge years.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1434", "label": "different", "error_type": "class", "notes": "Disambiguation page vs Salvadoran settlement-type class.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1435", "label": "different", "error_type": "class", "notes": "French disambiguation page vs the physical concept softening point.", "fetches": 0, "exposure": false}

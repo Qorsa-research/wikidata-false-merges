@@ -1,0 +1,35 @@
+{"sheet_id": "S1558", "label": "same", "error_type": "", "notes": "Both Wikimedia categories for football club KF Shkendija; Russian label is the same club.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1684", "label": "different", "error_type": "homonym", "notes": "Arabic-script family name item vs Latin-script hyphenated German-language name item; distinct name entities by writing system.", "fetches": 0, "exposure": false}
+{"sheet_id": "S383", "label": "same", "error_type": "", "notes": "Tatar-language label of Rinat Shafigullin matches Tatarstan State Council deputy; nothing indicates two people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1727", "label": "different", "error_type": "homonym", "notes": "LC n2001033903 is Paul Marcus co-author with Irene Wineman Marcus (psychoanalytic books), not the New York painter; different LC/VIAF.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1003", "label": "same", "error_type": "", "notes": "Both are the 1960 Norwegian national road cycling championship, Bokmal and Nynorsk wiki articles.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1348", "label": "same", "error_type": "", "notes": "Both categories for Asian championships in 1989 (French/Korean vs Russian).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1871", "label": "different", "error_type": "homonym", "notes": "Two versions of O'Neil painting: National Army Museum 91x72 cm vs London Museum 135x107 cm, different Art UK IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S796", "label": "same", "error_type": "", "notes": "Same name, birth year 1949, shared VIAF 107591594.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1674", "label": "same", "error_type": "", "notes": "Identical article records: same DOI 10.1007/BF02726677 and bibcode.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1437", "label": "different", "error_type": "class", "notes": "Disambiguation page vs family name item.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1881", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 mixes ODNB athletics administrator Andy Norman (1943-2007) with physician-biographer Andrew Norman's library IDs; record 2 is the physician.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1524", "label": "different", "error_type": "homonym", "notes": "QPS Holdings (corporate no., iQPS parent) vs QLS Holdings (qlshd.co.jp): different Japanese companies.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1902", "label": "different", "error_type": "homonym", "notes": "Mouse titin (UniProt A2ASS6, Mus musculus) vs human titin (UniProt Q8WZ42, Homo sapiens): distinct orthologous proteins.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1174", "label": "same", "error_type": "", "notes": "Same name, birth 1980, shared ISNI and VIAF 209129200; hispanist at Bordeaux Montaigne.", "fetches": 0, "exposure": false}
+{"sheet_id": "S858", "label": "same", "error_type": "", "notes": "Both TYC 3541-945-1 (KIC 9696936), the star in Lyra.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1238", "label": "same", "error_type": "", "notes": "Identical botanist Henry Coxhead, floruit 1842; nothing suggests two people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1071", "label": "different", "error_type": "class", "notes": "Wikimedia list article of MATLAB tools vs Romanian article on MATLAB Parallel, a single software product.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1095", "label": "same", "error_type": "", "notes": "Village Kikondo in Mbale District, Uganda in both; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S020", "label": "same", "error_type": "", "notes": "Dutch-wiki 15 Mysteries of the Rosary painting series matches St. Paul's Antwerp cycle; inception 1700 likely an error.", "fetches": 0, "exposure": false}
+{"sheet_id": "S562", "label": "same", "error_type": "", "notes": "Russian article 'Armed Forces of Vietnam' is the Vietnam People's Armed Forces.", "fetches": 0, "exposure": false}
+{"sheet_id": "S589", "label": "different", "error_type": "class", "notes": "GND 4463462-6 'Giria' is Portuguese-language, Brazil-specific slang: narrower concept than general slang (GND 4077490-9).", "fetches": 1, "exposure": false}
+{"sheet_id": "S078", "label": "different", "error_type": "class", "notes": "Municipality of Brazil (IBGE code, area, borders) vs GeoNames populated place (town seat), different GeoNames IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S732", "label": "partial conflation", "error_type": "homonym", "notes": "Record 2 is a Stolperstein victim nee Schwarz (bio 2352, Friedrichshain) but carries the Margot Bendheim plaque image of the survivor (bio 2122).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1106", "label": "different", "error_type": "class", "notes": "Italian disambiguation page vs the system-theory singularity concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S002", "label": "same", "error_type": "", "notes": "Heritage-monument record of the Faro de José Ignacio, same location; the listed property is the lighthouse itself.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1568", "label": "same", "error_type": "", "notes": "Same title, authors, volume/pages and PubMed 8132156; two DOIs from publisher change.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1708", "label": "different", "error_type": "class", "notes": "Timurid vizier person vs Persian Wikimedia category 'Viziers of the Timurids'.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1698", "label": "different", "error_type": "homonym", "notes": "Latvian subsidiary Bonava Latvija (LV reg. 40003941615) vs Swedish parent Bonava AB (556928-0380): distinct companies.", "fetches": 0, "exposure": false}
+{"sheet_id": "S576", "label": "same", "error_type": "", "notes": "Same Bergen doctoral thesis, identical ISBN-13 978-82-308-0075-1.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1845", "label": "same", "error_type": "", "notes": "Same Daubigny painting: inventory ABDAG003149, same dimensions and Art UK number 106825.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1436", "label": "same", "error_type": "", "notes": "Same name, description and website audivi.ai.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1489", "label": "partial conflation", "error_type": "class", "notes": "Record 1 links the eswiki terraces article but is typed as a poem labelled 'Cantos'; record 2 is the terraces concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1022", "label": "same", "error_type": "", "notes": "Same Lviv building: identical WLM ID UA-46-101-1762, image and Commons category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1273", "label": "same", "error_type": "", "notes": "Both brine source no. 11 'Grzybek' fountain in Ciechocinek, same coordinates.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1209", "label": "same", "error_type": "", "notes": "Esperanto article on Hungarian ethnographer Imre Ferenczi matches the 1931-1989 ethnographer/folklorist.", "fetches": 0, "exposure": false}

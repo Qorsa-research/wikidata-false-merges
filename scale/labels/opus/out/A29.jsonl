@@ -1,0 +1,35 @@
+{"sheet_id": "S981", "label": "same", "error_type": "", "notes": "Both are categories for Asian championships in 1995 (fr/ko vs ru labels).", "fetches": 0, "exposure": false}
+{"sheet_id": "S982", "label": "same", "error_type": "", "notes": "Identical ISBN-13 and DOI, same title, author and publisher.", "fetches": 0, "exposure": false}
+{"sheet_id": "S983", "label": "different", "error_type": "class", "notes": "General skiing stadium (subclass of stadium) vs narrower cross-country ski stadium type; broader vs narrower concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S984", "label": "same", "error_type": "", "notes": "Both the cybersecurity incident concept; record 2 carries record 1's Czech label as alias.", "fetches": 0, "exposure": false}
+{"sheet_id": "S985", "label": "different", "error_type": "homonym", "notes": "Maple League (Canadian universities) vs Vaahteraliiga, Finnish American-football league; literal translation homonym.", "fetches": 0, "exposure": false}
+{"sheet_id": "S986", "label": "different", "error_type": "class", "notes": "Human (Georgian physician) vs Russian Biographical Dictionary encyclopedia article about him.", "fetches": 0, "exposure": false}
+{"sheet_id": "S987", "label": "different", "error_type": "homonym", "notes": "Adrian House, singer-songwriter from St. John's vs Alexis Normand, Saskatoon film director; unrelated people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S988", "label": "same", "error_type": "", "notes": "Both Wiktionary categories for Japanese terms spelled 志 read こころざし.", "fetches": 0, "exposure": false}
+{"sheet_id": "S989", "label": "same", "error_type": "", "notes": "Both categories of 18th-century French women artists.", "fetches": 0, "exposure": false}
+{"sheet_id": "S990", "label": "same", "error_type": "", "notes": "Both Low German theatre as intangible heritage; dewiki Niederdeutsches Theater matches record 1's label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S991", "label": "same", "error_type": "", "notes": "Same KERIS school ID B100001173, same name and district.", "fetches": 0, "exposure": false}
+{"sheet_id": "S992", "label": "different", "error_type": "class", "notes": "Human (1856-1914) vs Iranian national heritage site (his grave site in Dargaz cemetery).", "fetches": 0, "exposure": false}
+{"sheet_id": "S993", "label": "same", "error_type": "", "notes": "Same name, Qing jinshi, Han; separate CBDB IDs likely duplicates, nothing contradicts. CBDB fetch failed.", "fetches": 1, "exposure": false}
+{"sheet_id": "S994", "label": "partial conflation", "error_type": "homonym", "notes": "Region Surselva category vs category for predecessor Surselva District; record 2 already carries Region label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S995", "label": "same", "error_type": "", "notes": "Donald Allan McQuarrie, chemist; names, aliases match; Oregon PhD 1962 fits born 1937.", "fetches": 0, "exposure": false}
+{"sheet_id": "S996", "label": "same", "error_type": "", "notes": "BPS-500 missile boat class and ruwiki PS-500 patrol ship project are the same design.", "fetches": 0, "exposure": false}
+{"sheet_id": "S997", "label": "same", "error_type": "", "notes": "Urdu label is transliteration of 27217 Mattieharrington, same asteroid number.", "fetches": 0, "exposure": false}
+{"sheet_id": "S998", "label": "same", "error_type": "", "notes": "Same CiTO property cito:includesQuotationFrom, same label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S999", "label": "same", "error_type": "", "notes": "Both categories of war/honour cemeteries in the Netherlands.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1000", "label": "different", "error_type": "class", "notes": "Disambiguation page vs family name Bezzola.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1001", "label": "same", "error_type": "", "notes": "Cherkashchany village in Ukraine; sparse cewiki record consistent with Myrhorod village.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1002", "label": "same", "error_type": "", "notes": "Alexander Manasse, production designer born 1962 in both.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1003", "label": "same", "error_type": "", "notes": "Both 1960 Norwegian road cycling championships (nn and no wiki).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1004", "label": "same", "error_type": "", "notes": "Istanbul Financial Center in Turkish and English/French.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1005", "label": "same", "error_type": "", "notes": "Both categories of Tanzania-Uganda relations.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1006", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 mixes English name Innocent with Ukrainian Inokentiy; record 2 is Russian given name Innokentiy.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1007", "label": "same", "error_type": "", "notes": "Same product mimex: agave aguamiel food by AGMEL, same website.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1008", "label": "same", "error_type": "", "notes": "Same DOI 10.3847/0004-637X/819/2/98, title, volume and page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1009", "label": "same", "error_type": "", "notes": "Alan N. Schechter, biochemistry researcher; name matches, nothing indicates two people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1010", "label": "different", "error_type": "class", "notes": "Disambiguation page vs Böckl, a luge sled (Rennböckl).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1011", "label": "same", "error_type": "", "notes": "El Ermitaño, Álvaro Obregón, identical coordinates 19.3, -99.27.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1012", "label": "same", "error_type": "", "notes": "Same Rome church; record 1 lists alias Santa Maria in Campo Marzio and matching Turkish label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1013", "label": "same", "error_type": "", "notes": "Suurijärvi/Suri-Yarvi lake in Karelia; names consistent, no contradiction. Catalogue link gave unrelated page.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1014", "label": "same", "error_type": "", "notes": "KOI-721 = Kepler-654: same catalog codes, coordinates, SIMBAD ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1015", "label": "same", "error_type": "", "notes": "Kuhpayeh Rural District, Saveh County; pnbwiki title names Saveh County.", "fetches": 0, "exposure": false}

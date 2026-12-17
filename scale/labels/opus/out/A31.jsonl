@@ -1,0 +1,35 @@
+{"sheet_id": "S1051", "label": "partial conflation", "error_type": "class", "notes": "Heritage arsenal building vs Brussels neighbourhood named Arsenal on the same site; building and district overlap only in part.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1052", "label": "same", "error_type": "", "notes": "enwiki Prince Arran and azwiki Arran (ruler) both name the legendary ruler Arran; nothing points to two people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1053", "label": "same", "error_type": "", "notes": "Greek name Μπάμπης Κανδηλάπτης transliterated two ways; sparse but consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1054", "label": "different", "error_type": "class", "notes": "Canton of Bas-Mono prefecture (admin unit) vs human settlement Attitogon; same coordinates but different kinds of thing.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1055", "label": "partial conflation", "error_type": "homonym", "notes": "Record 1 already mixes the Córdoba school (CUE 140288400) with the Buenos Aires school José Ignacio Gorriti (CUE 020088000).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1056", "label": "same", "error_type": "", "notes": "Etimesgut district and cebwiki Etimesgut İlçesi (district) are one district; coordinates nearly match.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1057", "label": "same", "error_type": "", "notes": "Portuguese-label category is the ptwiki page of the Mexican children's films category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1058", "label": "different", "error_type": "class", "notes": "Pseudohistory (broad concept) vs RationalWiki 'Alternate historical chronology', a narrower subtopic; not one concept.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1059", "label": "same", "error_type": "", "notes": "Disambiguation pages for the identical string Schin on dewiki and nlwiki.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1060", "label": "same", "error_type": "", "notes": "Same Tissot painting with the same Joconde ID M5009000700 at Compiègne.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1061", "label": "same", "error_type": "", "notes": "akwiki 'Nkyekyem:User or' is the Akan page of Category:User or.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1062", "label": "same", "error_type": "", "notes": "Same name, 1904-1963 dates, Győr birthplace and diplomat role.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1063", "label": "same", "error_type": "", "notes": "BALaT: Albert Devos born 1868 Oostakker (Ghent); Devos-Fernez active 1902-05 with works at Ghent STAM. Consistent, but the link is weak.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1064", "label": "different", "error_type": "class", "notes": "Facebook Reels platform/service vs an individual Facebook reel (visual work).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1065", "label": "same", "error_type": "", "notes": "Romanian 'Flotor' means float, the buoyant object; nothing conflicting.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1066", "label": "same", "error_type": "", "notes": "Wars of Vendée is typed as a war in Vendée, described by Britannica 11th edition; same conflict despite the stray disambiguation description.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1067", "label": "same", "error_type": "", "notes": "Teubel/Teubelius with identical birth and death dates 1593-01-06 and 1653-09-10.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1068", "label": "different", "error_type": "class", "notes": "Interrobang punctuation mark (concept, several code points) vs the specific Unicode character U+203D.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1069", "label": "same", "error_type": "", "notes": "Both are Wikimedia categories with Commons category 'Cities in Mali'.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1070", "label": "same", "error_type": "", "notes": "suwiki Adirejo, Pekalongan, Lampung Wétan is the village Adi Rejo, Pekalongan, East Lampung.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1071", "label": "different", "error_type": "class", "notes": "rowiki article on a MATLAB parallel tool vs the enwiki list article of MATLAB software.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1072", "label": "same", "error_type": "", "notes": "Same title, author, journal, volume, issue and pages; two DOIs (Wiley and the legacy Academic Press DOI) for one article.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1073", "label": "same", "error_type": "", "notes": "Same APA Xeriuini in Caracaraí, inception 1999, area 1671694 ha.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1074", "label": "different", "error_type": "class", "notes": "Fictional club as organisation vs fictional club as weapon type; homograph label.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1075", "label": "same", "error_type": "", "notes": "Identical records with the same PubMed ID 15367843.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1076", "label": "different", "error_type": "class", "notes": "Queenstown suburb vs bight in Lake Wakatipu; different NZ Gazetteer IDs 56154 and 5647.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1077", "label": "partial conflation", "error_type": "class", "notes": "Record 2 mixes the publishing firm (business, 1840-1888) with the person's birth and death data; record 1 is the person.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1078", "label": "different", "error_type": "homonym", "notes": "Two Villa Banfi in Vimercate: Via Mazzini 50 vs Via Cereda 15 (ex-convent), distinct Lombardia IDs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1079", "label": "different", "error_type": "class", "notes": "Rugbrød, the Danish rye bread, vs rye bread in general (broader class).", "fetches": 0, "exposure": false}
+{"sheet_id": "S1080", "label": "same", "error_type": "", "notes": "Catalan and French navigation templates for the Fortified Position of Liège.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1081", "label": "different", "error_type": "homonym", "notes": "Encyklopedia Teatru page 77546 (1763-1805) links a son also named Dominik; record 2 is the separate entry 77547.", "fetches": 1, "exposure": false}
+{"sheet_id": "S1082", "label": "same", "error_type": "", "notes": "Italian-label category Miss Corea is the itwiki page of Category:Miss Korea.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1083", "label": "same", "error_type": "", "notes": "Galician category of University of Gdańsk alumni matches the multilingual category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1084", "label": "same", "error_type": "", "notes": "Same itch.io numeric ID 1514149 and IGDB ID path-of-achra.", "fetches": 0, "exposure": false}
+{"sheet_id": "S1085", "label": "different", "error_type": "homonym", "notes": "Jaan Üksküla c.1520-before 1563 with adult children vs Johann von Uexküll who died 1535 in Tallinn; dates are incompatible.", "fetches": 0, "exposure": false}

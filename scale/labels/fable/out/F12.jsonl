@@ -1,0 +1,35 @@
+{"sheet_id": "S386", "label": "same", "error_type": "", "notes": "Given name Keelin and a sparse enwiki page titled Keelin; nothing points to two entities.", "fetches": 0, "exposure": false}
+{"sheet_id": "S387", "label": "same", "error_type": "", "notes": "Same uncommon name; mathematician/computer scientist with DBLP and ORCID consistent with LMU PhD record.", "fetches": 0, "exposure": false}
+{"sheet_id": "S388", "label": "different", "error_type": "homonym", "notes": "Augustan-era comic playwright born c. 50 BC versus quaestor of 101/100 BC; a century apart despite shared GND.", "fetches": 0, "exposure": false}
+{"sheet_id": "S389", "label": "same", "error_type": "", "notes": "Both a heritage urban mansion building in Vitebsk at identical coordinates 55.19, 30.2.", "fetches": 0, "exposure": false}
+{"sheet_id": "S390", "label": "same", "error_type": "", "notes": "Same preprint title and authors; DOIs differ only by version suffix v1/v2 of one OSF article.", "fetches": 0, "exposure": false}
+{"sheet_id": "S391", "label": "same", "error_type": "", "notes": "Record 2 is a pseudonym with identical birth and death dates; Reichenbrand is Hohlfeld's birthplace.", "fetches": 0, "exposure": false}
+{"sheet_id": "S392", "label": "same", "error_type": "", "notes": "Newar wiki page title reads The Simpsons publications; matches the list of Simpsons publications.", "fetches": 0, "exposure": false}
+{"sheet_id": "S393", "label": "same", "error_type": "", "notes": "Same title, author and DOI 10.2307/J.CTVC77KRT; monograph versus edition typing only.", "fetches": 0, "exposure": false}
+{"sheet_id": "S394", "label": "same", "error_type": "", "notes": "Thai category title means transport in Gifu Prefecture; same category topic.", "fetches": 0, "exposure": false}
+{"sheet_id": "S395", "label": "same", "error_type": "", "notes": "Both Chinese actresses, name is Ling Tai/Tai Ling in reversed order; no conflicting dates or credits.", "fetches": 0, "exposure": false}
+{"sheet_id": "S396", "label": "same", "error_type": "", "notes": "Russian page title is Oshakan, Akop, matching record 1 Russian label for Hagop Oshagan.", "fetches": 0, "exposure": false}
+{"sheet_id": "S397", "label": "same", "error_type": "", "notes": "Identical name, birth date 1963-11-26, Olympics and Sports-Reference ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S398", "label": "partial conflation", "error_type": "class", "notes": "Social bot software agent versus Arabic 2017 term electronic flies for fake accounts; record 1 already holds the arywiki electronic-flies page.", "fetches": 0, "exposure": false}
+{"sheet_id": "S399", "label": "partial conflation", "error_type": "class", "notes": "Single palace building (1789) versus heritage-listed manor ensemble with four addresses; overlapping, shared Commons category.", "fetches": 0, "exposure": false}
+{"sheet_id": "S400", "label": "same", "error_type": "", "notes": "Same 1953 Swedish edition of Anne Frank's diary, Stockholm, Anne Frank House collection, same aliases.", "fetches": 0, "exposure": false}
+{"sheet_id": "S401", "label": "same", "error_type": "", "notes": "Both typed given name Mal; record 1 French description says family name but links enwiki Mal (name).", "fetches": 0, "exposure": false}
+{"sheet_id": "S402", "label": "different", "error_type": "homonym", "notes": "Lepidoptera described in 2003 (moths included) versus butterflies only described in 2003; different category scopes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S403", "label": "same", "error_type": "", "notes": "Rund um den Henninger-Turm is the former name of Eschborn-Frankfurt; same 1984 edition.", "fetches": 0, "exposure": false}
+{"sheet_id": "S404", "label": "same", "error_type": "", "notes": "Firmicutes is the earlier name (synonym) of phylum Bacillota; same images, Commons category, parent taxon.", "fetches": 0, "exposure": false}
+{"sheet_id": "S405", "label": "same", "error_type": "", "notes": "Russian category title means football competitions in Iran; same category topic.", "fetches": 0, "exposure": false}
+{"sheet_id": "S406", "label": "different", "error_type": "homonym", "notes": "Two separate portraits: inventory NMDrh 340 vs 348, artwork IDs 177075 vs 177083, different dimensions and images.", "fetches": 0, "exposure": false}
+{"sheet_id": "S407", "label": "different", "error_type": "homonym", "notes": "Same-named churches in different municipalities: Coristanco (43.18,-8.8) versus Cerdedo-Cotobade (42.56,-8.43).", "fetches": 0, "exposure": false}
+{"sheet_id": "S408", "label": "same", "error_type": "", "notes": "Sparse ceb/sv pages with the same name Ain Lehjer; nothing indicates a second place.", "fetches": 0, "exposure": false}
+{"sheet_id": "S409", "label": "same", "error_type": "", "notes": "Olof P. Rorsman matches alias Olof Patrik Rorsman; rare name, researcher and academy member consistent.", "fetches": 0, "exposure": false}
+{"sheet_id": "S410", "label": "same", "error_type": "", "notes": "Finnish category Bulgarian rulers matches heads of state category, which includes es Gobernantes and Commons Monarchs.", "fetches": 0, "exposure": false}
+{"sheet_id": "S411", "label": "different", "error_type": "class", "notes": "Plant genus taxon versus a Hebrew disambiguation page (description says disambiguation).", "fetches": 0, "exposure": false}
+{"sheet_id": "S412", "label": "different", "error_type": "homonym", "notes": "Category of women painters versus broader category of women artists; different scopes.", "fetches": 0, "exposure": false}
+{"sheet_id": "S413", "label": "same", "error_type": "", "notes": "Same heritage reference number 213B000522, both hillfort in Old Lyepyel.", "fetches": 0, "exposure": false}
+{"sheet_id": "S414", "label": "same", "error_type": "", "notes": "Both Hoernlin women born about 1400, mother of Anna Walburga Meuting; given name varies between genealogies.", "fetches": 0, "exposure": false}
+{"sheet_id": "S415", "label": "same", "error_type": "", "notes": "Record 1 has only the identical name and Hungarian label; nothing points to two people.", "fetches": 0, "exposure": false}
+{"sheet_id": "S416", "label": "different", "error_type": "class", "notes": "Wikimedia category versus Wikimedia list article on Cimahi districts; different page kinds.", "fetches": 0, "exposure": false}
+{"sheet_id": "S417", "label": "same", "error_type": "", "notes": "Same name, both German authority records with Judaica links; sparse but no conflicting data, likely duplicate GND entries.", "fetches": 0, "exposure": false}
+{"sheet_id": "S418", "label": "same", "error_type": "", "notes": "Identical protein, gene TcIL3000_10_1750 and GeneDB ID.", "fetches": 0, "exposure": false}
+{"sheet_id": "S419", "label": "same", "error_type": "", "notes": "French Souffleur de verre category with Commons Glassblowers matches enwiki Category:Glassblowers.", "fetches": 0, "exposure": false}
+{"sheet_id": "S420", "label": "same", "error_type": "", "notes": "Same ISNI 0000000051220450 and VIAF 32171407; differing GND IDs look like duplicate authority records.", "fetches": 0, "exposure": false}
