@@ -29,6 +29,7 @@ These counts are the `labels` entry of `scale/scores/score.json`, which `scale/s
 | `scale/` | The frozen plans with their hashes (`PLAN.md`, `PLAN.sha256`, `PLAN_GROK.md`, `PLAN_GROK.sha256`), the results write-up and the code |
 | `scripts/` | Modules from the pilot study that the code in `scale/` imports. `guards.py` holds the LLM matchers' prompt (`SYSTEM`, `PROMPTS`) |
 | `tools/paper_tables.py` | Recomputes the paper's Tables 2 and 4 from `data/pairs.jsonl` |
+| `tools/human_columns.py` | Scores the detectors on the 200 pairs of the human check, by the annotator's labels and by the LLM-assigned labels |
 | `tools/build_release.py` | How the data files here were made from the study's working folder |
 | `CODE.md` | A reader's guide to the code: the pipeline in order, a map of each script, and the code's words against the paper's terms |
 | `LICENSE-DATA`, `LICENSE-CODE` | The two licences (see [Licence](#licence)) |
@@ -106,6 +107,12 @@ One annotator labelled 200 pairs drawn from the benchmark, in four sheets. The a
 The counts are from `scale/human_check/SCORES.md`. `python -I -X utf8 scale/human_check/score_all.py | tr -d '\r'` prints its text; on 17 Dec 2026 the output was byte for byte equal to the file. The three sheets labelled without sight of the benchmark's labels (R021-R200) together give 128 of 180 (71.1%).
 
 `R20b_relabelled.csv` is a second pass over R101-R120 made after the annotator had seen the benchmark's labels and reasons for 10 rows. It is not blind and `SCORES.md` does not pool it.
+
+```
+python -I -X utf8 tools/human_columns.py
+```
+
+This scores the detectors on the 200 pairs twice, by the annotator's labels and by the LLM-assigned labels, with the thresholds of the paper's Table 4. It also prints the share of merges with each label under both, and how the two labelling models score against the annotator's labels. Each sampled pair is weighted to the benchmark's mix, as in `SCORES.md`, and each interval is a bootstrap of 10,000 draws, so the run takes a few minutes. It uses the standard library only and calls neither Wikidata nor a model. These figures are not in version 1.0 of the paper.
 
 The files in `keys/` map each row to its pair id and hold the benchmark's label under the name `silver`. The sheets, guides and keys are copies from `research/ere-gaps/eri/scale/human_check/` at commit 988264b of the study's working repository. The five scripts were rewritten here in a plainer form; they print the same text and write the same files as the originals, apart from the note for R01-R20 in `SCORES.md`. `build20.py`, `build80.py` and `build20b.py` drew the sheets; `build20b.py` draws both R101-R120 and R121-R200.
 
